@@ -1,0 +1,94 @@
+[
+  {
+    "input_row_key": "228",
+    "input_company_name": "HEWLETT-PACKARD NORGE AS",
+    "best_name_score": 0.5714285714285714,
+    "top_candidates": [
+      {
+        "name": "Linestore",
+        "composite": 0.7114,
+        "name_score": 0.4686
+      },
+      {
+        "name": "Elbilforum",
+        "composite": 0.7057,
+        "name_score": 0.3893
+      },
+      {
+        "name": "ThinkEV",
+        "composite": 0.6725,
+        "name_score": 0.3063
+      }
+    ],
+    "reason": "best deep name score 0.57 below threshold"
+  },
+  {
+    "input_row_key": "352",
+    "input_company_name": "NEWS PUBLICATIONS (PRIVATE) LIMITED",
+    "best_name_score": 0.4666666666666666,
+    "top_candidates": [
+      {
+        "name": "OK! Pakistan",
+        "composite": 0.6899,
+        "name_score": 0.7202
+      },
+      {
+        "name": "Educating Youth",
+        "composite": 0.6577,
+        "name_score": 0.7319
+      },
+      {
+        "name": "Private Helipad Ali Villa",
+        "composite": 0.5738,
+        "name_score": 0.4346
+      }
+    ],
+    "reason": "best deep name score 0.47 below threshold"
+  },
+  {
+    "input_row_key": "362",
+    "input_company_name": "DMA Research A/S",
+    "best_name_score": 0.5882352941176471,
+    "top_candidates": [
+      {
+        "name": "Busk Demo",
+        "composite": 0.685,
+        "name_score": 0.3375
+      },
+      {
+        "name": "Dansk Miljø Analyse",
+        "composite": 0.6741,
+        "name_score": 0.74
+      },
+      {
+        "name": "PrivacyWallet",
+        "composite": 0.6609,
+        "name_score": 0.2773
+      }
+    ],
+    "reason": "best deep name score 0.59 below threshold"
+  },
+  {
+    "input_row_key": "500",
+    "input_company_name": "TD SYNNEX Denmark ApS",
+    "best_name_score": 0.41666666666666663,
+    "top_candidates": [
+      {
+        "name": "Midtjysk Hundecenter",
+        "composite": 0.669,
+        "name_score": 0.3601
+      },
+      {
+        "name": "Den Rullende Koks",
+        "composite": 0.6434,
+        "name_score": 0.4285
+      },
+      {
+        "name": "FiorDiVino",
+        "composite": 0.5946,
+        "name_score": 0.1889
+      }
+    ],
+    "reason": "best deep name score 0.42 below threshold"
+  }
+]

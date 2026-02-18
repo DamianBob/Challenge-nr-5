@@ -1,0 +1,15 @@
+{
+  "total_decisions": 54,
+  "changes": {
+    "to_no_good_match": 14,
+    "to_special_case": 0,
+    "to_human_review": 11,
+    "kept_confirmed": 29
+  },
+  "human_review_companies": 11,
+  "final_counts": {
+    "confirmed": 397,
+    "no_good_match": 120,
+    "special_case": 75
+  }
+}

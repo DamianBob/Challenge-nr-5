@@ -1,0 +1,4744 @@
+{
+  "tier_1": [
+    {
+      "input_row_key": "1",
+      "input_company_name": "2OPERATE A/S",
+      "best_veridion_id": "8b99ef83-93e4-11eb-b997-8dd98d09cf25",
+      "best_company_name": "2operate",
+      "best_score": 0.9278,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "100",
+      "input_company_name": "COMBA TELECOM LIMITED",
+      "best_veridion_id": "85816b51-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Comba Telecom",
+      "best_score": 0.8871,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "101",
+      "input_company_name": "Comengineering Sdn. Bhd.",
+      "best_veridion_id": "eb823b24-1e9c-11ee-918e-3b99085851a3",
+      "best_company_name": "COMENGINEERING SDN BHD.",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "105",
+      "input_company_name": "COMVIVA TECHNOLOGIES LIMITED",
+      "best_veridion_id": "8913e0f5-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Comviva Technologies",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "107",
+      "input_company_name": "CONTROL RISKS GROUP LIMITED",
+      "best_veridion_id": "be890a78-9d75-11ed-816c-8fdd7f384ea6",
+      "best_company_name": "Control Risks Group Holdings Ltd.",
+      "best_score": 0.994,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "108",
+      "input_company_name": "CORPORATE COMMUNICATIONS AS",
+      "best_veridion_id": "e48e4e11-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Corporate Communications",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "109",
+      "input_company_name": "COUPA SOFTWARE, INC.",
+      "best_veridion_id": "f62860c0-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Coupa",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "110",
+      "input_company_name": "COURSERA, INC.",
+      "best_veridion_id": "7e044e20-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Coursera",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "112",
+      "input_company_name": "CRAYON AS",
+      "best_veridion_id": "16e36fd0-93e5-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Crayon Group",
+      "best_score": 0.96,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "113",
+      "input_company_name": "CRAYON PTE. LTD.",
+      "best_veridion_id": "540f2cf7-127f-11ec-bb85-b19ad03f693c",
+      "best_company_name": "CRAYON WHITE",
+      "best_score": 0.9467,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "114",
+      "input_company_name": "CROWDSTRIKE SERVICES, INC.",
+      "best_veridion_id": "01be7de3-0c24-11ec-aa7c-a3d935d57c91",
+      "best_company_name": "CrowdStrike",
+      "best_score": 0.8953,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "115",
+      "input_company_name": "Searcher ApS",
+      "best_veridion_id": "c7c58151-43ae-11ef-b5d2-e5c02fb4c089",
+      "best_company_name": "Searcher",
+      "best_score": 0.872,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "117",
+      "input_company_name": "DADES Center Ost ApS",
+      "best_veridion_id": "1e999e70-93e5-11eb-91fb-73d498260b10",
+      "best_company_name": "Dades",
+      "best_score": 0.8893,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "12",
+      "input_company_name": "ACOME",
+      "best_veridion_id": "fed105d4-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "ACOME Company a Cooperative",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "121",
+      "input_company_name": "DANSK SUNDHEDSSIKRING KOMPLEMENTARSELSKAB ApS",
+      "best_veridion_id": "1f89f1e3-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Dansk Sundhedssikring",
+      "best_score": 0.8682,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "122",
+      "input_company_name": "DANSKE BANK A/S",
+      "best_veridion_id": "c6eb5470-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Danske Bank",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "123",
+      "input_company_name": "Dantec Nordics ApS",
+      "best_veridion_id": "fdd5fee0-9bc7-11ec-abde-87ab8965fdf7",
+      "best_company_name": "Dantec Nordics",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "124",
+      "input_company_name": "DEAS A/S",
+      "best_veridion_id": "00b85c80-0bf8-11ec-83e9-bfaaab8ed4b6",
+      "best_company_name": "DEAS Asset Management",
+      "best_score": 0.95,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "126",
+      "input_company_name": "DELFI TECHNOLOGIES A/S",
+      "best_veridion_id": "8647efa3-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Delfi Technologies",
+      "best_score": 0.966,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "127",
+      "input_company_name": "DELL AS",
+      "best_veridion_id": "beddde1c-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Dell",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "131",
+      "input_company_name": "DELOITTE AS",
+      "best_veridion_id": "b69603af-1aff-11ec-bc98-195cbdc2446a",
+      "best_company_name": "Deloitte Norge",
+      "best_score": 0.9496,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "133",
+      "input_company_name": "DELOITTE STATSAUTORISERET REVISIONSPARTNERSELSKAB",
+      "best_veridion_id": "b14fddd0-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Revisto Statsautoriseret Revisionspartnerselskab",
+      "best_score": 0.863,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "135",
+      "input_company_name": "ELTEK AS",
+      "best_veridion_id": "169a31db-93e5-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Eltek",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "136",
+      "input_company_name": "DELTA ELECTRONICS INT'L (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "70923a3d-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Delta Electronics",
+      "best_score": 0.8869,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "138",
+      "input_company_name": "DIAL ZERO (PRIVATE) LIMITED",
+      "best_veridion_id": "9d28dea3-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "DIAL ZERO",
+      "best_score": 0.8788,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "139",
+      "input_company_name": "Nets Denmark A/S",
+      "best_veridion_id": "1821bc30-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Nets group",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "14",
+      "input_company_name": "ADAPT A/S",
+      "best_veridion_id": "e8772100-93e4-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Adapt Agency",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "140",
+      "input_company_name": "DIGI TELECOMMUNICATIONS SDN BHD",
+      "best_veridion_id": "c2b35013-93e4-11eb-b997-8dd98d09cf25",
+      "best_company_name": "DiGi Telecommunications",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "141",
+      "input_company_name": "Digi Telecommunications Sdn. Bhd.",
+      "best_veridion_id": "c2b35013-93e4-11eb-b997-8dd98d09cf25",
+      "best_company_name": "DiGi Telecommunications",
+      "best_score": 0.9214,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "143",
+      "input_company_name": "DNA OYJ",
+      "best_veridion_id": "880cd138-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "DNA",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "144",
+      "input_company_name": "DNB Bank Karl Johan",
+      "best_veridion_id": "6c480d67-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "DNB",
+      "best_score": 0.9422,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "147",
+      "input_company_name": "DUBEX A/S",
+      "best_veridion_id": "18777d50-93e5-11eb-be3a-7f925cb94351",
+      "best_company_name": "Dubex",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "152",
+      "input_company_name": "EASTCOMPEACE SMART CARD (BANGLADESH) LIMITED",
+      "best_veridion_id": "203f5ad6-b918-11ed-bc6c-cde58c4dffa0",
+      "best_company_name": "Eastcompeace Smart Card Bangladesh Limited.",
+      "best_score": 0.8513,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "153",
+      "input_company_name": "Eastcompeace Technology Co.,Ltd",
+      "best_veridion_id": "d3e5dfe4-123f-11ec-b7b8-257f68cd18d4",
+      "best_company_name": "Eastcompeace",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "154",
+      "input_company_name": "Ecapacity A/S",
+      "best_veridion_id": "2a2e9a98-1200-11ec-b96f-e38fcfed8310",
+      "best_company_name": "eCapacity",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "155",
+      "input_company_name": "ECI Media Management AB",
+      "best_veridion_id": "2b50edd1-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "ECI Media Management",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "156",
+      "input_company_name": "ECI MEDIA MANAGEMENT AB",
+      "best_veridion_id": "2b50edd1-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "ECI Media Management",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "16",
+      "input_company_name": "ADECCO PERSONNEL PTE LTD",
+      "best_veridion_id": "410a4cc3-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Adecco Singapore",
+      "best_score": 0.9667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "160",
+      "input_company_name": "EGENCIA LLC",
+      "best_veridion_id": "21683381-0e12-11ec-9290-4759484bcf45",
+      "best_company_name": "Egencia New Zealand",
+      "best_score": 0.8723,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "163",
+      "input_company_name": "Egeneration Limited",
+      "best_veridion_id": "9ade0445-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "eGeneration",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "165",
+      "input_company_name": "ELTEL NETWORKS CONNECT A/S",
+      "best_veridion_id": "f2d78814-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Eltel Networks",
+      "best_score": 0.9867,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "166",
+      "input_company_name": "Energy Cool ApS",
+      "best_veridion_id": "ab422f07-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Energy Cool",
+      "best_score": 0.9688,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "172",
+      "input_company_name": "ERICSSON AB",
+      "best_veridion_id": "334cae31-0bcc-11ec-a040-cbff7458f722",
+      "best_company_name": "Ericsson Väst Seniorförening",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "177",
+      "input_company_name": "ERP DENMARK ApS",
+      "best_veridion_id": "33a00afc-f81d-11ed-8ed0-97e170af3960",
+      "best_company_name": "Batteriindsamling ERP Denmark ApS.",
+      "best_score": 0.8904,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "178",
+      "input_company_name": "Estel Technologies Private Limited",
+      "best_veridion_id": "e87217f9-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Estel Technologies",
+      "best_score": 0.8924,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "179",
+      "input_company_name": "EUTELSAT S.A.",
+      "best_veridion_id": "45dbaaf8-93e5-11eb-8e19-198fb02d6f96",
+      "best_company_name": "EUTELSAT IGO",
+      "best_score": 0.958,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "180",
+      "input_company_name": "Ework Group AB (Publ)",
+      "best_veridion_id": "8674cc02-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Ework Group",
+      "best_score": 0.9321,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "186",
+      "input_company_name": "Extenda Retail AS Avd Oslo",
+      "best_veridion_id": "cbcfc573-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "ExtendaGO",
+      "best_score": 0.9816,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "189",
+      "input_company_name": "Falck Danmark A/S",
+      "best_veridion_id": "e9312230-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Falck",
+      "best_score": 0.9333,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "19",
+      "input_company_name": "Advanced Network Solutions Sdn Bhd",
+      "best_veridion_id": "3c9b6969-fdd5-11ef-8bcd-e7d9bf87b1c1",
+      "best_company_name": "Advanced Network Solutions Sdn. Bhd.",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "190",
+      "input_company_name": "Fastbridge Malaysia Sdn Bhd",
+      "best_veridion_id": "4bd4a421-725b-11ec-a37c-11c248193b5d",
+      "best_company_name": "Mall of Malaysia",
+      "best_score": 0.8714,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "191",
+      "input_company_name": "Favro Holding AB",
+      "best_veridion_id": "ff5c55c1-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Favro",
+      "best_score": 0.9333,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "193",
+      "input_company_name": "Fibrecomm Network (M) Sdn. Bhd.",
+      "best_veridion_id": "aade3d11-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "FIBRECOMM",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "195",
+      "input_company_name": "FORM DANMARK ApS",
+      "best_veridion_id": "44240fe3-93e5-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Form Danmark",
+      "best_score": 0.9152,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "198",
+      "input_company_name": "GARTNER NORGE AS",
+      "best_veridion_id": "21d91ebf-1b00-11ec-a8e8-f10d0988514b",
+      "best_company_name": "Gartner Norge",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "2",
+      "input_company_name": "3 STEP IT A/S",
+      "best_veridion_id": "45309031-f8ab-11ed-89fe-613148a94f23",
+      "best_company_name": "3 Step IT A/S.",
+      "best_score": 0.9306,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "20",
+      "input_company_name": "ADVANSIA AS",
+      "best_veridion_id": "a9f7869f-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Advansia",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "200",
+      "input_company_name": "Genex Infosys Limited",
+      "best_veridion_id": "ce7a4c04-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Genex Infosys",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "201",
+      "input_company_name": "GEO ENTERTAINMENT TELEVISION (PVT.) LIMITED",
+      "best_veridion_id": "fce143ad-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "HarPal Geo",
+      "best_score": 0.9426,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "202",
+      "input_company_name": "GINTEL AS",
+      "best_veridion_id": "404994d0-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Gintel Norway",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "204",
+      "input_company_name": "Glory Fashions Ltd.",
+      "best_veridion_id": "fe92eb43-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Glory Fashions",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "205",
+      "input_company_name": "Goecker Service A/S",
+      "best_veridion_id": "eb6bf704-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Goecker since 1862",
+      "best_score": 0.9527,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "206",
+      "input_company_name": "GOGIFT.COM A/S",
+      "best_veridion_id": "b8ca3bec-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "GoGift",
+      "best_score": 0.9733,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "208",
+      "input_company_name": "Google Cloud EMEA Limited",
+      "best_veridion_id": "71534048-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "DoubleClick",
+      "best_score": 0.8667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "209",
+      "input_company_name": "GOOGLE COMMERCE LIMITED",
+      "best_veridion_id": "be55a775-c4b2-11ec-af9f-718ab7b26330",
+      "best_company_name": "Google Commerce Limited",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "21",
+      "input_company_name": "AEGER GROUP AS",
+      "best_veridion_id": "2d7be421-93e5-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Aeger Group",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "210",
+      "input_company_name": "GOOGLE IRELAND LIMITED",
+      "best_veridion_id": "c9226d45-aa22-11ed-bb93-cd216f6acc3c",
+      "best_company_name": "Anbieter Google Ireland",
+      "best_score": 0.9066,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "213",
+      "input_company_name": "Green Packet Berhad",
+      "best_veridion_id": "ba0505da-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "GREEN PACKET",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "215",
+      "input_company_name": "grey advertising ( bangladesh) ltd.",
+      "best_veridion_id": "5e9513a1-d868-11ed-b943-0b8fb5e4efa0",
+      "best_company_name": "ADVERTISING BANGLADESH",
+      "best_score": 0.9314,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "216",
+      "input_company_name": "GSM ASSOCIATION",
+      "best_veridion_id": "b1eae542-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "GSMA Training",
+      "best_score": 0.9361,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "217",
+      "input_company_name": "HARBIN COSLIGHT NEW ENERGY CO., LTD.",
+      "best_veridion_id": "b6b5dadb-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "COSLIGHT",
+      "best_score": 0.863,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "219",
+      "input_company_name": "HELP Forsakring filial",
+      "best_veridion_id": "8dbea451-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "HELP Försäkring",
+      "best_score": 0.9128,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "22",
+      "input_company_name": "AFFIRMED NETWORKS INC",
+      "best_veridion_id": "ef392bbd-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Affirmed Networks",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "220",
+      "input_company_name": "HELP FORSIKRING AS",
+      "best_veridion_id": "a90e10f4-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "HELP Forsikring",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "221",
+      "input_company_name": "HELP FORSIKRING,FILIAL AF HELP FORSIKRING AS, NORGE",
+      "best_veridion_id": "bb79f296-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "HELP Forsikring",
+      "best_score": 0.9125,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "222",
+      "input_company_name": "HERM. RASMUSSEN A/S",
+      "best_veridion_id": "8de2ce1b-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Herm",
+      "best_score": 0.9371,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "223",
+      "input_company_name": "HEST AGENTUR AS",
+      "best_veridion_id": "19b24740-93e5-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "HEST Agentur",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "224",
+      "input_company_name": "HETEK A/S",
+      "best_veridion_id": "6cf9d142-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "HETEK",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "23",
+      "input_company_name": "Agg Power Technology (Fuzhou) Co Ltd.",
+      "best_veridion_id": "475daed5-0c7d-11ec-b9ed-b7cae580407c",
+      "best_company_name": "AGG Power",
+      "best_score": 0.9041,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "230",
+      "input_company_name": "HEWLETT-PACKARD SVERIGE AB",
+      "best_veridion_id": "4676a351-f930-11ed-b4e8-cf8e051b3eab",
+      "best_company_name": "Hewlett-Packard Sverige AB.",
+      "best_score": 0.8667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "231",
+      "input_company_name": "HIGH TOUCH, INC.",
+      "best_veridion_id": "d778d926-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "High Touch Remodeling",
+      "best_score": 0.9548,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "232",
+      "input_company_name": "HOLDSPORT.DK ApS",
+      "best_veridion_id": "acbf3216-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Holdsport",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "233",
+      "input_company_name": "HOPPECKE BATTERIEN GMBH & CO. KG",
+      "best_veridion_id": "4d284b47-0afe-11ec-b45f-7fdf93e89edf",
+      "best_company_name": "Hoppecke",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "235",
+      "input_company_name": "HP INC DANMARK ApS",
+      "best_veridion_id": "e861f812-cf3e-11ed-a9e6-41f52173ea03",
+      "best_company_name": "HP Inc Denmark ApS.",
+      "best_score": 0.8716,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "236",
+      "input_company_name": "HP NORGE AS",
+      "best_veridion_id": "6fb6df80-918f-11ed-9198-5108792e5842",
+      "best_company_name": "HP Norge",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "237",
+      "input_company_name": "Hp Pps Sales Sdn. Bhd.",
+      "best_veridion_id": "d5c3fb2e-a8c9-11ef-9c3c-1f32e3c7982a",
+      "best_company_name": "HP PPS Sales Sdn Bhd.",
+      "best_score": 0.925,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "239",
+      "input_company_name": "HUAWEI INTERNATIONAL PTE. LTD.",
+      "best_veridion_id": "81727301-2350-11ec-be87-a3acfe0d4893",
+      "best_company_name": "Huawei Enterprise",
+      "best_score": 0.8667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "240",
+      "input_company_name": "Huawei Technologies (Bangladesh) Limited.",
+      "best_veridion_id": "b51941d7-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Shahidul Islam Sarker",
+      "best_score": 0.9159,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "244",
+      "input_company_name": "HUAWEI TECHNOLOGIES NORWAY AS",
+      "best_veridion_id": "fea798e2-1afc-11ec-9308-05476ec24aab",
+      "best_company_name": "Huawei Technologies Norway AS",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "246",
+      "input_company_name": "Huawei Technologies Sweden AB",
+      "best_veridion_id": "d15378e1-04d0-11ec-a6a3-7d13d87fe979",
+      "best_company_name": "Future of Wireless",
+      "best_score": 0.9333,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "248",
+      "input_company_name": "Huber+Suhner AG",
+      "best_veridion_id": "0ac24602-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "HUBER SUHNER Sales Partners",
+      "best_score": 0.9667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "25",
+      "input_company_name": "AIG EUROPE S.A. NUF",
+      "best_veridion_id": "379975dc-93e5-11eb-90d2-e3355a7e800b",
+      "best_company_name": "AIG Norge",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "251",
+      "input_company_name": "Human Edge Management AG",
+      "best_veridion_id": "14161f0e-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Human Edge",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "252",
+      "input_company_name": "Hydro Energi AS",
+      "best_veridion_id": "f035adb0-d13e-11ec-a4fa-c3f40e4b757a",
+      "best_company_name": "Hydro Rein",
+      "best_score": 0.859,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "253",
+      "input_company_name": "IBM DANMARK A/S",
+      "best_veridion_id": "8ad09611-fc12-11ed-a82c-670b3ac56cdb",
+      "best_company_name": "Klubben",
+      "best_score": 0.9404,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "254",
+      "input_company_name": "Idemia France SAS",
+      "best_veridion_id": "322d1020-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "IDEMIA",
+      "best_score": 0.9354,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "256",
+      "input_company_name": "IKANO BANK, FILIAL AF IKANO BANK AB (PUBL), SVERIGE",
+      "best_veridion_id": "16d6c5a0-93e5-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Ikano Bank",
+      "best_score": 0.8828,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "258",
+      "input_company_name": "IMIMOBILE EUROPE LIMITED",
+      "best_veridion_id": "df37ba50-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "IMImobile",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "26",
+      "input_company_name": "AKTIESELSKABET RODOVRE CENTRUM",
+      "best_veridion_id": "e41ec36b-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Rødovre Centrum",
+      "best_score": 0.8987,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "260",
+      "input_company_name": "INFINERA CORPORATION",
+      "best_veridion_id": "f0273522-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "INFINERA",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "261",
+      "input_company_name": "INFOMEDIA A/S",
+      "best_veridion_id": "fa89bf14-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "INFOMEDIA",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "262",
+      "input_company_name": "INFOSYS LIMITED",
+      "best_veridion_id": "dc2faa70-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Infosys BPM",
+      "best_score": 0.9867,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "264",
+      "input_company_name": "inlumi ApS",
+      "best_veridion_id": "72c0cb60-0a5c-11ed-93fa-95e7af8bdf7c",
+      "best_company_name": "InLumi DOT",
+      "best_score": 0.8592,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "266",
+      "input_company_name": "INTEGRITY RISK INTERNATIONAL LLC",
+      "best_veridion_id": "99015501-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Integrity Risk International",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "267",
+      "input_company_name": "Intouch Insight Inc.",
+      "best_veridion_id": "886a8187-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Intouch Insight",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "27",
+      "input_company_name": "ALLEN OVERY SHEARMAN STERLING LLP",
+      "best_veridion_id": "19609053-0bbc-11ee-900c-9bee0d280070",
+      "best_company_name": "A&O Shearman",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "271",
+      "input_company_name": "Ipsos Sdn. Bhd.",
+      "best_veridion_id": "dff13de7-1afd-11ec-a31a-a7a88bbb321b",
+      "best_company_name": "Ipsos Sdn Bhd.",
+      "best_score": 0.8824,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "272",
+      "input_company_name": "ISS Facility Services A/S",
+      "best_veridion_id": "52dd79a7-64a6-11ee-8ba4-c1d00e9cebfd",
+      "best_company_name": "ISS Facility Services Ltd.",
+      "best_score": 0.9464,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "273",
+      "input_company_name": "ISS FACILITY SERVICES AB",
+      "best_veridion_id": "4cf5285b-27d1-11ef-bd6f-218060e3190a",
+      "best_company_name": "ISS Facility Services AB.",
+      "best_score": 0.8667,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "274",
+      "input_company_name": "ISS FACILITY SERVICES AS",
+      "best_veridion_id": "b6933ece-a507-11ec-aceb-79f5b854cd8b",
+      "best_company_name": "ISS Facility Services Norge",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "276",
+      "input_company_name": "ITECTRA A/S",
+      "best_veridion_id": "6d50f1e1-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Itectra",
+      "best_score": 0.9278,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "277",
+      "input_company_name": "JACK OF DIGITAL (PRIVATE) LIMITED",
+      "best_veridion_id": "aceeb54f-027f-11ec-adbd-5ff720d6d289",
+      "best_company_name": "Jack of Digital",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "280",
+      "input_company_name": "JLL Corporate Solutions AB",
+      "best_veridion_id": "117f0e3f-9c88-11ef-8bab-03376d671938",
+      "best_company_name": "JLL CORPORATE SOLUTIONS AB.",
+      "best_score": 0.8667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "281",
+      "input_company_name": "JOB-INDEX A/S",
+      "best_veridion_id": "95040fb3-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Jobindex",
+      "best_score": 0.9751,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "283",
+      "input_company_name": "JOHNSON CONTROLS DENMARK APS",
+      "best_veridion_id": "3029aeeb-1b04-11ec-be44-b33b64e33ebc",
+      "best_company_name": "Johnson Controls Denmark ApS Head office",
+      "best_score": 0.8976,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "287",
+      "input_company_name": "KANTAR TNS AS",
+      "best_veridion_id": "0013bee4-93e5-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Kantar",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "288",
+      "input_company_name": "Kaon Broadband Co.,Ltd.",
+      "best_veridion_id": "39d1a58b-0586-11ec-ad6d-99fb67e6c4ba",
+      "best_company_name": "KAON BROADBAND",
+      "best_score": 0.9722,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "289",
+      "input_company_name": "KERRY FREIGHT PAKISTAN (PRIVATE) LIMITED",
+      "best_veridion_id": "da7ed6a5-fb93-11ee-aa89-23a399016fc1",
+      "best_company_name": "Kerry Freight Pakistan PVT LTD.",
+      "best_score": 0.8667,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "29",
+      "input_company_name": "AMAZON WEB SERVICES, INC.",
+      "best_veridion_id": "6be202b0-a899-11ed-a9cf-ff6a091ebade",
+      "best_company_name": "P o STER ART",
+      "best_score": 0.95,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "292",
+      "input_company_name": "KINNARPS A/S",
+      "best_veridion_id": "b0eab351-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Kinnarps",
+      "best_score": 0.955,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "294",
+      "input_company_name": "KM TELECOM DANMARK A/S",
+      "best_veridion_id": "483419e2-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "KM TELECOM",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "299",
+      "input_company_name": "KORN FERRY (UK) LIMITED",
+      "best_veridion_id": "2a5d0b59-1b05-11ec-8de4-3bb83042adac",
+      "best_company_name": "Korn Ferry",
+      "best_score": 0.892,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "30",
+      "input_company_name": "AMAZON WEB SERVICES EMEA SARL",
+      "best_veridion_id": "d7db1d69-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "TKBEL",
+      "best_score": 0.9201,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "301",
+      "input_company_name": "KROLL ASSOCIATES U.K. LIMITED",
+      "best_veridion_id": "52c95451-18ff-11f0-b726-e3ae0b5c2c98",
+      "best_company_name": "Kroll",
+      "best_score": 0.871,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "302",
+      "input_company_name": "Kromann Reumert",
+      "best_veridion_id": "76c8a6a0-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Kromann Reumert",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "305",
+      "input_company_name": "LeasePlan Sverige AB",
+      "best_veridion_id": "fb1700e9-1b5d-11ec-9e2d-97948a03f19d",
+      "best_company_name": "Leaseplan",
+      "best_score": 0.9624,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "306",
+      "input_company_name": "LEOCH BATTERY PTE. LTD.",
+      "best_veridion_id": "9b2222a0-9c13-11ec-a427-3716f54dd1e5",
+      "best_company_name": "LEOCH Battery",
+      "best_score": 0.9343,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "311",
+      "input_company_name": "LOYALTY AS",
+      "best_veridion_id": "3700913b-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Loyalty",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "312",
+      "input_company_name": "MAKIO ApS",
+      "best_veridion_id": "b43ac8b9-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "MAKIO",
+      "best_score": 0.9409,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "313",
+      "input_company_name": "Manpower Student AB",
+      "best_veridion_id": "194b4815-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Manpower",
+      "best_score": 0.93,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "314",
+      "input_company_name": "MANPOWER AS",
+      "best_veridion_id": "753387b2-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "MANPOWER",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "315",
+      "input_company_name": "Mapspeople A/S",
+      "best_veridion_id": "9e655640-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "MapsPeople",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "316",
+      "input_company_name": "MARKEDSSJEFENE AS",
+      "best_veridion_id": "49eaca92-93e5-11eb-a33a-a3dfba582839",
+      "best_company_name": "Markedssjefene",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "319",
+      "input_company_name": "Maven Wireless Sweden AB",
+      "best_veridion_id": "86550f01-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Maven Wireless",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "323",
+      "input_company_name": "Measat Satellite Systems Sdn. Bhd.",
+      "best_veridion_id": "1fb93f4c-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "MEASAT",
+      "best_score": 0.89,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "326",
+      "input_company_name": "META PLATFORMS IRELAND LIMITED",
+      "best_veridion_id": "68a204a1-a872-11ed-a172-c70b75c2da79",
+      "best_company_name": "META World",
+      "best_score": 0.8533,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "328",
+      "input_company_name": "MICROSOFT NORGE AS",
+      "best_veridion_id": "4c721116-1afb-11ec-8511-032f81df2a60",
+      "best_company_name": "Microsoft Norway",
+      "best_score": 0.9249,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "332",
+      "input_company_name": "MIXPANEL, INC.",
+      "best_veridion_id": "cd4156d5-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Mixpanel",
+      "best_score": 0.9398,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "333",
+      "input_company_name": "MNEMONIC AS",
+      "best_veridion_id": "b86d48c0-b500-11ec-92c5-7f4ee7009bc8",
+      "best_company_name": "mnemonic AS.",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "334",
+      "input_company_name": "MobilePeople ApS",
+      "best_veridion_id": "a112cce1-0fd4-11ec-bad9-ebcc1813e8d3",
+      "best_company_name": "Mobilepeople",
+      "best_score": 0.922,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "335",
+      "input_company_name": "MOBILEUM, INC.",
+      "best_veridion_id": "5577f372-a5dd-11ef-aeae-313c0af7c979",
+      "best_company_name": "Mobileum",
+      "best_score": 0.975,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "336",
+      "input_company_name": "MODULEX DANMARK A/S",
+      "best_veridion_id": "40e47543-93e5-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Modulex",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "337",
+      "input_company_name": "Monday. Kum Ltd.",
+      "best_veridion_id": "0c78cf9d-93e5-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Monday",
+      "best_score": 0.966,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "338",
+      "input_company_name": "Mustika Teratai Sdn. Bhd.",
+      "best_veridion_id": "b67a2282-e926-11ed-bb20-d929ca7b3418",
+      "best_company_name": "Mustika Teratai Sdn. Bhd.",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "34",
+      "input_company_name": "American Express Europe SA (Norway)",
+      "best_veridion_id": "d791fd63-e113-11ec-a72c-1538a9321a8e",
+      "best_company_name": "American Express Company AS",
+      "best_score": 0.8706,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "341",
+      "input_company_name": "NEC CORPORATION",
+      "best_veridion_id": "c43c3a03-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "NEC Corporation of Malaysia",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "342",
+      "input_company_name": "NEC CORPORATION OF MALAYSIA SDN. BHD.",
+      "best_veridion_id": "24db63d1-8aa4-11ec-9150-8d453a1e7910",
+      "best_company_name": "NEC Corporation Of Malaysia Sdn. Bhd.",
+      "best_score": 0.9167,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "344",
+      "input_company_name": "NEMTILMELD.DK ApS",
+      "best_veridion_id": "0cf1a919-93e5-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "NemTilmeld",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "345",
+      "input_company_name": "Nepa AB",
+      "best_veridion_id": "b1c3fc50-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Nepa Sweden AB.",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "347",
+      "input_company_name": "Nestor Cables Oy",
+      "best_veridion_id": "83ad4797-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Nestor Cables",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "348",
+      "input_company_name": "NET ONE ASIA PTE. LTD.",
+      "best_veridion_id": "36898c82-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Net One Asia",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "349",
+      "input_company_name": "NETIC A/S",
+      "best_veridion_id": "3e619af8-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Netic",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "350",
+      "input_company_name": "NETS DANMARK A/S",
+      "best_veridion_id": "1821bc30-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Nets group",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "353",
+      "input_company_name": "NEXCOM A/S",
+      "best_veridion_id": "4e2b08a3-a477-11ed-8bb2-9375f2c4b1be",
+      "best_company_name": "Nexcom A/S.",
+      "best_score": 0.9066,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "354",
+      "input_company_name": "NOITSO A/S",
+      "best_veridion_id": "0bc250d0-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Experian",
+      "best_score": 0.8553,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "355",
+      "input_company_name": "Nokia Innovations Oy",
+      "best_veridion_id": "3d547a04-72bb-11ec-b5ce-b3bda5adefa4",
+      "best_company_name": "Nokia Foundation",
+      "best_score": 0.8946,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "358",
+      "input_company_name": "Nokia Solutions and Networks Oy",
+      "best_veridion_id": "d3b679f6-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Nokia Solutions and Networks",
+      "best_score": 0.9566,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "359",
+      "input_company_name": "NORDEA BANK ABP, FILIAL I NORGE",
+      "best_veridion_id": "7404600f-02ea-11ed-9330-439ae68059a7",
+      "best_company_name": "Nordea",
+      "best_score": 0.9065,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "360",
+      "input_company_name": "NORDIC COMPUTER A/S",
+      "best_veridion_id": "affc63f0-0394-11ed-9b1b-6d2c9309a5b2",
+      "best_company_name": "Nordic Computer",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "361",
+      "input_company_name": "NORDIX DATA AS",
+      "best_veridion_id": "8449aea3-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Nordix Data",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "364",
+      "input_company_name": "NOVATARIS A/S",
+      "best_veridion_id": "1da9722c-93e5-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Novataris",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "37",
+      "input_company_name": "ANDCO A/S",
+      "best_veridion_id": "d7aa707f-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Andco A/S.",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "371",
+      "input_company_name": "OCH A/S",
+      "best_veridion_id": "a25c4651-1e9d-11ef-8493-1bd9c889e9e7",
+      "best_company_name": "Och DK A/S.",
+      "best_score": 0.86,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "375",
+      "input_company_name": "Media Direction A/S",
+      "best_veridion_id": "ac63db81-72e7-11ec-8200-bfd1296681fb",
+      "best_company_name": "New Media Direction",
+      "best_score": 0.891,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "376",
+      "input_company_name": "OMEGA EXIM LIMITED",
+      "best_veridion_id": "1e65962d-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Omega Exim Limited",
+      "best_score": 0.878,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "377",
+      "input_company_name": "OMNICOM MEDIA GROUP AS",
+      "best_veridion_id": "56287c74-2509-11ec-bde8-71cf682bd51e",
+      "best_company_name": "Omnicom Media Group AS",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "379",
+      "input_company_name": "ON THE SPOT A/S",
+      "best_veridion_id": "50a6dd3e-c175-11ec-8c4a-c37e31e9be9e",
+      "best_company_name": "ON THE SPOT",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "38",
+      "input_company_name": "Annalect Denmark A/S",
+      "best_veridion_id": "cfc5f77c-ce95-11ed-953a-9d8f156b9731",
+      "best_company_name": "ANNALECT",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "382",
+      "input_company_name": "Oracle Corporation Malaysia Sdn. Bhd.",
+      "best_veridion_id": "cd9b9c12-1b00-11ec-aa6a-03cd9b476476",
+      "best_company_name": "Oracle Corporation Sdn. Bhd.",
+      "best_score": 0.8729,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "383",
+      "input_company_name": "ORACLE DANMARK APS",
+      "best_veridion_id": "e9a40dcd-13d4-11ec-beb1-7f47ddf7321d",
+      "best_company_name": "Oracle DBA DK",
+      "best_score": 0.8782,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "384",
+      "input_company_name": "ORACLE NORGE AS",
+      "best_veridion_id": "147df165-1b04-11ec-9b02-8dfd4ec6ef01",
+      "best_company_name": "Oracle Norge AS",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "385",
+      "input_company_name": "ORACLE SVENSKA AB",
+      "best_veridion_id": "9618c304-6ce1-11ed-809b-653634c631b4",
+      "best_company_name": "Oracle Pet",
+      "best_score": 0.892,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "386",
+      "input_company_name": "Orbis Oy",
+      "best_veridion_id": "80ea7e12-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Worbis",
+      "best_score": 0.9731,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "387",
+      "input_company_name": "OROGENIC ApS",
+      "best_veridion_id": "da01a6ec-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Orogenic",
+      "best_score": 0.9778,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "389",
+      "input_company_name": "P1 SECURITY",
+      "best_veridion_id": "cd85b2eb-93e4-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "P1 Security",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "390",
+      "input_company_name": "Paco Casa Co.,Ltd.",
+      "best_veridion_id": "6dd0de70-a7a9-11ed-b250-d1c44dcd1aef",
+      "best_company_name": "PACO CASA a",
+      "best_score": 0.885,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "391",
+      "input_company_name": "PAKISTAN INSTITUTE OF NUCLEAR SCIENCE & TECHNOLOGY (PINSTECH)",
+      "best_veridion_id": "09d8b5fe-ecdb-11ee-96d4-63842c7d9e5f",
+      "best_company_name": "Pakistan Institute of Nuclear Science & Technology",
+      "best_score": 0.925,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "392",
+      "input_company_name": "PARENT AND FAMILY CONSULTING LIMITED",
+      "best_veridion_id": "2f3a8412-93e5-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Parent Zone",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "396",
+      "input_company_name": "Playable ApS",
+      "best_veridion_id": "fbe50634-036a-11ec-a72b-432edcbee847",
+      "best_company_name": "Playable",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "397",
+      "input_company_name": "PLESNER Advokatpartnerselskab",
+      "best_veridion_id": "7c54f062-93e4-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Plesner",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "398",
+      "input_company_name": "PLP INVEST/EJENDOMME A/S",
+      "best_veridion_id": "602ace8c-0c5e-11ec-b66a-97ea7481e556",
+      "best_company_name": "PLP Invest Ejendomme",
+      "best_score": 0.8599,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "399",
+      "input_company_name": "PLURALSIGHT, LLC",
+      "best_veridion_id": "17cd5aa0-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Pluralsight",
+      "best_score": 0.95,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "400",
+      "input_company_name": "PM ENERGI A/S",
+      "best_veridion_id": "b529e3a6-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Pm energi",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "401",
+      "input_company_name": "Postnord Danmark (B2452)",
+      "best_veridion_id": "fac6c825-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "PostNord",
+      "best_score": 0.9134,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "402",
+      "input_company_name": "POSTEN BRING AS",
+      "best_veridion_id": "42c3ecf7-1d65-11ee-9df5-e543427f87fa",
+      "best_company_name": "Posten Bring",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "404",
+      "input_company_name": "PostNord Stralfors AB",
+      "best_veridion_id": "f3137fa4-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Strålfors",
+      "best_score": 0.897,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "407",
+      "input_company_name": "PROPAKISTANI SOLUTIONS (PRIVATE) LIMITED",
+      "best_veridion_id": "d6682c74-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "ProPakistani",
+      "best_score": 0.9592,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "409",
+      "input_company_name": "Publicis Groupe Holdings B.V.",
+      "best_veridion_id": "00f0d873-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Publicis Groupe",
+      "best_score": 0.9795,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "412",
+      "input_company_name": "QLIKTECH DENMARK ApS",
+      "best_veridion_id": "463be1c1-2500-11ec-abad-a332bf576a25",
+      "best_company_name": "Qliktech",
+      "best_score": 0.885,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "413",
+      "input_company_name": "QlikTech International Markets AB",
+      "best_veridion_id": "55862ac9-9d66-11ef-aecb-ed811e9ee609",
+      "best_company_name": "QLIKTECH INTERNATIONAL AB.",
+      "best_score": 0.8667,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "415",
+      "input_company_name": "QUALTRICS, LLC",
+      "best_veridion_id": "2f88cb22-93e5-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Qualtrics",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "416",
+      "input_company_name": "QUESTBACK AS",
+      "best_veridion_id": "e6d9287a-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Questback",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "417",
+      "input_company_name": "Radio Frequency Systems Gesellschaft mit beschrankter Haftung",
+      "best_veridion_id": "8da48c93-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Radio Frequency Systems GmbH",
+      "best_score": 0.8814,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "418",
+      "input_company_name": "RAJAH & TANN",
+      "best_veridion_id": "d107ada1-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Rajah & Tann",
+      "best_score": 0.9125,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "42",
+      "input_company_name": "AON NORWAY AS",
+      "best_veridion_id": "94b23b7a-a0a5-11ed-9081-2b8f862bccfc",
+      "best_company_name": "Aon Norway",
+      "best_score": 0.85,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "420",
+      "input_company_name": "Red Hat Asia Pacific Pte Ltd",
+      "best_veridion_id": "9973fa6b-8aae-11ec-be09-3b46a3ec669e",
+      "best_company_name": "Red Hat Asia Pacific",
+      "best_score": 0.8708,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "423",
+      "input_company_name": "RELOCATION AS",
+      "best_veridion_id": "13d6cc27-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Relocation",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "424",
+      "input_company_name": "RETAIL FOCUS A/S",
+      "best_veridion_id": "177157fd-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "Retail Institute Scandinavia",
+      "best_score": 0.855,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "425",
+      "input_company_name": "REVEALCX LLC",
+      "best_veridion_id": "168fa5a3-20d1-11ee-955b-359ace42ebb8",
+      "best_company_name": "RevealCX Inc.",
+      "best_score": 0.8518,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "426",
+      "input_company_name": "Rezponz A/S",
+      "best_veridion_id": "c8b67a70-c825-11ec-89f7-7594ea00aeb1",
+      "best_company_name": "Rezponz",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "427",
+      "input_company_name": "Rhenus Warehousing Solutions Denmark A/S",
+      "best_veridion_id": "11a58013-c50b-11ef-9531-7716dbb12d27",
+      "best_company_name": "Rhenus Warehousing Solutions",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "428",
+      "input_company_name": "RITTAL A/S",
+      "best_veridion_id": "83718e53-1b00-11ec-a945-71766a416f0a",
+      "best_company_name": "Rittal A/S.",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "432",
+      "input_company_name": "SAILPOINT TECHNOLOGIES, INC.",
+      "best_veridion_id": "1c3ff701-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "SailPoint",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "437",
+      "input_company_name": "SAMSUNG ELECTRONICS NORDIC AKTIEBOLAG",
+      "best_veridion_id": "2d6323ad-1afe-11ec-be37-19557aad561c",
+      "best_company_name": "Samsung Electronics Nordic AB.",
+      "best_score": 0.875,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "438",
+      "input_company_name": "SANVARU TECHNOLOGY LIMITED",
+      "best_veridion_id": "425606ac-93e5-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Sanvaru Technology",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "44",
+      "input_company_name": "APPLE DISTRIBUTION INTERNATIONAL LIMITED",
+      "best_veridion_id": "e4744ce0-e02d-11ec-8554-6d1a894ea0c5",
+      "best_company_name": "Naturliga Bloggen",
+      "best_score": 0.9,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "441",
+      "input_company_name": "SAVILLE CONSULTING DANMARK A/S",
+      "best_veridion_id": "1930e241-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Saville Consulting Danmark",
+      "best_score": 0.9722,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "443",
+      "input_company_name": "Scrive AB",
+      "best_veridion_id": "ac84e842-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Scrive",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "444",
+      "input_company_name": "ServiceNow Nederland B.V.",
+      "best_veridion_id": "77842e7a-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "ServiceNow BV.",
+      "best_score": 0.935,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "446",
+      "input_company_name": "SHANDONG SACRED SUN POWER SOURCES CO., LTD",
+      "best_veridion_id": "19b665f0-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Sacred Sun",
+      "best_score": 0.8523,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "447",
+      "input_company_name": "SHENZHEN CENTER POWER TECH. CO., LTD.",
+      "best_veridion_id": "427adc04-e7a9-11ec-b6b7-8f4fbf416354",
+      "best_company_name": "Vision_Smart_Batteries_Backup_Power",
+      "best_score": 0.875,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "449",
+      "input_company_name": "Shenzhen Sdmc Technology Co., Ltd",
+      "best_veridion_id": "f78384d3-0673-11ec-99bb-f15d4681cfe6",
+      "best_company_name": "SDMC Technology",
+      "best_score": 0.9551,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "45",
+      "input_company_name": "APPLE DISTRIBUTION INTERNATIONAL LIMITED",
+      "best_veridion_id": "e4744ce0-e02d-11ec-8554-6d1a894ea0c5",
+      "best_company_name": "Naturliga Bloggen",
+      "best_score": 0.9167,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "450",
+      "input_company_name": "SHENZHEN SKYWORTH DIGITAL TECHNOLOGY CO., LTD.",
+      "best_veridion_id": "9b5c0de3-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "SKYWORTH",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "452",
+      "input_company_name": "Shuangdeng Group Co., Ltd.",
+      "best_veridion_id": "2f5615e0-0d48-11ec-baff-b3f7938105ab",
+      "best_company_name": "Shuangdeng Group",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "455",
+      "input_company_name": "Sievo Oy",
+      "best_veridion_id": "a823b0f3-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Sievo Bucharest Office",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "457",
+      "input_company_name": "SILLEHOVED ApS",
+      "best_veridion_id": "ab1c21c0-f8b5-11ed-a8b3-7b4d48a6e9d9",
+      "best_company_name": "Sillehoved",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "46",
+      "input_company_name": "Apple Malaysia Sdn. Bhd.",
+      "best_veridion_id": "50c0e708-22bf-11ec-9024-ef7bc13965aa",
+      "best_company_name": "Apple Malaysia Sdn Bhd.",
+      "best_score": 0.8976,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "461",
+      "input_company_name": "SKYCALL AS",
+      "best_veridion_id": "8a5c3f6b-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Skycall AS",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "463",
+      "input_company_name": "SMART TECHNOLOGIES (BD) LIMITED",
+      "best_veridion_id": "0a1dd0f8-0c3c-11ec-9c32-23568e38acee",
+      "best_company_name": "Boolean Technologies BD",
+      "best_score": 0.8606,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "465",
+      "input_company_name": "SNOW SOFTWARE AB",
+      "best_veridion_id": "d7fdc096-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "SNOW SOFTWARE",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "469",
+      "input_company_name": "SOFTWAREONE NORWAY AS",
+      "best_veridion_id": "ca236fc9-1b01-11ec-893d-41807d3de292",
+      "best_company_name": "SoftwareONE Norge AS",
+      "best_score": 0.8557,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "472",
+      "input_company_name": "South Pole Sweden AB",
+      "best_veridion_id": "2c51a7ea-d88d-11ec-8458-930fb706770a",
+      "best_company_name": "South Pole",
+      "best_score": 0.8778,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "474",
+      "input_company_name": "Splunk Inc.",
+      "best_veridion_id": "713b7286-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "SPLUNK",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "475",
+      "input_company_name": "SPORTS STAR INTERNATIONAL (PRIVATE) LTD.",
+      "best_veridion_id": "d37465b0-a80f-11ed-b232-0f468bf4ec07",
+      "best_company_name": "SportStar Club Industries",
+      "best_score": 0.8864,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "477",
+      "input_company_name": "SQUARETRADE LIMITED",
+      "best_veridion_id": "2c43d957-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "SquareTrade",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "478",
+      "input_company_name": "Starcom FZ-LLC",
+      "best_veridion_id": "715a75a2-08e9-11ee-ae0e-4f53274d777f",
+      "best_company_name": "Starcominfo",
+      "best_score": 0.8557,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "481",
+      "input_company_name": "STORM COMMUNICATIONS AS",
+      "best_veridion_id": "778a3f93-f35c-11ee-a2cf-e34c0e809adb",
+      "best_company_name": "Storm Communications",
+      "best_score": 0.9167,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "485",
+      "input_company_name": "Swichtec Power Systems Sdn. Bhd.",
+      "best_veridion_id": "324b1f73-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Swichtec Power Systems",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "486",
+      "input_company_name": "Syarikat Takaful Malaysia Keluarga Berhad",
+      "best_veridion_id": "eb329782-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "TAKAFUL MALAYSIA",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "487",
+      "input_company_name": "SYNIVERSE COMMUNICATIONS, LLC",
+      "best_veridion_id": "84e29359-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Syniverse",
+      "best_score": 0.9309,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "488",
+      "input_company_name": "Systems Limited",
+      "best_veridion_id": "89ddebb2-2d1c-11ed-b4b4-db89613290cb",
+      "best_company_name": "B2B Systems",
+      "best_score": 0.8889,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "490",
+      "input_company_name": "T/A POL AS",
+      "best_veridion_id": "389f973e-01ee-11ec-8b61-35bce24791d3",
+      "best_company_name": "POL",
+      "best_score": 0.944,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "493",
+      "input_company_name": "Talentech ApS",
+      "best_veridion_id": "14426861-22ee-11ec-9e3b-1143ee662a91",
+      "best_company_name": "Talentech Denmark",
+      "best_score": 0.9662,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "494",
+      "input_company_name": "TAMPNET AS",
+      "best_veridion_id": "ef6e1e50-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Tampnet AS",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "496",
+      "input_company_name": "TATA COMMUNICATIONS INTERNATIONAL PTE. LTD.",
+      "best_veridion_id": "2b145a02-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "TATA COMMUNICATIONS DIGO",
+      "best_score": 0.85,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "5",
+      "input_company_name": "3DEGREES GROUP, INC.",
+      "best_veridion_id": "df61d790-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "3Degrees Inc.",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "501",
+      "input_company_name": "TEALIUM INC.",
+      "best_veridion_id": "e99d2a75-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "TEALIUM",
+      "best_score": 0.9796,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "502",
+      "input_company_name": "TEAM INTERNATIONAL SERVICES, INC.",
+      "best_veridion_id": "2d63c842-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "TEAM International",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "505",
+      "input_company_name": "Tecnotree Oyj",
+      "best_veridion_id": "bd9ea750-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Tecnotree",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "507",
+      "input_company_name": "Telekom Malaysia Berhad",
+      "best_veridion_id": "1b0fb400-a7d5-11ed-9228-6df634a34cc8",
+      "best_company_name": "TM Global",
+      "best_score": 0.884,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "508",
+      "input_company_name": "TELENOR SHARED SERVICES DENMARK A/S",
+      "best_veridion_id": "bb9fa300-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Telenor",
+      "best_score": 0.8577,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "509",
+      "input_company_name": "TELENOR ASA",
+      "best_veridion_id": "18792b00-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Telenor",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "510",
+      "input_company_name": "TELENOR BROADCAST HOLDING AS",
+      "best_veridion_id": "342de933-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Telenor Satellite",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "511",
+      "input_company_name": "Telenor Connexion AB",
+      "best_veridion_id": "060fe172-93e5-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Telenor",
+      "best_score": 0.9333,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "512",
+      "input_company_name": "TELENOR D.O.O. BEOGRAD",
+      "best_veridion_id": "9ca9c0c6-aa7c-11ec-a638-89115c56d9b3",
+      "best_company_name": "Yettel",
+      "best_score": 0.8643,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "514",
+      "input_company_name": "TELENOR DIGITAL AS",
+      "best_veridion_id": "0e5f5346-ef74-11ee-a589-df5b398caaa4",
+      "best_company_name": "Telenor Towers",
+      "best_score": 0.8966,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "515",
+      "input_company_name": "TELENOR FIBER AS",
+      "best_veridion_id": "0e5f5346-ef74-11ee-a589-df5b398caaa4",
+      "best_company_name": "Telenor Towers",
+      "best_score": 0.9155,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "519",
+      "input_company_name": "TELENOR GLOBAL SERVICES AS",
+      "best_veridion_id": "d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b",
+      "best_company_name": "Telenor Linx",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "520",
+      "input_company_name": "Telenor Magyarorszag Zrt.",
+      "best_veridion_id": "b00e334a-bfb1-11ec-b414-e9c9ba937bb9",
+      "best_company_name": "Yettel Hungary",
+      "best_score": 0.8754,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "521",
+      "input_company_name": "TELENOR NORGE AS",
+      "best_veridion_id": "f78e0b4a-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Telenor Norges",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "522",
+      "input_company_name": "TELENOR PAKISTAN",
+      "best_veridion_id": "b69c114f-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Telenor Pakistan",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "524",
+      "input_company_name": "TELENOR REAL ESTATE AS",
+      "best_veridion_id": "18792b00-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Telenor",
+      "best_score": 0.8792,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "525",
+      "input_company_name": "Telenor Shared Services AS",
+      "best_veridion_id": "d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b",
+      "best_company_name": "Telenor Linx",
+      "best_score": 0.9046,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "527",
+      "input_company_name": "TELENOR SVALBARD AS",
+      "best_veridion_id": "474357e4-17e8-11ec-b872-5febabff3ecb",
+      "best_company_name": "Svalbard",
+      "best_score": 0.9467,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "528",
+      "input_company_name": "TELETEAMET A/S",
+      "best_veridion_id": "a84b4151-0da2-11ec-9b20-fda7bd57cf2c",
+      "best_company_name": "Teleteamet A/S.",
+      "best_score": 0.94,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "529",
+      "input_company_name": "Teliti Teknik Sdn Bhd",
+      "best_veridion_id": "bdf9ef01-b77a-11ed-be56-5737ab22b0ef",
+      "best_company_name": "TELITI TEKNIK",
+      "best_score": 0.8821,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "53",
+      "input_company_name": "Atea A/S",
+      "best_veridion_id": "431d0020-93e5-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "Atea Danmark",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "531",
+      "input_company_name": "Thailife Insurance Public Company Limited",
+      "best_veridion_id": "22d880ae-93e5-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Thai Life Insurance",
+      "best_score": 0.9001,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "533",
+      "input_company_name": "GEMALTO NORGE AS",
+      "best_veridion_id": "88ebf1ce-3a02-11ee-94b5-fd90c5a93d00",
+      "best_company_name": "Gemalto Norge AS",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "537",
+      "input_company_name": "TINEX GROUP AS",
+      "best_veridion_id": "e8cae664-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "TINEX Group",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "538",
+      "input_company_name": "Tm Technology Services Sdn. Bhd.",
+      "best_veridion_id": "2fc4267e-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "TM One",
+      "best_score": 0.8794,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "54",
+      "input_company_name": "ATEA AS",
+      "best_veridion_id": "c9fab753-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Atea Logistics",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "542",
+      "input_company_name": "Tradium, Erhvervsskole og - gymnasier, Randers S/I",
+      "best_veridion_id": "ac3604e6-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Tradium",
+      "best_score": 0.859,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "543",
+      "input_company_name": "TRANSMODE SYSTEMS AB",
+      "best_veridion_id": "7ee55f4b-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Transmode",
+      "best_score": 0.9624,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "545",
+      "input_company_name": "Trifork A/S",
+      "best_veridion_id": "0bbb730a-93e5-11eb-be3a-7f925cb94351",
+      "best_company_name": "Trifork Academy",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "547",
+      "input_company_name": "TRUSTZONE A/S",
+      "best_veridion_id": "8b944a32-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "TRUSTZONE",
+      "best_score": 0.9674,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "549",
+      "input_company_name": "TT-NETVAERKET P/S",
+      "best_veridion_id": "f1ca36c3-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "TT Network",
+      "best_score": 0.8832,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "55",
+      "input_company_name": "Atea Sverige AB",
+      "best_veridion_id": "f0c60d30-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Atea Sverige",
+      "best_score": 0.8538,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "550",
+      "input_company_name": "TUTELA TECHNOLOGIES LTD.",
+      "best_veridion_id": "c5b76852-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Tutela",
+      "best_score": 0.9169,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "551",
+      "input_company_name": "TXO SYSTEMS LTD",
+      "best_veridion_id": "a4e5eb10-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "TXO Systems",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "552",
+      "input_company_name": "UIPATH SRL",
+      "best_veridion_id": "fbd80a51-3243-11ec-9985-d11c4bd35db5",
+      "best_company_name": "UiPath Foundation",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "554",
+      "input_company_name": "UNITED INFORMATION HIGHWAY CO., LTD.",
+      "best_veridion_id": "2950b10d-93e5-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "UIH",
+      "best_score": 0.8976,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "556",
+      "input_company_name": "UTEL AS",
+      "best_veridion_id": "e5d58700-d139-11ec-90aa-d5cfd1428197",
+      "best_company_name": "Utel AS",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "562",
+      "input_company_name": "Viaplay Group AB (publ)",
+      "best_veridion_id": "a8089090-d8d5-11ec-a2a7-a103c2828e6a",
+      "best_company_name": "Viaplay Group",
+      "best_score": 0.8891,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "565",
+      "input_company_name": "VOXOGO ApS",
+      "best_veridion_id": "ed5cca83-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Voxogo Aps. Store Kongensgade",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "566",
+      "input_company_name": "WATCHDATA TECHNOLOGIES PTE LTD",
+      "best_veridion_id": "f3e108dc-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Watchdata",
+      "best_score": 0.95,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "568",
+      "input_company_name": "Waystream AB",
+      "best_veridion_id": "c179226e-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Waystream",
+      "best_score": 0.8538,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "569",
+      "input_company_name": "WIDEROE AS",
+      "best_veridion_id": "85da39b1-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Widerøes Flyveselskap",
+      "best_score": 0.9828,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "57",
+      "input_company_name": "ATREBO SL",
+      "best_veridion_id": "a32a0a45-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Atrebo",
+      "best_score": 0.8524,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "571",
+      "input_company_name": "WIPRO LIMITED",
+      "best_veridion_id": "e760f611-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "WIPRO",
+      "best_score": 0.8754,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "574",
+      "input_company_name": "WOODLANDS TRANSPORT SOLUTIONS PTE. LTD.",
+      "best_veridion_id": "3a3d6cb0-93e5-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Woodlands Transport",
+      "best_score": 0.88,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "575",
+      "input_company_name": "WORKDAY LIMITED",
+      "best_veridion_id": "8c15d642-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Workday",
+      "best_score": 0.908,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "576",
+      "input_company_name": "WTW REAL ESTATE SDN. BHD.",
+      "best_veridion_id": "bb46d4a4-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "CBRE WTW",
+      "best_score": 0.9194,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "577",
+      "input_company_name": "XIT SOFTWARE ApS",
+      "best_veridion_id": "ae1ecc30-0c00-11ec-882c-e7dd96ffa691",
+      "best_company_name": "xIT Software",
+      "best_score": 0.975,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "578",
+      "input_company_name": "Yangtze Optical Fibre And Cable Joint Stock Ltd.",
+      "best_veridion_id": "821876c0-93e4-11eb-b997-8dd98d09cf25",
+      "best_company_name": "YOFC",
+      "best_score": 0.95,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "580",
+      "input_company_name": "ZALARIS HR SERVICES DANMARK A/S",
+      "best_veridion_id": "1965cb44-f87f-11ed-ab94-9d382b3b5926",
+      "best_company_name": "Zalaris HR Services Danmark A/S.",
+      "best_score": 0.8635,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "583",
+      "input_company_name": "Zalaris HR Services Sverige AB",
+      "best_veridion_id": "12e5a0a4-f5c3-11ed-88cc-c9466c597c9c",
+      "best_company_name": "Zalaris HR Services Sverige AB.",
+      "best_score": 0.8944,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "585",
+      "input_company_name": "ZHONGXING TELECOM PAKISTAN (PRIVATE) LIMITED",
+      "best_veridion_id": "4d56b450-e160-11eb-affd-256fd8cf1b98",
+      "best_company_name": "Lahore Warehouse pko3",
+      "best_score": 0.9,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "589",
+      "input_company_name": "Zte Corporation",
+      "best_veridion_id": "a68dcec0-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "ZTE",
+      "best_score": 0.9,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "6",
+      "input_company_name": "3Step IT Group Oy",
+      "best_veridion_id": "359bd116-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "3Step IT Group",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "62",
+      "input_company_name": "Axteq ApS",
+      "best_veridion_id": "79b2afc2-9ba7-11ec-81bb-a98020a63841",
+      "best_company_name": "Axteq",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "63",
+      "input_company_name": "Az-Technology Sdn. Bhd.",
+      "best_veridion_id": "eea35cb5-1206-11ec-a59d-d5061f333c7e",
+      "best_company_name": "AZ Technology",
+      "best_score": 0.9286,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "64",
+      "input_company_name": "BAE SYSTEMS APPLIED INTELLIGENCE (INTERNATIONAL) LIMITED",
+      "best_veridion_id": "3ea0da62-8ab7-11ec-ac1c-2de22eb6a532",
+      "best_company_name": "BAE Systems Applied Intelligence",
+      "best_score": 0.9378,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "65",
+      "input_company_name": "BASICO P/S",
+      "best_veridion_id": "bb360bc2-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Basico",
+      "best_score": 0.98,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "69",
+      "input_company_name": "BCD N.V.",
+      "best_veridion_id": "05804ba6-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "BCD",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "70",
+      "input_company_name": "BEAT A/S",
+      "best_veridion_id": "c62a45a0-6cf1-11ec-bd63-974170f7dbf6",
+      "best_company_name": "Beat",
+      "best_score": 0.925,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "71",
+      "input_company_name": "Beijing Dynamic Power Co., Ltd",
+      "best_veridion_id": "2be6c530-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Beijing Dynamic Power Co. Ltd Myanmar Branch",
+      "best_score": 0.9366,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "72",
+      "input_company_name": "BIGID INC.",
+      "best_veridion_id": "db47e29b-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "BigID",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "73",
+      "input_company_name": "Binkies Holding B.V.",
+      "best_veridion_id": "8bd572a1-01b3-11ef-a950-57d6400676e3",
+      "best_company_name": "Binkies",
+      "best_score": 0.8527,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "74",
+      "input_company_name": "BLACKWOOD SEVEN A/S",
+      "best_veridion_id": "0cb674d5-93e5-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Blackwood Seven",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "75",
+      "input_company_name": "Blom Soefeldt - Erhvervspsykologisk radgivning",
+      "best_veridion_id": "1f377b2b-0c41-11ec-b09d-95ba7b1bb140",
+      "best_company_name": "Blom Søefeldt - Erhvervspsykologisk Rådgivning",
+      "best_score": 0.8826,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "76",
+      "input_company_name": "BOOST AI AS",
+      "best_veridion_id": "f6ae0b86-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Boost",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "78",
+      "input_company_name": "Braathens Regional Airways AB",
+      "best_veridion_id": "6d7bab68-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "BRA",
+      "best_score": 0.9388,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "79",
+      "input_company_name": "BRAINCHILD COMMUNICATIONS PAKISTAN (PVT.) LIMITED",
+      "best_veridion_id": "efc08410-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Brainchild Communications Pakistan",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "80",
+      "input_company_name": "Brobizz A/S",
+      "best_veridion_id": "f6c033f6-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Brobizz",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "82",
+      "input_company_name": "Bynder Holding B.V.",
+      "best_veridion_id": "2a0c38dd-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Bynder",
+      "best_score": 0.944,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "84",
+      "input_company_name": "CAMPANA GROUP PTE. LTD.",
+      "best_veridion_id": "73d641b5-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Campana Group",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "85",
+      "input_company_name": "CBRE AS",
+      "best_veridion_id": "9dc12706-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "CBRE Norway",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "86",
+      "input_company_name": "CBRE Teknisk Servicepartner A/S",
+      "best_veridion_id": "57918a20-a8bb-11ed-9a6b-af642bb25f66",
+      "best_company_name": "CBRE Teknisk servicepartner",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "87",
+      "input_company_name": "CELLUSYS LIMITED",
+      "best_veridion_id": "f0e66671-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Cellusys",
+      "best_score": 0.9536,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "89",
+      "input_company_name": "CETIN Hungary Zrt.",
+      "best_veridion_id": "ffcc1654-120e-11ec-8f83-091abf327b82",
+      "best_company_name": "CETIN Hungary",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "9",
+      "input_company_name": "AALBORG CITY",
+      "best_veridion_id": "272b8711-93e5-11eb-8e19-198fb02d6f96",
+      "best_company_name": "AALBORG CITY",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "90",
+      "input_company_name": "CHINA TELECOM GLOBAL LTD",
+      "best_veridion_id": "26c39d80-93e5-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "China Telecom Global",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "92",
+      "input_company_name": "CHUBB GLOBAL RISK ADVISORS PTE. LTD.",
+      "best_veridion_id": "4db78ad2-c000-11ec-8d01-9b40ae94c55f",
+      "best_company_name": "Chubb Global Risk Advisors",
+      "best_score": 0.9333,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "93",
+      "input_company_name": "CIBICOM SERVICES A/S",
+      "best_veridion_id": "23947da4-93e5-11eb-a33a-a3dfba582839",
+      "best_company_name": "Cibicom",
+      "best_score": 1.0,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "94",
+      "input_company_name": "CIENA LIMITED",
+      "best_veridion_id": "a1ba9bc3-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Ciena BR",
+      "best_score": 0.9154,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "97",
+      "input_company_name": "CITERO AS",
+      "best_veridion_id": "14fe8332-93e5-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Citero",
+      "best_score": 1.0,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "98",
+      "input_company_name": "CLOUDERA, INC.",
+      "best_veridion_id": "def72ee7-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "ClouderaNOW24",
+      "best_score": 0.925,
+      "needs_review": false
+    }
+  ],
+  "tier_2": [
+    {
+      "input_row_key": "0",
+      "input_company_name": "24-SEVEN MEDIA NETWORK (PRIVATE) LIMITED",
+      "best_veridion_id": "26e22210-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "New Millennium Network",
+      "best_score": 0.7752,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "10",
+      "input_company_name": "ACCENTURE SERVICES AS",
+      "best_veridion_id": "182e8830-1b02-11ec-81d0-432e4ac5b2cc",
+      "best_company_name": "Accenture Norge",
+      "best_score": 0.6424,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "102",
+      "input_company_name": "COMMSCOPE SOLUTIONS SINGAPORE PTE. LTD.",
+      "best_veridion_id": "02bc49a3-93e5-11eb-b89f-536884b3e7dd",
+      "best_company_name": "HOMENET",
+      "best_score": 0.8023,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "103",
+      "input_company_name": "CommScope Technologies AG",
+      "best_veridion_id": "9a166e87-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Internationales Steuerseminar Schweiz",
+      "best_score": 0.6996,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "104",
+      "input_company_name": "COMMSCOPE TECHNOLOGIES LLC",
+      "best_veridion_id": "0094d3b3-1b06-11ec-8d54-8181ab1eaaa9",
+      "best_company_name": "CommScope",
+      "best_score": 0.7858,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "106",
+      "input_company_name": "CONSCIA DANMARK A/S",
+      "best_veridion_id": "33c93c45-a7e0-11ef-af89-216a077ca7fb",
+      "best_company_name": "Conscia Danmark A/S.",
+      "best_score": 0.7313,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "11",
+      "input_company_name": "Accutics ApS",
+      "best_veridion_id": "347c7e63-93e5-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Accutics",
+      "best_score": 0.8081,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "111",
+      "input_company_name": "CRAYON A/S",
+      "best_veridion_id": "cd6d59f7-db91-11ed-94cd-43d0fd86d1aa",
+      "best_company_name": "Crayon Cloud Day 2018",
+      "best_score": 0.7198,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "116",
+      "input_company_name": "CUSHMAN & WAKEFIELD SERVICES (THAILAND) CO., LTD.",
+      "best_veridion_id": "e8e82741-5871-11ec-b633-39790144a985",
+      "best_company_name": "Cushman & Wakefield Services Thailand Co. Ltd.",
+      "best_score": 0.782,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "118",
+      "input_company_name": "BONNIER BUSINESS PRESS A/S",
+      "best_veridion_id": "3d8c97b4-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Vi I Villa",
+      "best_score": 0.7154,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "119",
+      "input_company_name": "DAILY JURRAT",
+      "best_veridion_id": "afbca972-26df-11ef-b361-c186349e3efa",
+      "best_company_name": "Sonu Car Wrap",
+      "best_score": 0.7134,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "120",
+      "input_company_name": "Dansk Kredit Rad",
+      "best_veridion_id": "070edae0-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Dansk Kredit Råd",
+      "best_score": 0.7307,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "125",
+      "input_company_name": "DEKO-STYLE V/ANJA GRONNE",
+      "best_veridion_id": "2840eeb8-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Deko Style",
+      "best_score": 0.8448,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "128",
+      "input_company_name": "Dell Corporation (Thailand) Co Ltd",
+      "best_veridion_id": "19b0d795-59c6-11ed-befb-0d84f255ed04",
+      "best_company_name": "Dell",
+      "best_score": 0.638,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "129",
+      "input_company_name": "DELL PRODUCTS",
+      "best_veridion_id": "db126bb1-6d0e-11ec-bd4d-65aaf75c66b8",
+      "best_company_name": "DELL Repairs",
+      "best_score": 0.8286,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "13",
+      "input_company_name": "ACOME XINTAI CABLES CO., LTD.",
+      "best_veridion_id": "1000ca72-f7d7-11ed-bb8f-e9ec1594da2e",
+      "best_company_name": "Acome Xintai Cables Co. Ltd.",
+      "best_score": 0.6714,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "130",
+      "input_company_name": "DELOITTE ADVOKATFIRMA AS",
+      "best_veridion_id": "b656cae1-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Deloitte Corporate Finance Norway",
+      "best_score": 0.8292,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "132",
+      "input_company_name": "Deloitte Consulting (Sea) Sdn. Bhd.",
+      "best_veridion_id": "4d8576a2-14c1-11ee-98f2-2b13cee7793d",
+      "best_company_name": "Deloitte Consulting Malaysia Sdn Bhd.",
+      "best_score": 0.8192,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "134",
+      "input_company_name": "DELTA EJENDOM, AALBORG A/S",
+      "best_veridion_id": "129d6dae-cfda-11ec-b607-a9049a683258",
+      "best_company_name": "Aalborg Stilladser",
+      "best_score": 0.6973,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "137",
+      "input_company_name": "DHL EXPRESS (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "2d504056-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "ThaiExpress",
+      "best_score": 0.7788,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "142",
+      "input_company_name": "DK HOSTMASTER A/S",
+      "best_veridion_id": "2015b020-725d-11ec-8323-2bafca655da8",
+      "best_company_name": "ANDERS LASSEN FONDEN",
+      "best_score": 0.7058,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "145",
+      "input_company_name": "DET NORSKE VERITAS, BUSINESS ASSURANCE, DANMARK A/S",
+      "best_veridion_id": "eaf12dc2-0cae-11ec-b624-5bdca4509f94",
+      "best_company_name": "Assurance Partner",
+      "best_score": 0.6335,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "146",
+      "input_company_name": "Dtac Trinet Co Ltd",
+      "best_veridion_id": "5ed6dfd6-205c-11ee-8d01-ef4abbbd90e4",
+      "best_company_name": "Dtac-trinet",
+      "best_score": 0.6267,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "148",
+      "input_company_name": "DXC TECHNOLOGY NORGE AS",
+      "best_veridion_id": "267c3447-93e5-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "Fjordkraft",
+      "best_score": 0.7344,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "149",
+      "input_company_name": "DXC Technology Sverige AB",
+      "best_veridion_id": "f19d20b5-250a-11ec-b70f-ed0ff919fa1a",
+      "best_company_name": "DXC Technology Sverige AB.",
+      "best_score": 0.7667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "15",
+      "input_company_name": "ADECCO A/S",
+      "best_veridion_id": "0f6f7a53-93e5-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Adecco Fredericia",
+      "best_score": 0.7214,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "150",
+      "input_company_name": "Dynamic-Telecommunication Sdn. Bhd.",
+      "best_veridion_id": "6fef3cc3-499f-11ee-955d-cffc14e1ac7f",
+      "best_company_name": "Dynamic-Telecommunication Sdn Bhd.",
+      "best_score": 0.761,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "151",
+      "input_company_name": "EASTCOMPEACE (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "8f8f8cf9-03e0-11ec-ac6b-6d73d9b682b2",
+      "best_company_name": "Eastcompeace",
+      "best_score": 0.785,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "157",
+      "input_company_name": "Edotco Group Sdn. Bhd.",
+      "best_veridion_id": "c01a55bf-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "EDOTCO Group",
+      "best_score": 0.7322,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "158",
+      "input_company_name": "EDOTCO TOWERS PAKISTAN (PRIVATE) LIMITED",
+      "best_veridion_id": "02a936d3-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Pharma Consultant Pakistan",
+      "best_score": 0.8065,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "159",
+      "input_company_name": "Egencia Denmark A/S",
+      "best_veridion_id": "386ddce7-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Egencia",
+      "best_score": 0.7893,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "161",
+      "input_company_name": "EGENCIA NORWAY AS",
+      "best_veridion_id": "06e4ced6-ff7f-11eb-84ab-359586b9329a",
+      "best_company_name": "Egencia",
+      "best_score": 0.7553,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "162",
+      "input_company_name": "Egencia Sweden AB",
+      "best_veridion_id": "49c538c1-0505-11ec-8ca3-7ba9e5b40c47",
+      "best_company_name": "Egencia Switzerland",
+      "best_score": 0.6317,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "164",
+      "input_company_name": "ELGIGANTEN GROSSIST A/S",
+      "best_veridion_id": "6cc5eff0-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Elgiganten",
+      "best_score": 0.7655,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "167",
+      "input_company_name": "ENETEK POWER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA",
+      "best_veridion_id": "4c8cde11-06aa-11ec-8da3-8f63cedeb51d",
+      "best_company_name": "POWER HOLDING Spółka",
+      "best_score": 0.6168,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "168",
+      "input_company_name": "ENERGI HOBRO TELE A/S",
+      "best_veridion_id": "048d6286-247d-11ed-94bd-fb4903e54c24",
+      "best_company_name": "Energimidt",
+      "best_score": 0.8417,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "169",
+      "input_company_name": "Enreach Campaigns A/S",
+      "best_veridion_id": "dd63e4c0-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Campaigns",
+      "best_score": 0.7566,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "17",
+      "input_company_name": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+      "best_veridion_id": "099ed3a8-1afb-11ec-a882-057f42292856",
+      "best_company_name": "Adobe Systems Software Ireland",
+      "best_score": 0.77,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "170",
+      "input_company_name": "Ericsson (Malaysia) Sdn. Bhd.",
+      "best_veridion_id": "1b8f0f20-2504-11ec-87f0-9df72566ba84",
+      "best_company_name": "Ericsson",
+      "best_score": 0.6372,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "171",
+      "input_company_name": "Ericsson (Thailand) Limited",
+      "best_veridion_id": "d2916f52-250a-11ec-8093-db09f614eb78",
+      "best_company_name": "Ericsson Thailand Ltd.",
+      "best_score": 0.7706,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "173",
+      "input_company_name": "ERICSSON AS",
+      "best_veridion_id": "59fc604b-0a0c-11ec-b778-a7702621dbc3",
+      "best_company_name": "ERICSSON & GEHRKEN",
+      "best_score": 0.7664,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "174",
+      "input_company_name": "ERICSSON DANMARK A/S",
+      "best_veridion_id": "36729930-2d35-11ed-98d8-c5babc9e48bf",
+      "best_company_name": "Ericsson",
+      "best_score": 0.66,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "175",
+      "input_company_name": "ERNST & YOUNG LLP",
+      "best_veridion_id": "dc00b260-12b0-11ec-a67a-6968e4a83bb0",
+      "best_company_name": "Ernst Technologies",
+      "best_score": 0.5294,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "176",
+      "input_company_name": "EY Godkendt Revisionspartnerselskab",
+      "best_veridion_id": "70ee15d2-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "One Revision Statsautoriseret Revisionspartnerselskab",
+      "best_score": 0.7502,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "18",
+      "input_company_name": "ADVANCED DIGITAL BROADCAST SA",
+      "best_veridion_id": "170bf945-d904-11ec-97fb-31cc4a312a12",
+      "best_company_name": "Advanced Digital Broadcast Holdings SA.",
+      "best_score": 0.7631,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "181",
+      "input_company_name": "EWORK NORDIC ApS",
+      "best_veridion_id": "c2b5c128-93e4-11eb-8ad6-7326edce8d21",
+      "best_company_name": "NORDIC MEDICAL SOLUTIONS",
+      "best_score": 0.8254,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "182",
+      "input_company_name": "EWORK GROUP NORWAY AS",
+      "best_veridion_id": "ef614d16-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Universal Music",
+      "best_score": 0.7768,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "183",
+      "input_company_name": "EXFO Ltd.",
+      "best_veridion_id": "3034bc10-74ad-11ed-9364-a958028bfff1",
+      "best_company_name": "EXFO Finland Oy.",
+      "best_score": 0.795,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "184",
+      "input_company_name": "EXIDE TECHNOLOGIES AS",
+      "best_veridion_id": "4492f480-6dc1-11ec-8496-47d4a2350ae0",
+      "best_company_name": "Exide technologies AS avd Stavanger",
+      "best_score": 0.7682,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "185",
+      "input_company_name": "EXPRESS PUBLICATIONS (PVT.) LIMITED",
+      "best_veridion_id": "14903104-93e5-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Al Huda Publications",
+      "best_score": 0.8462,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "187",
+      "input_company_name": "F5 NETWORKS LIMITED",
+      "best_veridion_id": "631c5ae7-e7f1-11ec-ad32-8d2a499c20f7",
+      "best_company_name": "F5 Networks Inc.",
+      "best_score": 0.675,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "188",
+      "input_company_name": "FACEBOOK IRELAND LIMITED",
+      "best_veridion_id": "0095c4ef-a7e8-11ef-9380-296953288b8e",
+      "best_company_name": "Base Furnishings",
+      "best_score": 0.7859,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "192",
+      "input_company_name": "Fiberail Sdn. Bhd.",
+      "best_veridion_id": "121312f5-0a64-11ec-8417-691c8cf7be2f",
+      "best_company_name": "Marniq Bersatu",
+      "best_score": 0.8152,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "194",
+      "input_company_name": "DANSK HALON TEKNIK ApS",
+      "best_veridion_id": "149e2513-aac5-11ef-8555-0dd834e09bbc",
+      "best_company_name": "Dansk Iso Teknik",
+      "best_score": 0.7721,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "196",
+      "input_company_name": "SYKES ENTERPRISES NORWAY AS",
+      "best_veridion_id": "33003ea0-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Dalen legesenter",
+      "best_score": 0.6973,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "197",
+      "input_company_name": "GARTNER ADVISORY (SINGAPORE) PTE LTD",
+      "best_veridion_id": "4b912e03-2d51-11ed-9dca-a136f2c2d761",
+      "best_company_name": "AEC Technical Advisory",
+      "best_score": 0.7676,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "199",
+      "input_company_name": "GBT TRAVEL SERVICES UK LIMITED",
+      "best_veridion_id": "85de0a40-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Lawyers Travel",
+      "best_score": 0.7089,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "203",
+      "input_company_name": "GLOBALCONNECT A/S",
+      "best_veridion_id": "d9a64075-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "GlobalConnect",
+      "best_score": 0.75,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "207",
+      "input_company_name": "Google Asia Pacific Pte. Ltd.",
+      "best_veridion_id": "1d514729-01ae-11ef-ba8c-a5c322c4d97c",
+      "best_company_name": "Google Asia Pacific Pte. Ltd.",
+      "best_score": 0.6922,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "211",
+      "input_company_name": "GRAMEENPHONE LTD",
+      "best_veridion_id": "0e257043-dc98-11ef-b8b0-a1dc081da81f",
+      "best_company_name": "Grameenphone Centre",
+      "best_score": 0.8477,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "212",
+      "input_company_name": "Grassfish Denmark ApS",
+      "best_veridion_id": "09dabf8f-02f4-11ed-97ce-2bd0fada5731",
+      "best_company_name": "Jysk Auto ApS.",
+      "best_score": 0.7302,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "214",
+      "input_company_name": "GreenMind A/S",
+      "best_veridion_id": "7f603490-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "GreenMind Aalborg",
+      "best_score": 0.7757,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "218",
+      "input_company_name": "HE SIKRING A/S",
+      "best_veridion_id": "8240e654-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "AL-SIKRING",
+      "best_score": 0.7538,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "225",
+      "input_company_name": "Hewlett-Packard (M) Sdn Bhd",
+      "best_veridion_id": "c4a8edac-a10f-11ed-8865-3b27972b8eff",
+      "best_company_name": "Hewlett-Packard M Sdn. Bhd.",
+      "best_score": 0.7122,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "226",
+      "input_company_name": "Hewlett-Packard (Thailand) Ltd.",
+      "best_veridion_id": "b4aa7732-5f7b-11ed-9ad1-5ba8e7935b78",
+      "best_company_name": "Thailand Insurance Symposium 2022",
+      "best_score": 0.7354,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "227",
+      "input_company_name": "HEWLETT-PACKARD ApS",
+      "best_veridion_id": "571d319b-1e68-11ee-8977-f9df9a4bf47f",
+      "best_company_name": "Hewlett-Packard ApS.",
+      "best_score": 0.6981,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "228",
+      "input_company_name": "HEWLETT-PACKARD NORGE AS",
+      "best_veridion_id": "00bb2912-918f-11ed-b02c-eb054ee9ca4a",
+      "best_company_name": "Linestore",
+      "best_score": 0.7114,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "229",
+      "input_company_name": "Hewlett Packard Singapore (Sales) Pte., Ltd.",
+      "best_veridion_id": "d3c03269-e0ca-11ee-af37-875b13c328d9",
+      "best_company_name": "Hewlett Packard Depot Rd",
+      "best_score": 0.6923,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "234",
+      "input_company_name": "HP INC (THAILAND) COMPANY LIMITED",
+      "best_veridion_id": "f6162cf3-5a2d-11ed-be40-7d734d234848",
+      "best_company_name": "HP Inc Thailand Ltd.",
+      "best_score": 0.7114,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "238",
+      "input_company_name": "HP PPS SINGAPORE (SALES) PTE. LTD.",
+      "best_veridion_id": "28cb5283-f474-11ec-9207-43fec1f49158",
+      "best_company_name": "GG Playfest",
+      "best_score": 0.6584,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "24",
+      "input_company_name": "AIA Berhad",
+      "best_veridion_id": "25f047fc-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "AIA PRS",
+      "best_score": 0.8087,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "241",
+      "input_company_name": "HUAWEI TECHNOLOGIES (DENMARK) ApS",
+      "best_veridion_id": "47d1fe26-4a46-11ef-a31d-a303c6a91d6a",
+      "best_company_name": "Huawei Denmark",
+      "best_score": 0.7926,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "242",
+      "input_company_name": "Huawei Technologies (Malaysia) Sdn. Bhd.",
+      "best_veridion_id": "0eaa72e1-bfff-11ec-a989-57067b159e5c",
+      "best_company_name": "Thrive Tech",
+      "best_score": 0.7971,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "243",
+      "input_company_name": "HUAWEI TECHNOLOGIES (THAILAND) CO., LTD.",
+      "best_veridion_id": "8a15fed6-1b00-11ec-9b25-637f12b6c164",
+      "best_company_name": "Huawei Technologies Thailand Company Limited",
+      "best_score": 0.7145,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "245",
+      "input_company_name": "HUAWEI TECHNOLOGIES PAKISTAN (PRIVATE) LIMITED",
+      "best_veridion_id": "ca2f9ba8-8aa4-11ec-9066-739984ffef59",
+      "best_company_name": "HUAWEI Pakistan",
+      "best_score": 0.8155,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "247",
+      "input_company_name": "HUBER+SUHNER A/S",
+      "best_veridion_id": "7d5aecb0-1b05-11ec-88d5-df9161de908b",
+      "best_company_name": "Huber Suhner A/S.",
+      "best_score": 0.7413,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "249",
+      "input_company_name": "HUBER+SUHNER ELECTRONICS PRIVATE LIMITED",
+      "best_veridion_id": "0ac24602-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "HUBER SUHNER Sales Partners",
+      "best_score": 0.5639,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "250",
+      "input_company_name": "Hum Network Limited",
+      "best_veridion_id": "395074a2-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Hum Network",
+      "best_score": 0.8056,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "255",
+      "input_company_name": "OBERTHUR TECHNOLOGIES NORWAY AS",
+      "best_veridion_id": "04ebfae0-93e5-11eb-91fb-73d498260b10",
+      "best_company_name": "Oberthur",
+      "best_score": 0.6158,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "257",
+      "input_company_name": "Imi Mobile Vas Limited",
+      "best_veridion_id": "d17fb890-2507-11ec-af5c-e506962f8a3b",
+      "best_company_name": "Bangla Trac Miaki Vas Limited",
+      "best_score": 0.6857,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "259",
+      "input_company_name": "INDEPENDENT MEDIA CORPORATION (PRIVATE) LIMITED.",
+      "best_veridion_id": "01004641-1dd8-11ef-9268-316fc8e174dd",
+      "best_company_name": "Private Helipad Ali Villa",
+      "best_score": 0.6693,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "263",
+      "input_company_name": "Ingram Micro Mobility Sweden AB",
+      "best_veridion_id": "23bb110e-49a8-11ef-b831-79711486170a",
+      "best_company_name": "INGRAM MICRO NORDIC LOGISTICS AB.",
+      "best_score": 0.6579,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "265",
+      "input_company_name": "INSIDER SECURITY PTE. LTD.",
+      "best_veridion_id": "b99023f2-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "InsiderSecurity",
+      "best_score": 0.7643,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "268",
+      "input_company_name": "Intrum Debt Finance AG",
+      "best_veridion_id": "daa75cd0-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Intrum",
+      "best_score": 0.718,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "269",
+      "input_company_name": "ADVIS A/S",
+      "best_veridion_id": "3c29f631-0c51-11ec-a966-a7729a63d3f1",
+      "best_company_name": "Advisas GmbH",
+      "best_score": 0.5786,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "270",
+      "input_company_name": "IPG MEDIABRANDS (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "920e2840-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Mediabrands",
+      "best_score": 0.8286,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "275",
+      "input_company_name": "ISS GLOBAL A/S",
+      "best_veridion_id": "c2b80b00-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "ISS",
+      "best_score": 0.7611,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "278",
+      "input_company_name": "AEON DANMARK A/S",
+      "best_veridion_id": "3b4ba864-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Jansson El",
+      "best_score": 0.7733,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "279",
+      "input_company_name": "Jastel Network Co Ltd",
+      "best_veridion_id": "7f176bc0-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Jastel",
+      "best_score": 0.8361,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "28",
+      "input_company_name": "ALTAIR GLOBAL RELOCATION SINGAPORE PTE. LTD.",
+      "best_veridion_id": "0a1c6e98-0ef3-11ec-8a5e-a1d19a176204",
+      "best_company_name": "Ecogradia",
+      "best_score": 0.7362,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "282",
+      "input_company_name": "JOBSTREET.COM PTE LTD",
+      "best_veridion_id": "04f6a945-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "International Tax Management",
+      "best_score": 0.7999,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "284",
+      "input_company_name": "JONES LANG LASALLE PROPERTY CONSULTANTS PTE LTD",
+      "best_veridion_id": "a0c7c82f-a62d-11ed-b2cd-53de41d2c5f2",
+      "best_company_name": "Jones Lang Lasalle Property Consultants Pte. Ltd.",
+      "best_score": 0.7868,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "286",
+      "input_company_name": "KAMTOWER DANMARK A/S",
+      "best_veridion_id": "51c74a02-6deb-11ec-96ad-05bd7998a1d5",
+      "best_company_name": "CyberJuice",
+      "best_score": 0.6295,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "290",
+      "input_company_name": "Kerry Logistics Network Limited",
+      "best_veridion_id": "d06cf44c-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Kerry Logistics",
+      "best_score": 0.7846,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "291",
+      "input_company_name": "KINLY HOLDING AS",
+      "best_veridion_id": "cadcb2e7-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Kinly",
+      "best_score": 0.642,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "293",
+      "input_company_name": "KLM-ROYAL DUTCH AIRLINES Filial av utenlandsk foretak.",
+      "best_veridion_id": "db8d8f95-f669-11ed-a149-9b392686bc00",
+      "best_company_name": "Foretak. KLM-Royal Dutch Airlines filial Av utenlandsk",
+      "best_score": 0.814,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "295",
+      "input_company_name": "KMD Venture A/S",
+      "best_veridion_id": "fce64cb2-93e4-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "KMD Kommunedata",
+      "best_score": 0.6862,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "296",
+      "input_company_name": "KODA",
+      "best_veridion_id": "70f73daa-93e4-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Dansk Komponistforening",
+      "best_score": 0.7287,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "297",
+      "input_company_name": "KOLEGRUPPEN OST ApS",
+      "best_veridion_id": "48005fb1-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Kølegruppen Øst ApS.",
+      "best_score": 0.7057,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "298",
+      "input_company_name": "KOMMANDITAKTIESELSKABET FREDERIKSSUND SHOPPINGCENTER",
+      "best_veridion_id": "0682f388-10f5-11ec-9a79-a50f34f12a32",
+      "best_company_name": "Frederikssund ANTI-RUST",
+      "best_score": 0.5719,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "3",
+      "input_company_name": "3 STEP IT AS",
+      "best_veridion_id": "359bd116-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "3Step IT Group",
+      "best_score": 0.6957,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "300",
+      "input_company_name": "Kpmg AS Hovedkontor",
+      "best_veridion_id": "f06c2d62-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Kpmg AS",
+      "best_score": 0.6773,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "303",
+      "input_company_name": "LOXYSOFT AS",
+      "best_veridion_id": "179b9c40-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Bording Cognito AS",
+      "best_score": 0.7346,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "304",
+      "input_company_name": "LEASE PLAN FINANS A/S",
+      "best_veridion_id": "015d4838-69f4-11ec-90e1-2d5acd928949",
+      "best_company_name": "FeetuniqueFollow",
+      "best_score": 0.6717,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "307",
+      "input_company_name": "LINKEDIN IRELAND UNLIMITED COMPANY",
+      "best_veridion_id": "f4d246a0-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "LinkedIn",
+      "best_score": 0.6999,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "308",
+      "input_company_name": "LINKEDIN SINGAPORE PTE. LTD.",
+      "best_veridion_id": "66e03d76-665d-11ee-817f-01351e557207",
+      "best_company_name": "LinkedinSingapore",
+      "best_score": 0.7837,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "309",
+      "input_company_name": "L.M. Ericsson Bangladesh Ltd.",
+      "best_veridion_id": "8fc467df-1b06-11ec-a68d-499e0c2c3a34",
+      "best_company_name": "LM Ericsson Bangladesh Ltd.",
+      "best_score": 0.8474,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "31",
+      "input_company_name": "AMAZON WEB SERVICES EMEA SARL, NORWEGIAN BRANCH",
+      "best_veridion_id": "32ed00ff-ab12-11ef-be34-ede950a69392",
+      "best_company_name": "Amazon E Store",
+      "best_score": 0.7064,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "310",
+      "input_company_name": "SCANOPTIK A/S",
+      "best_veridion_id": "11a3715a-93e5-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Techpartners",
+      "best_score": 0.7134,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "317",
+      "input_company_name": "JLT Denmark A/S",
+      "best_veridion_id": "002ff970-93e5-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Colas Danmark",
+      "best_score": 0.6313,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "318",
+      "input_company_name": "MARSH & MCLENNAN AGENCIES AS",
+      "best_veridion_id": "9ebf87d2-0b0f-11ec-919d-09f69a4e0983",
+      "best_company_name": "Gulbrandsen Agencies",
+      "best_score": 0.7717,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "32",
+      "input_company_name": "AMDOCS DEVELOPMENT LIMITED",
+      "best_veridion_id": "bad43cb0-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Amdocs",
+      "best_score": 0.6044,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "320",
+      "input_company_name": "MAVENIR SYSTEMS AB",
+      "best_veridion_id": "8a8769f3-f8b6-11ed-9214-3d96876bd85b",
+      "best_company_name": "Mavenir Systems AB.",
+      "best_score": 0.7336,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "321",
+      "input_company_name": "MAVENIR SYSTEMS LIMITED",
+      "best_veridion_id": "7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Mavenir",
+      "best_score": 0.7527,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "322",
+      "input_company_name": "MAVENIR SYSTEMS UK LIMITED",
+      "best_veridion_id": "7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Mavenir",
+      "best_score": 0.7527,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "324",
+      "input_company_name": "Media Times Limited",
+      "best_veridion_id": "37de0385-e6d6-11ed-8bb1-3d6aecbca671",
+      "best_company_name": "Media Times Ltd.",
+      "best_score": 0.8175,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "325",
+      "input_company_name": "MEISEL EIENDOM AS",
+      "best_veridion_id": "390b073a-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Lier Planteland",
+      "best_score": 0.7493,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "327",
+      "input_company_name": "MICROSOFT IRELAND OPERATIONS LIMITED",
+      "best_veridion_id": "146bd77c-4d69-11ed-b869-0b9c3de59569",
+      "best_company_name": "Microsoft Ireland Operations",
+      "best_score": 0.8385,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "329",
+      "input_company_name": "MICROSOFT REGIONAL SALES PTE. LTD.",
+      "best_veridion_id": "00a8abe3-93e5-11eb-90d2-e3355a7e800b",
+      "best_company_name": "Tan Rajah & Cheah",
+      "best_score": 0.6818,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "330",
+      "input_company_name": "ABC KANTINEAUTOMATER ApS",
+      "best_veridion_id": "db406877-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "ABC KIDS",
+      "best_score": 0.6781,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "331",
+      "input_company_name": "NW GRUPPEN A/S",
+      "best_veridion_id": "aa736d53-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Miralix",
+      "best_score": 0.7223,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "339",
+      "input_company_name": "NAGARRO AS",
+      "best_veridion_id": "1c63d2ba-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Nagarro",
+      "best_score": 0.6661,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "340",
+      "input_company_name": "NAGARRO ENTERPRISE SERVICES PRIVATE LIMITED",
+      "best_veridion_id": "9e554ce0-9be1-11ec-abc1-152b394c15b6",
+      "best_company_name": "Technowell",
+      "best_score": 0.6775,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "343",
+      "input_company_name": "NEC Scandinavia Aktiebolag",
+      "best_veridion_id": "016a7543-93e5-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Dataphone",
+      "best_score": 0.7521,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "346",
+      "input_company_name": "NERAS DIREKTE AS",
+      "best_veridion_id": "a19f2484-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Neras direkte",
+      "best_score": 0.8125,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "35",
+      "input_company_name": "ANALYSYS MASON AS",
+      "best_veridion_id": "e97d1f55-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Analysys Mason",
+      "best_score": 0.6833,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "351",
+      "input_company_name": "New Skies Satellites B.V.",
+      "best_veridion_id": "1238cd68-9cd4-11ef-b56b-31d2bc338e4f",
+      "best_company_name": "New Skies Satellites B.V.",
+      "best_score": 0.8,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "352",
+      "input_company_name": "NEWS PUBLICATIONS (PRIVATE) LIMITED",
+      "best_veridion_id": "98bdcc4e-0ece-11ec-8f6e-c368f4fbdb63",
+      "best_company_name": "OK! Pakistan",
+      "best_score": 0.6899,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "356",
+      "input_company_name": "NOKIA SERVICES AND NETWORKS MALAYSIA SDN. BHD.",
+      "best_veridion_id": "74601f29-1afc-11ec-aa0f-ab42aaaa4d70",
+      "best_company_name": "Nokia Solutions And Networks Sdn Bhd.",
+      "best_score": 0.724,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "357",
+      "input_company_name": "NOKIA SOLUTIONS AND NETWORKS NORGE AS",
+      "best_veridion_id": "01394ab2-02ed-11ed-ab36-3be868283ba6",
+      "best_company_name": "Fornebu Kiropraktorsenter",
+      "best_score": 0.7018,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "36",
+      "input_company_name": "MASON SITE FINDER LIMITED",
+      "best_veridion_id": "e16f0714-729b-11ec-82c4-1d4ff65030ff",
+      "best_company_name": "Mason Contract Services",
+      "best_score": 0.6622,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "362",
+      "input_company_name": "DMA Research A/S",
+      "best_veridion_id": "02ddf6f4-0953-11ed-8906-6bcfb1398b7a",
+      "best_company_name": "Busk Demo",
+      "best_score": 0.685,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "363",
+      "input_company_name": "NORWEGIAN AIR SHUTTLE AS (PS)",
+      "best_veridion_id": "41857037-93e5-11eb-97db-273ba5953680",
+      "best_company_name": "Norwegian",
+      "best_score": 0.7853,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "365",
+      "input_company_name": "Ntt (Thailand) Ltd",
+      "best_veridion_id": "5212c34c-f8af-11ed-b2ae-8f7420b1f92e",
+      "best_company_name": "NTT DATA Thailand",
+      "best_score": 0.6769,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "366",
+      "input_company_name": "NTT ASIA PACIFIC HOLDINGS PTE. LIMITED",
+      "best_veridion_id": "00d49243-0ec5-11ec-8df7-0b73bdeba2f9",
+      "best_company_name": "Asur Holdings",
+      "best_score": 0.808,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "367",
+      "input_company_name": "NTT DATA Business Solutions Korlatolt Felelossegu Tarsasag",
+      "best_veridion_id": "44dda433-8ac1-11ec-b892-9b33177d601b",
+      "best_company_name": "NTT DATA Business Solutions Hungary",
+      "best_score": 0.8221,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "368",
+      "input_company_name": "ITELLIGENCE A/S",
+      "best_veridion_id": "199a216c-a172-11ef-986c-f747ad1123c9",
+      "best_company_name": "itelligence AG - SAP Berater - Geschäftsstelle Stuttgart",
+      "best_score": 0.6667,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "369",
+      "input_company_name": "Ntt Malaysia Solutions Sdn. Bhd.",
+      "best_veridion_id": "949c9b55-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Malaysia Microelectronic Solutions",
+      "best_score": 0.7736,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "370",
+      "input_company_name": "Ntt Msc Sdn. Bhd.",
+      "best_veridion_id": "e1f8af16-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "NTT Heating",
+      "best_score": 0.794,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "372",
+      "input_company_name": "OK A.M.B.A.",
+      "best_veridion_id": "d9669f7b-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "OK a.m.b.a",
+      "best_score": 0.743,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "373",
+      "input_company_name": "Omd (M) Sdn. Bhd.",
+      "best_veridion_id": "a54919b7-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "OMD World Imaging",
+      "best_score": 0.6291,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "374",
+      "input_company_name": "OMD AS",
+      "best_veridion_id": "c7578028-8aa5-11ec-8962-8b4db591a2d2",
+      "best_company_name": "OMD Norway",
+      "best_score": 0.843,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "378",
+      "input_company_name": "OMNICOM MEDIA GROUP ASIA PACIFIC PTE. LTD.",
+      "best_veridion_id": "c1a538ea-8a9a-11ec-a4f2-5511448670fd",
+      "best_company_name": "Omnicom Media Group Asia Pacific",
+      "best_score": 0.75,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "380",
+      "input_company_name": "ONETRUST TECHNOLOGY LIMITED",
+      "best_veridion_id": "16e25e63-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "ONETRUST",
+      "best_score": 0.8417,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "381",
+      "input_company_name": "Oracle Corporation (Thailand) Co Ltd",
+      "best_veridion_id": "015d07c4-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "B.M.G CORPORATION CO LTD.",
+      "best_score": 0.7929,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "388",
+      "input_company_name": "ORRICK, HERRINGTON & SUTCLIFFE (UK) LLP",
+      "best_veridion_id": "14907f20-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Orrick Herrington & Sutcliffe",
+      "best_score": 0.6998,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "39",
+      "input_company_name": "Anne Mette Lund",
+      "best_veridion_id": "02e56300-fff5-11eb-ba37-0759ad39afe6",
+      "best_company_name": "Anne Lund",
+      "best_score": 0.7205,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "393",
+      "input_company_name": "PELATRO LIMITED",
+      "best_veridion_id": "25f18078-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Aspects of History",
+      "best_score": 0.7374,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "394",
+      "input_company_name": "Varsta Software",
+      "best_veridion_id": "c309a60b-27bf-11ef-815c-4d862d07c012",
+      "best_company_name": "Varsta Petri",
+      "best_score": 0.5651,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "395",
+      "input_company_name": "PING IT A/S",
+      "best_veridion_id": "424a94f5-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Ping IT",
+      "best_score": 0.766,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "4",
+      "input_company_name": "3 Step IT Sweden AB",
+      "best_veridion_id": "359bd116-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "3Step IT Group",
+      "best_score": 0.7382,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "40",
+      "input_company_name": "ANRITSU A/S",
+      "best_veridion_id": "be65c7e5-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Anritsu",
+      "best_score": 0.5375,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "403",
+      "input_company_name": "DATA SCANNING A/S",
+      "best_veridion_id": "93cb1a81-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Scanning",
+      "best_score": 0.7579,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "405",
+      "input_company_name": "PRICEWATERHOUSECOOPERS STATSAUTORISERET REVISIONSPARTNERSELSKAB",
+      "best_veridion_id": "c2d2c772-e602-11ed-aaf1-a9bb6aa25f65",
+      "best_company_name": "Pricewaterhousecoopers Statsautoriseret Revisionspartnerselskab",
+      "best_score": 0.749,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "406",
+      "input_company_name": "PRICEWATERHOUSECOOPERS AS",
+      "best_veridion_id": "d4239772-8546-11ec-8f98-f9b40efdfe08",
+      "best_company_name": "PricewaterhouseCoopers Norway",
+      "best_score": 0.8411,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "408",
+      "input_company_name": "DRAKA NORSK KABEL AS",
+      "best_veridion_id": "7e5f9a13-fc5f-11ec-8d0e-4949cc357430",
+      "best_company_name": "Antras",
+      "best_score": 0.7402,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "41",
+      "input_company_name": "Aon Assessment Denmark A/S",
+      "best_veridion_id": "bf876480-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "CANEA",
+      "best_score": 0.7171,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "410",
+      "input_company_name": "QCC GLOBAL LIMITED",
+      "best_veridion_id": "d9f2b2c1-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "QCC Global",
+      "best_score": 0.8011,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "411",
+      "input_company_name": "QCC INTERSCAN LTD",
+      "best_veridion_id": "5a4d70a9-183a-11f0-8286-8d0ea701f907",
+      "best_company_name": "Interscan Transportation",
+      "best_score": 0.7611,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "414",
+      "input_company_name": "QlikTech Nordic AB",
+      "best_veridion_id": "ece2df9a-93e4-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Qlik",
+      "best_score": 0.7677,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "419",
+      "input_company_name": "RAPID7 INTERNATIONAL LIMITED",
+      "best_veridion_id": "cf79e1b0-93e4-11eb-aa66-9b8d95e2171b",
+      "best_company_name": "Rapid7 Cybersecurity Foundation",
+      "best_score": 0.7458,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "421",
+      "input_company_name": "RED HAT LIMITED",
+      "best_veridion_id": "1d6c9026-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "Red PR Limited",
+      "best_score": 0.7915,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "422",
+      "input_company_name": "Red Hat Malaysia Sdn. Bhd.",
+      "best_veridion_id": "906d97a2-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Red Ape Headphone Store",
+      "best_score": 0.8235,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "429",
+      "input_company_name": "RTTD LTD",
+      "best_veridion_id": "b9b2d1d2-9a09-11ec-9faf-49592d66acb7",
+      "best_company_name": "RTTD",
+      "best_score": 0.5381,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "43",
+      "input_company_name": "APPDYNAMICS UK LTD",
+      "best_veridion_id": "f7b252d4-fa1c-11ec-83db-47cce081a4ab",
+      "best_company_name": "AppDynamic",
+      "best_score": 0.7203,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "430",
+      "input_company_name": "BRINTH & HILLERUP A/S",
+      "best_veridion_id": "03a33160-6ce5-11ec-a235-43a77bc58316",
+      "best_company_name": "WI Industrial Display",
+      "best_score": 0.694,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "431",
+      "input_company_name": "SAGEMCOM BROADBAND SAS",
+      "best_veridion_id": "e3e3b642-93e4-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Sagemcom",
+      "best_score": 0.8011,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "433",
+      "input_company_name": "SALESFORCE UK LIMITED",
+      "best_veridion_id": "31fb638d-1105-11ec-a8d6-03ab78afae8c",
+      "best_company_name": "The Salesforce PM",
+      "best_score": 0.721,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "434",
+      "input_company_name": "SALESFORCE.COM SINGAPORE PTE. LTD.",
+      "best_veridion_id": "0808561b-93e5-11eb-a33a-a3dfba582839",
+      "best_company_name": "DancingMind",
+      "best_score": 0.7352,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "435",
+      "input_company_name": "Salling Group Forsikring A/S",
+      "best_veridion_id": "75bac9fb-af2a-11ef-9d89-5702cba59955",
+      "best_company_name": "Salling Group",
+      "best_score": 0.8198,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "436",
+      "input_company_name": "Saluran Cekap (M) Sdn. Bhd.",
+      "best_veridion_id": "e196c56b-a6f0-11ef-a654-07876f90535e",
+      "best_company_name": "GNEX",
+      "best_score": 0.7545,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "439",
+      "input_company_name": "SAP DANMARK A/S",
+      "best_veridion_id": "9c25ed98-93e4-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Invoicery",
+      "best_score": 0.8219,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "440",
+      "input_company_name": "SAS INSTITUTE AS",
+      "best_veridion_id": "0313df85-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "Hoegheiendom",
+      "best_score": 0.7111,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "442",
+      "input_company_name": "SCHNEIDER ELECTRIC DANMARK A/S",
+      "best_veridion_id": "0131b200-93e5-11eb-a736-0f5b20ecb2f1",
+      "best_company_name": "SJEC",
+      "best_score": 0.6803,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "445",
+      "input_company_name": "SFDC IRELAND LIMITED",
+      "best_veridion_id": "d488be11-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "SFDC",
+      "best_score": 0.5027,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "448",
+      "input_company_name": "Shenzhen Huaptec Co., Ltd",
+      "best_veridion_id": "0020c3c2-6d19-11ec-89a3-d7e781f18621",
+      "best_company_name": "HST Electronic",
+      "best_score": 0.7883,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "451",
+      "input_company_name": "SHIELDS ENVIRONMENTAL GROUP LTD",
+      "best_veridion_id": "2c92a3fa-796c-11ed-9abd-874b38645ac9",
+      "best_company_name": "Sapphire Steel",
+      "best_score": 0.7194,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "453",
+      "input_company_name": "Siae Microelettronica Sdn. Bhd.",
+      "best_veridion_id": "1d3ad1c3-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "SIAE MICROELETTRONICA",
+      "best_score": 0.6821,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "454",
+      "input_company_name": "Siae-microelettronica - S.p.a.",
+      "best_veridion_id": "1d3ad1c3-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "SIAE MICROELETTRONICA",
+      "best_score": 0.7628,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "456",
+      "input_company_name": "SIGNICAT AS",
+      "best_veridion_id": "7f321fd7-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Kantega",
+      "best_score": 0.7342,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "458",
+      "input_company_name": "SINGTEL GLOBAL INVESTMENT PTE. LTD.",
+      "best_veridion_id": "0cb473fa-f6e1-11ec-a34e-db0bb32b96ad",
+      "best_company_name": "Robo Global Investment",
+      "best_score": 0.8428,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "459",
+      "input_company_name": "SiPM",
+      "best_veridion_id": "5a7a2c68-01b6-11ef-a6e7-4b6868411cfb",
+      "best_company_name": "SIPM - Société IHEB des Portes Motorisées",
+      "best_score": 0.64,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "460",
+      "input_company_name": "Skillpower Services (Thailand) Co Ltd",
+      "best_veridion_id": "01ceb558-93e5-11eb-86dd-ffbd1b53140e",
+      "best_company_name": "FIRST CLASS LOGISTICS",
+      "best_score": 0.6261,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "462",
+      "input_company_name": "Smart Media4U Technology Pte. Ltd.",
+      "best_veridion_id": "c0d2889e-ce72-11ed-a907-57a65e0d2603",
+      "best_company_name": "Smart Modular",
+      "best_score": 0.8435,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "464",
+      "input_company_name": "Smartly.io Holding Inc",
+      "best_veridion_id": "13bdaad5-0fd2-11ee-bf56-93e389618473",
+      "best_company_name": "SF Holding",
+      "best_score": 0.643,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "466",
+      "input_company_name": "Snow Software ApS",
+      "best_veridion_id": "5516dd90-aaf0-11ef-baa5-b1d00e182d98",
+      "best_company_name": "Snow Software ApS.",
+      "best_score": 0.725,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "467",
+      "input_company_name": "SNOW AS",
+      "best_veridion_id": "b4e8976a-1184-11ec-8bef-4988316d3539",
+      "best_company_name": "Snow Stock",
+      "best_score": 0.755,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "468",
+      "input_company_name": "SoftwareONE Co., Ltd.",
+      "best_veridion_id": "c7690ff8-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Comparex",
+      "best_score": 0.6801,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "47",
+      "input_company_name": "Apple South Asia (Thailand) Co Ltd",
+      "best_veridion_id": "05227438-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "Asia biogas",
+      "best_score": 0.7107,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "470",
+      "input_company_name": "SOFTWAREONE PTE. LTD.",
+      "best_veridion_id": "c7690ff8-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Comparex",
+      "best_score": 0.5613,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "471",
+      "input_company_name": "SONY MOBILE COMMUNICATIONS AB",
+      "best_veridion_id": "15b2b80f-93e5-11eb-91fb-73d498260b10",
+      "best_company_name": "Sony Network Communications Europe",
+      "best_score": 0.7109,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "473",
+      "input_company_name": "Southern Cable Sdn. Bhd.",
+      "best_veridion_id": "04ec320a-18fe-11f0-b4d0-096f959c77d2",
+      "best_company_name": "Southern Nine Sdn. Bhd.",
+      "best_score": 0.7364,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "476",
+      "input_company_name": "SQUARETRADE EUROPE LIMITED",
+      "best_veridion_id": "dccde9da-42b0-11ee-9025-634a98bcca30",
+      "best_company_name": "Square Trade",
+      "best_score": 0.7037,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "479",
+      "input_company_name": "STARSEED TECHNOLOGIES (S) PTE. LTD.",
+      "best_veridion_id": "8b94232d-93e4-11eb-be5a-4f810ab55f2e",
+      "best_company_name": "StarSeed",
+      "best_score": 0.825,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "48",
+      "input_company_name": "ARELION NORWAY AS",
+      "best_veridion_id": "0233ab52-aa7c-11ec-bce7-45193b30c3a8",
+      "best_company_name": "Mixto As",
+      "best_score": 0.7141,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "480",
+      "input_company_name": "Stena Recycling Holding AB",
+      "best_veridion_id": "05cf9ef0-f8c2-11ed-a4de-7df22657eaf0",
+      "best_company_name": "Stena Recycling AB - Tingstad",
+      "best_score": 0.6918,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "482",
+      "input_company_name": "SUBEX (ASIA PACIFIC) PTE. LIMITED",
+      "best_veridion_id": "c98e8805-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Subex",
+      "best_score": 0.6667,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "483",
+      "input_company_name": "SUBEX (UK) LIMITED",
+      "best_veridion_id": "c98e8805-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Subex",
+      "best_score": 0.6775,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "484",
+      "input_company_name": "Sutera Utama Sdn. Bhd.",
+      "best_veridion_id": "43f5c0a1-a7e2-11ed-9443-77059af26349",
+      "best_company_name": "Sutera Utama Sdn. Bhd.",
+      "best_score": 0.8408,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "489",
+      "input_company_name": "Systemteknik af 2021 A/S",
+      "best_veridion_id": "af498674-93e4-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "Aalborg Gummivarefabrik",
+      "best_score": 0.6982,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "49",
+      "input_company_name": "Arelion AB",
+      "best_veridion_id": "34818680-89c1-11ec-a621-3f13cdb5ccc4",
+      "best_company_name": "Arelion",
+      "best_score": 0.79,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "491",
+      "input_company_name": "TALEND SINGAPORE PTE. LTD.",
+      "best_veridion_id": "00cfe2f8-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "Reed Tan Digital",
+      "best_score": 0.8134,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "492",
+      "input_company_name": "Talend Sweden AB",
+      "best_veridion_id": "4ccb39c7-c026-11ec-9880-5b9f9a6d0d58",
+      "best_company_name": "Talend sa.",
+      "best_score": 0.6581,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "495",
+      "input_company_name": "Tata Communications International Pte. Ltd.",
+      "best_veridion_id": "2b145a02-93e5-11eb-8859-29e7c34dee35",
+      "best_company_name": "TATA COMMUNICATIONS DIGO",
+      "best_score": 0.7654,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "497",
+      "input_company_name": "TATA CONSULTANCY SERVICES LIMITED, FILIAL AF TATA CONSULTANCY SERVICES LTD.,INDIEN",
+      "best_veridion_id": "f875b097-bf89-11ec-a505-d94087b31ae6",
+      "best_company_name": "TATA SKO",
+      "best_score": 0.645,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "498",
+      "input_company_name": "TATA CONSULTANCY SERVICES SVERIGE AB",
+      "best_veridion_id": "00fa4e59-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Tata tak",
+      "best_score": 0.7916,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "499",
+      "input_company_name": "TCT MOBILE INTERNATIONAL LTD.",
+      "best_veridion_id": "bfd2a03d-25a1-11ef-9c00-eb076db19bab",
+      "best_company_name": "TCT Asia",
+      "best_score": 0.8055,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "50",
+      "input_company_name": "ARY COMMUNICATIONS LIMITED",
+      "best_veridion_id": "7f6e1749-93e4-11eb-919a-b3f9a5ad205c",
+      "best_company_name": "Unisoft Computer & Communication",
+      "best_score": 0.6813,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "500",
+      "input_company_name": "TD SYNNEX Denmark ApS",
+      "best_veridion_id": "00e95dd3-03c4-11ec-866d-75f684b48576",
+      "best_company_name": "Midtjysk Hundecenter",
+      "best_score": 0.669,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "503",
+      "input_company_name": "TECH MAHINDRA (THAILAND) COMPANY LIMITED",
+      "best_veridion_id": "56b748a7-020f-11ec-941d-f5eafb4d7dc7",
+      "best_company_name": "Teachtech",
+      "best_score": 0.8498,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "504",
+      "input_company_name": "Tech Mahindra Ict Services (Malaysia) Sdn. Bhd.",
+      "best_veridion_id": "f299bc06-0aee-11ef-b572-d11295d15c52",
+      "best_company_name": "Tech Mahindra",
+      "best_score": 0.8248,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "506",
+      "input_company_name": "TELECOM EQUIPMENT PTE LTD",
+      "best_veridion_id": "04a78940-19a9-11ee-aec0-a1af3c434505",
+      "best_company_name": "Telecom Equipment Pte Ltd.",
+      "best_score": 0.8143,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "51",
+      "input_company_name": "Ascio Technologies, Corp. Danmark - Filial af Ascio Technologies Corp. Canada",
+      "best_veridion_id": "c7288490-93e4-11eb-8859-29e7c34dee35",
+      "best_company_name": "Ascio Technologies",
+      "best_score": 0.7351,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "513",
+      "input_company_name": "TELENOR DANMARK HOLDING A/S",
+      "best_veridion_id": "bb9fa300-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Telenor",
+      "best_score": 0.7376,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "516",
+      "input_company_name": "TELENOR GLOBAL SHARED SERVICES PAKISTAN (PRIVATE) LIMITED",
+      "best_veridion_id": "abe940fa-ce1c-11ed-9c53-b50761487d8b",
+      "best_company_name": "SHAReD SERVICES",
+      "best_score": 0.7992,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "517",
+      "input_company_name": "TELENOR GO PTE. LTD.",
+      "best_veridion_id": "f8dd5135-0c43-11ee-b94f-ebf23e82ffaf",
+      "best_company_name": "Telenor Asia",
+      "best_score": 0.8418,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "518",
+      "input_company_name": "TELENOR LDI COMMUNICATIONS (PVT.) LIMITED",
+      "best_veridion_id": "02e95f1f-1cf4-11ed-9376-f7c7d0ba5a98",
+      "best_company_name": "Telenor packages",
+      "best_score": 0.5742,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "52",
+      "input_company_name": "ASIAINFO DENMARK ApS",
+      "best_veridion_id": "0054d420-11a8-11ec-a2c4-217a4c183987",
+      "best_company_name": "Birk Denmark",
+      "best_score": 0.6832,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "523",
+      "input_company_name": "TELENOR PROCUREMENT COMPANY PTE. LTD.",
+      "best_veridion_id": "f8dd5135-0c43-11ee-b94f-ebf23e82ffaf",
+      "best_company_name": "Telenor Asia",
+      "best_score": 0.7638,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "526",
+      "input_company_name": "TELENOR SOFTWARE LAB AS",
+      "best_veridion_id": "dbe2248f-aba6-11ef-b6d6-0b609ebb973a",
+      "best_company_name": "Telenor Software Lab AS TSL",
+      "best_score": 0.825,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "530",
+      "input_company_name": "Textilia Group A/S",
+      "best_veridion_id": "82f1b671-106e-11ee-96a3-3bc9ea359402",
+      "best_company_name": "Textilia",
+      "best_score": 0.8144,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "532",
+      "input_company_name": "SETEC CARD A/S",
+      "best_veridion_id": "0bc44cb5-93e5-11eb-8474-3bbe2d07207d",
+      "best_company_name": "SETEC",
+      "best_score": 0.5216,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "534",
+      "input_company_name": "Thales DIS Sweden AB",
+      "best_veridion_id": "2cb447a0-1769-11ec-9256-c99cfa2847dc",
+      "best_company_name": "DIS of Sweden",
+      "best_score": 0.6557,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "535",
+      "input_company_name": "TIETOEVRY NORWAY AS",
+      "best_veridion_id": "8dfb5f3d-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Negotia",
+      "best_score": 0.8293,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "536",
+      "input_company_name": "TIETOEVRY TECH SERVICES NORWAY AS",
+      "best_veridion_id": "8dfb5f3d-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Negotia",
+      "best_score": 0.7685,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "539",
+      "input_company_name": "Tongyu Communication Inc.",
+      "best_veridion_id": "b41391a2-93e4-11eb-97db-273ba5953680",
+      "best_company_name": "Tongyu communication",
+      "best_score": 0.81,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "540",
+      "input_company_name": "Tp Link International Ltd.",
+      "best_veridion_id": "9b456c4c-6524-11ee-a195-0fabad2ce190",
+      "best_company_name": "LINK KYC",
+      "best_score": 0.8466,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "541",
+      "input_company_name": "TPM DATA ApS",
+      "best_veridion_id": "788b4cf2-12d2-11ec-bfad-038a558ba064",
+      "best_company_name": "Sundhed akupunktur",
+      "best_score": 0.6673,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "544",
+      "input_company_name": "TREND MICRO (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "7f4688c8-ad32-11ef-8c9e-31c2725f601c",
+      "best_company_name": "Touch of Trend Singapore",
+      "best_score": 0.7249,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "546",
+      "input_company_name": "True Move H Universal Communication Co Ltd",
+      "best_veridion_id": "4c667ccb-13c6-11ec-9836-ef7b0600cc53",
+      "best_company_name": "True Move H Universal Communication Company Limited",
+      "best_score": 0.8038,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "548",
+      "input_company_name": "TT DOTCOM SDN. BHD.",
+      "best_veridion_id": "2c4c8ce3-12ce-11ec-b275-635f962c0ee7",
+      "best_company_name": "INIAGA",
+      "best_score": 0.6552,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "553",
+      "input_company_name": "Unit Trust Of Pakistan",
+      "best_veridion_id": "000a16f1-de4e-11ed-a204-01928eda0b9b",
+      "best_company_name": "Uniteam",
+      "best_score": 0.7883,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "555",
+      "input_company_name": "Ur Consult ApS",
+      "best_veridion_id": "d21a0337-03a5-11ec-a873-d574c694d6a6",
+      "best_company_name": "Roested",
+      "best_score": 0.7512,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "557",
+      "input_company_name": "VANTIVA TECHNOLOGIES",
+      "best_veridion_id": "0330dd63-93e5-11eb-a746-fdabd18be9c6",
+      "best_company_name": "Vantiva",
+      "best_score": 0.6994,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "559",
+      "input_company_name": "VERTIV (THAILAND) CO., LTD.",
+      "best_veridion_id": "83bcff00-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Vertiv",
+      "best_score": 0.5902,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "56",
+      "input_company_name": "NP Investment A/S",
+      "best_veridion_id": "030c8c8e-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "Investment Fund for Developing Countries",
+      "best_score": 0.5741,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "560",
+      "input_company_name": "Vertiv Energy Private Limited",
+      "best_veridion_id": "3dab2b4c-b0d3-11ef-95f9-0de7499436cf",
+      "best_company_name": "Vertiv Energy Private Limited",
+      "best_score": 0.7167,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "561",
+      "input_company_name": "VERTIV (SINGAPORE) PTE. LTD.",
+      "best_veridion_id": "6eb19357-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Vertiv",
+      "best_score": 0.6325,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "563",
+      "input_company_name": "VIRTUAL WORLD (PVT.) LIMITED",
+      "best_veridion_id": "d17f4eab-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "TRACKING WORLD",
+      "best_score": 0.8368,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "564",
+      "input_company_name": "MV-NORDIC A/S",
+      "best_veridion_id": "387071d4-9f86-11ec-bb62-ef8222f30268",
+      "best_company_name": "Mv-nordic Danmark",
+      "best_score": 0.7312,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "567",
+      "input_company_name": "WATEEN SOLUTIONS (PVT.) LIMITED",
+      "best_veridion_id": "01a825b8-6cda-11ec-9b86-b57766cd3ae5",
+      "best_company_name": "Multi-Task Solution",
+      "best_score": 0.7931,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "570",
+      "input_company_name": "Wilke Markedsanalyse A/S",
+      "best_veridion_id": "01eb8c25-93e5-11eb-b4a6-27899be4e45d",
+      "best_company_name": "Wilke A S Aarhus",
+      "best_score": 0.836,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "572",
+      "input_company_name": "WIPRO LIMITED (SINGAPORE BRANCH)",
+      "best_veridion_id": "0cffd9e4-93e5-11eb-b5f6-816dd10ac7b0",
+      "best_company_name": "EVERSOFT",
+      "best_score": 0.7957,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "573",
+      "input_company_name": "Wire & Wireless Co Ltd",
+      "best_veridion_id": "727be343-ba6f-11eb-a6d9-7794e56e1994",
+      "best_company_name": "Wire & Wireless",
+      "best_score": 0.7976,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "579",
+      "input_company_name": "YINDA TECHNOLOGY (THAILAND) COMPANY LIMITED",
+      "best_veridion_id": "e26d008f-4dae-11ee-820a-3797d6fca93c",
+      "best_company_name": "Yinda Infocomm",
+      "best_score": 0.8445,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "58",
+      "input_company_name": "AV CENTER AALBORG ApS",
+      "best_veridion_id": "b011b872-93e4-11eb-b4a6-27899be4e45d",
+      "best_company_name": "AV CENTER",
+      "best_score": 0.8261,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "581",
+      "input_company_name": "Zalaris HR Services Finland Oy",
+      "best_veridion_id": "fa59fc87-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "HR Legal Services",
+      "best_score": 0.7744,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "582",
+      "input_company_name": "ZALARIS HR SERVICES NORWAY AS",
+      "best_veridion_id": "073efda1-485e-11ee-8aaf-6f1f38b587cf",
+      "best_company_name": "Mortenlaks",
+      "best_score": 0.7127,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "584",
+      "input_company_name": "ZENDATA ApS",
+      "best_veridion_id": "ae69fbe1-93e4-11eb-be3a-7f925cb94351",
+      "best_company_name": "Zendata",
+      "best_score": 0.8082,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "586",
+      "input_company_name": "ZIFF DAVIS IRELAND LIMITED",
+      "best_veridion_id": "a2b8aad1-93e4-11eb-b89f-536884b3e7dd",
+      "best_company_name": "Ziff Davis",
+      "best_score": 0.6739,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "587",
+      "input_company_name": "Zte (Malaysia) Corporation Sdn. Bhd.",
+      "best_veridion_id": "00e2e633-004b-11ec-bb42-ffae64d56dd2",
+      "best_company_name": "Malik Streams",
+      "best_score": 0.7655,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "588",
+      "input_company_name": "Zte (Thailand) Co Ltd",
+      "best_veridion_id": "3a1f7b24-683a-11ee-92e5-016d0f508b74",
+      "best_company_name": "ZTE Thailand",
+      "best_score": 0.8289,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "59",
+      "input_company_name": "aviat networks bangladesh ltd.",
+      "best_veridion_id": "65315fc3-0695-11ef-a74a-2d2c9a18d857",
+      "best_company_name": "Aviat Electric Store",
+      "best_score": 0.6373,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "590",
+      "input_company_name": "Z.T.E. CORPORATION BANGLADESH LTD.",
+      "best_veridion_id": "3a852200-1b06-11ec-ae98-5d8c88c64981",
+      "best_company_name": "ZTE Corporation Bangladesh Limited",
+      "best_score": 0.8099,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "591",
+      "input_company_name": "ZTE NORWAY AS",
+      "best_veridion_id": "05b20a12-93e5-11eb-9937-4fab995bf8ff",
+      "best_company_name": "Bwell Norge",
+      "best_score": 0.8434,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "60",
+      "input_company_name": "Aviat Networks Japan LLC",
+      "best_veridion_id": "e34c0a10-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "AVIAT NETWORKS",
+      "best_score": 0.6635,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "61",
+      "input_company_name": "AWAN DISTRIBUTION FZC",
+      "best_veridion_id": "85513392-93e4-11eb-90d2-e3355a7e800b",
+      "best_company_name": "ISDF",
+      "best_score": 0.8102,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "66",
+      "input_company_name": "BB CONNECT CO.,LTD.",
+      "best_veridion_id": "d57e2265-193a-11f0-abd2-b1121b4598c4",
+      "best_company_name": "Bb connect",
+      "best_score": 0.8333,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "67",
+      "input_company_name": "Bb Technology Co Ltd",
+      "best_veridion_id": "6e4bcefd-115f-11ec-bd3c-8d2e345be4e0",
+      "best_company_name": "BBtec",
+      "best_score": 0.8351,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "68",
+      "input_company_name": "BCD TRAVEL ASIA PACIFIC PTE. LTD.",
+      "best_veridion_id": "19b7bf64-6a16-11ec-b931-3729d84df188",
+      "best_company_name": "BCD Engineering",
+      "best_score": 0.7132,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "7",
+      "input_company_name": "A.T. KEARNEY AB",
+      "best_veridion_id": "e8a0c2c0-2d40-11ed-8056-51d6fec0e25c",
+      "best_company_name": "Jennies Hundsalong",
+      "best_score": 0.7676,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "77",
+      "input_company_name": "Bording Danmark A/S",
+      "best_veridion_id": "e84cb5a0-93e4-11eb-8e19-198fb02d6f96",
+      "best_company_name": "Bording Danmark",
+      "best_score": 0.8162,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "8",
+      "input_company_name": "A. T. KEARNEY PTE. LTD",
+      "best_veridion_id": "3bd57537-967f-11eb-a6b4-898f90f73868",
+      "best_company_name": "Kearney",
+      "best_score": 0.7907,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "81",
+      "input_company_name": "BUNDGAARD KOLETEKNIK. VEJLE A/S",
+      "best_veridion_id": "91a6c984-27a7-11ef-ba21-2b94af863263",
+      "best_company_name": "Bundgaard Køleteknik A/S.",
+      "best_score": 0.846,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "83",
+      "input_company_name": "C&W Services (S) Pte. Ltd.",
+      "best_veridion_id": "2d5be122-0a6a-11ec-b841-af64738d2bcd",
+      "best_company_name": "CW Aero Services",
+      "best_score": 0.8217,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "88",
+      "input_company_name": "CENTERFORENINGEN FISKETORVET SHOPPING CENTER F.M.B.A.",
+      "best_veridion_id": "ecde24a0-93e4-11eb-a33a-a3dfba582839",
+      "best_company_name": "Fisketorvet",
+      "best_score": 0.8451,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "91",
+      "input_company_name": "CHINA UNICOM (SINGAPORE) OPERATIONS PTE. LTD.",
+      "best_veridion_id": "bd5d453c-c0b6-11ec-985b-d74077f0fb21",
+      "best_company_name": "China Unicom Singapore",
+      "best_score": 0.8125,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "95",
+      "input_company_name": "CISCO INTERNATIONAL LIMITED",
+      "best_veridion_id": "06b79056-aa7d-11ec-874b-3794b6074d52",
+      "best_company_name": "Cisco repair services",
+      "best_score": 0.6433,
+      "needs_review": true
+    },
+    {
+      "input_row_key": "96",
+      "input_company_name": "CISCO NORWAY AS",
+      "best_veridion_id": "9efd3f68-c418-11ef-92e8-6df27b7ad8f3",
+      "best_company_name": "Cisco Systems Norway AS",
+      "best_score": 0.8248,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "99",
+      "input_company_name": "Comba Technologies Sdn. Bhd.",
+      "best_veridion_id": "00bc7e85-9307-11ec-9f06-a57206a728ac",
+      "best_company_name": "OM Technologies Sdn.Bhd.",
+      "best_score": 0.7739,
+      "needs_review": true
+    }
+  ],
+  "tier_3": [
+    {
+      "input_row_key": "285",
+      "input_company_name": "Kahoot! Denmark ApS",
+      "best_veridion_id": "14b174a0-93e5-11eb-8ad6-7326edce8d21",
+      "best_company_name": "Kahoot",
+      "best_score": 0.4879,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "33",
+      "input_company_name": "American Express Europe Denmark, filial af American Express Europe S.A., Spanien",
+      "best_veridion_id": "0078e966-93e5-11eb-b997-8dd98d09cf25",
+      "best_company_name": "American Steakhouse",
+      "best_score": 0.4904,
+      "needs_review": false
+    },
+    {
+      "input_row_key": "558",
+      "input_company_name": "Vertiv (Malaysia) Sdn. Bhd.",
+      "best_veridion_id": "6eb19357-93e4-11eb-91fb-73d498260b10",
+      "best_company_name": "Vertiv",
+      "best_score": 0.4797,
+      "needs_review": false
+    }
+  ]
+}

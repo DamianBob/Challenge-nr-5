@@ -1,0 +1,26 @@
+{
+  "total_companies": 592,
+  "total_candidate_rows": 2951,
+  "candidate_distribution": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 588
+  },
+  "description_fragments": 0,
+  "field_coverage_pct": {
+    "company_name": 100.0,
+    "main_country_code": 95.1,
+    "main_city": 88.8,
+    "website_url": 77.3,
+    "website_domain": 77.3,
+    "revenue": 53.1,
+    "employee_count": 56.3,
+    "generated_description": 95.1,
+    "primary_phone": 74.9,
+    "primary_email": 60.5,
+    "naics_2022_primary_code": 85.0,
+    "linkedin_url": 45.3,
+    "year_founded": 42.1
+  }
+}

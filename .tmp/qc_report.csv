@@ -1,0 +1,338 @@
+input_row_key,veridion_id,company_name,check_name,severity,details,field_name,field_value
+139,1821bc30-93e5-11eb-a746-fdabd18be9c6,Nets group,duplicate_veridion_id,Critical,"veridion_id 1821bc30-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 139, 350",matched_veridion_id,1821bc30-93e5-11eb-a746-fdabd18be9c6
+140,c2b35013-93e4-11eb-b997-8dd98d09cf25,DiGi Telecommunications,duplicate_veridion_id,Critical,"veridion_id c2b35013-93e4-11eb-b997-8dd98d09cf25 matched to 2 companies: 140, 141",matched_veridion_id,c2b35013-93e4-11eb-b997-8dd98d09cf25
+141,c2b35013-93e4-11eb-b997-8dd98d09cf25,DiGi Telecommunications,duplicate_veridion_id,Critical,"veridion_id c2b35013-93e4-11eb-b997-8dd98d09cf25 matched to 2 companies: 140, 141",matched_veridion_id,c2b35013-93e4-11eb-b997-8dd98d09cf25
+155,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,duplicate_veridion_id,Critical,"veridion_id 2b50edd1-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 155, 156",matched_veridion_id,2b50edd1-93e5-11eb-a746-fdabd18be9c6
+156,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,duplicate_veridion_id,Critical,"veridion_id 2b50edd1-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 155, 156",matched_veridion_id,2b50edd1-93e5-11eb-a746-fdabd18be9c6
+167,13aeaab0-93e5-11eb-8474-3bbe2d07207d,ENETEK POWER,location_mismatch,Critical,Input country PL != matched country AE,main_country_code,AE
+175,01a05990-08db-11ee-a82b-313aff40d3b6,ERNST & YOUNG CC,location_mismatch,Critical,Input country SG != matched country GB,main_country_code,GB
+196,05a1f7e2-1b05-11ec-adb0-cd37d3ec1182,Sykes Enterprises Inc.,location_mismatch,Critical,Input country NO != matched country US,main_country_code,US
+2,45309031-f8ab-11ed-89fe-613148a94f23,3 Step IT A/S.,duplicate_veridion_id,Critical,"veridion_id 45309031-f8ab-11ed-89fe-613148a94f23 matched to 2 companies: 2, 3",matched_veridion_id,45309031-f8ab-11ed-89fe-613148a94f23
+208,71534048-93e4-11eb-a746-fdabd18be9c6,DoubleClick,location_mismatch,Critical,Input country IE != matched country US,main_country_code,US
+249,30069d60-1403-11ec-a8a5-7542bec9389d,Huber Suhner AG,location_mismatch,Critical,Input country IN != matched country CH,main_country_code,CH
+257,25bf4898-a69a-11ec-9108-57519746fb39,IMI Mobile VAS Ltd FZE,location_mismatch,Critical,Input country BD != matched country GB,main_country_code,GB
+270,920e2840-93e4-11eb-9937-4fab995bf8ff,Mediabrands,location_mismatch,Critical,Input country SG != matched country GB,main_country_code,GB
+286,4e032ab4-1240-11ec-943a-2bbc08a0d40e,KAMTOWER,location_mismatch,Critical,Input country DK != matched country IN,main_country_code,IN
+291,cadcb2e7-93e4-11eb-9937-4fab995bf8ff,Kinly,location_mismatch,Critical,Input country NO != matched country IN,main_country_code,IN
+295,39f1ad9b-f087-11ee-a97e-aba48fc57c0f,KMD-venture -,location_mismatch,Critical,Input country DK != matched country US,main_country_code,US
+3,45309031-f8ab-11ed-89fe-613148a94f23,3 Step IT A/S.,duplicate_veridion_id,Critical,"veridion_id 45309031-f8ab-11ed-89fe-613148a94f23 matched to 2 companies: 2, 3",matched_veridion_id,45309031-f8ab-11ed-89fe-613148a94f23
+307,f4d246a0-93e4-11eb-b89f-536884b3e7dd,LinkedIn,location_mismatch,Critical,Input country IE != matched country US,main_country_code,US
+32,bad43cb0-93e4-11eb-91fb-73d498260b10,Amdocs,location_mismatch,Critical,Input country CY != matched country US,main_country_code,US
+321,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1,Mavenir,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+321,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1,Mavenir,duplicate_veridion_id,Critical,"veridion_id 7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1 matched to 2 companies: 321, 322",matched_veridion_id,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1
+322,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1,Mavenir,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+322,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1,Mavenir,duplicate_veridion_id,Critical,"veridion_id 7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1 matched to 2 companies: 321, 322",matched_veridion_id,7f4f92c2-93e4-11eb-a736-0f5b20ecb2f1
+33,00304b2c-20c9-11ee-be66-7b2fbd8ee4f0,American Express Corp.,location_mismatch,Critical,Input country DK != matched country US,main_country_code,US
+340,fd8f8506-93e4-11eb-a33a-a3dfba582839,Nagarro ES,location_mismatch,Critical,Input country IN != matched country DE,main_country_code,DE
+350,1821bc30-93e5-11eb-a746-fdabd18be9c6,Nets group,duplicate_veridion_id,Critical,"veridion_id 1821bc30-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 139, 350",matched_veridion_id,1821bc30-93e5-11eb-a746-fdabd18be9c6
+388,14907f20-93e5-11eb-a736-0f5b20ecb2f1,Orrick Herrington & Sutcliffe,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+393,b398bc50-93e4-11eb-be3a-7f925cb94351,Pelatro Limited,location_mismatch,Critical,Input country GB != matched country IN,main_country_code,IN
+40,be65c7e5-93e4-11eb-97db-273ba5953680,Anritsu,location_mismatch,Critical,Input country DK != matched country JP,main_country_code,JP
+414,ece2df9a-93e4-11eb-a746-fdabd18be9c6,Qlik,location_mismatch,Critical,Input country SE != matched country US,main_country_code,US
+419,cf79e1b0-93e4-11eb-aa66-9b8d95e2171b,Rapid7 Cybersecurity Foundation,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+433,eec679a2-18cf-11f0-a165-1fea2565d9d2,Salesforce Asia,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+434,c2d270d1-93e4-11eb-8ad6-7326edce8d21,Salesforce,location_mismatch,Critical,Input country SG != matched country US,main_country_code,US
+44,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,duplicate_veridion_id,Critical,"veridion_id e4744ce0-e02d-11ec-8554-6d1a894ea0c5 matched to 2 companies: 44, 45",matched_veridion_id,e4744ce0-e02d-11ec-8554-6d1a894ea0c5
+440,06bef23d-ae8e-11ef-9eca-7fabbf10324c,SAS Institute,location_mismatch,Critical,Input country NO != matched country IN,main_country_code,IN
+445,d488be11-93e4-11eb-8e19-198fb02d6f96,SFDC,location_mismatch,Critical,Input country IE != matched country IN,main_country_code,IN
+45,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,duplicate_veridion_id,Critical,"veridion_id e4744ce0-e02d-11ec-8554-6d1a894ea0c5 matched to 2 companies: 44, 45",matched_veridion_id,e4744ce0-e02d-11ec-8554-6d1a894ea0c5
+451,c0fbb509-93e4-11eb-be5a-4f810ab55f2e,Shields Environmental,location_mismatch,Critical,Input country GB != matched country US,main_country_code,US
+453,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6,SIAE MICROELETTRONICA,location_mismatch,Critical,Input country MY != matched country IT,main_country_code,IT
+453,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6,SIAE MICROELETTRONICA,duplicate_veridion_id,Critical,"veridion_id 1d3ad1c3-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 453, 454",matched_veridion_id,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6
+454,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6,SIAE MICROELETTRONICA,duplicate_veridion_id,Critical,"veridion_id 1d3ad1c3-93e5-11eb-a746-fdabd18be9c6 matched to 2 companies: 453, 454",matched_veridion_id,1d3ad1c3-93e5-11eb-a746-fdabd18be9c6
+468,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,duplicate_veridion_id,Critical,"veridion_id 1c568f21-ef82-11ee-99aa-8b980cad1cb9 matched to 2 companies: 468, 470",matched_veridion_id,1c568f21-ef82-11ee-99aa-8b980cad1cb9
+470,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,duplicate_veridion_id,Critical,"veridion_id 1c568f21-ef82-11ee-99aa-8b980cad1cb9 matched to 2 companies: 468, 470",matched_veridion_id,1c568f21-ef82-11ee-99aa-8b980cad1cb9
+476,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,duplicate_veridion_id,Critical,"veridion_id 2c43d957-93e5-11eb-8474-3bbe2d07207d matched to 2 companies: 477, 476",matched_veridion_id,2c43d957-93e5-11eb-8474-3bbe2d07207d
+477,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,duplicate_veridion_id,Critical,"veridion_id 2c43d957-93e5-11eb-8474-3bbe2d07207d matched to 2 companies: 477, 476",matched_veridion_id,2c43d957-93e5-11eb-8474-3bbe2d07207d
+48,34818680-89c1-11ec-a621-3f13cdb5ccc4,Arelion,duplicate_veridion_id,Critical,"veridion_id 34818680-89c1-11ec-a621-3f13cdb5ccc4 matched to 2 companies: 49, 48",matched_veridion_id,34818680-89c1-11ec-a621-3f13cdb5ccc4
+482,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,duplicate_veridion_id,Critical,"veridion_id c98e8805-93e4-11eb-8e19-198fb02d6f96 matched to 2 companies: 482, 483",matched_veridion_id,c98e8805-93e4-11eb-8e19-198fb02d6f96
+483,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,location_mismatch,Critical,Input country GB != matched country IN,main_country_code,IN
+483,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,duplicate_veridion_id,Critical,"veridion_id c98e8805-93e4-11eb-8e19-198fb02d6f96 matched to 2 companies: 482, 483",matched_veridion_id,c98e8805-93e4-11eb-8e19-198fb02d6f96
+49,34818680-89c1-11ec-a621-3f13cdb5ccc4,Arelion,duplicate_veridion_id,Critical,"veridion_id 34818680-89c1-11ec-a621-3f13cdb5ccc4 matched to 2 companies: 49, 48",matched_veridion_id,34818680-89c1-11ec-a621-3f13cdb5ccc4
+495,2b145a02-93e5-11eb-8859-29e7c34dee35,TATA COMMUNICATIONS DIGO,duplicate_veridion_id,Critical,"veridion_id 2b145a02-93e5-11eb-8859-29e7c34dee35 matched to 2 companies: 496, 495",matched_veridion_id,2b145a02-93e5-11eb-8859-29e7c34dee35
+496,2b145a02-93e5-11eb-8859-29e7c34dee35,TATA COMMUNICATIONS DIGO,duplicate_veridion_id,Critical,"veridion_id 2b145a02-93e5-11eb-8859-29e7c34dee35 matched to 2 companies: 496, 495",matched_veridion_id,2b145a02-93e5-11eb-8859-29e7c34dee35
+497,022d980b-f3c6-11ed-b085-2f3146c45f0c,Tata Consultancy Services Chile S.A.,location_mismatch,Critical,Input country DK != matched country CL,main_country_code,CL
+508,bb9fa300-93e4-11eb-a33a-a3dfba582839,Telenor,duplicate_veridion_id,Critical,"veridion_id bb9fa300-93e4-11eb-a33a-a3dfba582839 matched to 2 companies: 508, 513",matched_veridion_id,bb9fa300-93e4-11eb-a33a-a3dfba582839
+509,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,duplicate_veridion_id,Critical,"veridion_id 18792b00-93e5-11eb-8859-29e7c34dee35 matched to 3 companies: 509, 524, 523",matched_veridion_id,18792b00-93e5-11eb-8859-29e7c34dee35
+513,bb9fa300-93e4-11eb-a33a-a3dfba582839,Telenor,duplicate_veridion_id,Critical,"veridion_id bb9fa300-93e4-11eb-a33a-a3dfba582839 matched to 2 companies: 508, 513",matched_veridion_id,bb9fa300-93e4-11eb-a33a-a3dfba582839
+514,0e5f5346-ef74-11ee-a589-df5b398caaa4,Telenor Towers,duplicate_veridion_id,Critical,"veridion_id 0e5f5346-ef74-11ee-a589-df5b398caaa4 matched to 2 companies: 514, 515",matched_veridion_id,0e5f5346-ef74-11ee-a589-df5b398caaa4
+515,0e5f5346-ef74-11ee-a589-df5b398caaa4,Telenor Towers,duplicate_veridion_id,Critical,"veridion_id 0e5f5346-ef74-11ee-a589-df5b398caaa4 matched to 2 companies: 514, 515",matched_veridion_id,0e5f5346-ef74-11ee-a589-df5b398caaa4
+519,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,duplicate_veridion_id,Critical,"veridion_id d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b matched to 2 companies: 519, 525",matched_veridion_id,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b
+52,835ed977-93e4-11eb-b5f6-816dd10ac7b0,AsiaInfo,location_mismatch,Critical,Input country DK != matched country CN,main_country_code,CN
+523,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,location_mismatch,Critical,Input country SG != matched country NO,main_country_code,NO
+523,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,duplicate_veridion_id,Critical,"veridion_id 18792b00-93e5-11eb-8859-29e7c34dee35 matched to 3 companies: 509, 524, 523",matched_veridion_id,18792b00-93e5-11eb-8859-29e7c34dee35
+524,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,duplicate_veridion_id,Critical,"veridion_id 18792b00-93e5-11eb-8859-29e7c34dee35 matched to 3 companies: 509, 524, 523",matched_veridion_id,18792b00-93e5-11eb-8859-29e7c34dee35
+525,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,duplicate_veridion_id,Critical,"veridion_id d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b matched to 2 companies: 519, 525",matched_veridion_id,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b
+535,8dfb5f3d-93e4-11eb-a33a-a3dfba582839,Negotia,duplicate_veridion_id,Critical,"veridion_id 8dfb5f3d-93e4-11eb-a33a-a3dfba582839 matched to 2 companies: 535, 536",matched_veridion_id,8dfb5f3d-93e4-11eb-a33a-a3dfba582839
+536,8dfb5f3d-93e4-11eb-a33a-a3dfba582839,Negotia,duplicate_veridion_id,Critical,"veridion_id 8dfb5f3d-93e4-11eb-a33a-a3dfba582839 matched to 2 companies: 535, 536",matched_veridion_id,8dfb5f3d-93e4-11eb-a33a-a3dfba582839
+558,6eb19357-93e4-11eb-91fb-73d498260b10,Vertiv,location_mismatch,Critical,Input country MY != matched country US,main_country_code,US
+558,6eb19357-93e4-11eb-91fb-73d498260b10,Vertiv,duplicate_veridion_id,Critical,"veridion_id 6eb19357-93e4-11eb-91fb-73d498260b10 matched to 2 companies: 561, 558",matched_veridion_id,6eb19357-93e4-11eb-91fb-73d498260b10
+559,83bcff00-93e4-11eb-b89f-536884b3e7dd,Vertiv,location_mismatch,Critical,Input country TH != matched country US,main_country_code,US
+561,6eb19357-93e4-11eb-91fb-73d498260b10,Vertiv,location_mismatch,Critical,Input country SG != matched country US,main_country_code,US
+561,6eb19357-93e4-11eb-91fb-73d498260b10,Vertiv,duplicate_veridion_id,Critical,"veridion_id 6eb19357-93e4-11eb-91fb-73d498260b10 matched to 2 companies: 561, 558",matched_veridion_id,6eb19357-93e4-11eb-91fb-73d498260b10
+581,f0699550-93e4-11eb-b89f-536884b3e7dd,Zalaris,duplicate_veridion_id,Critical,"veridion_id f0699550-93e4-11eb-b89f-536884b3e7dd matched to 2 companies: 581, 582",matched_veridion_id,f0699550-93e4-11eb-b89f-536884b3e7dd
+582,f0699550-93e4-11eb-b89f-536884b3e7dd,Zalaris,duplicate_veridion_id,Critical,"veridion_id f0699550-93e4-11eb-b89f-536884b3e7dd matched to 2 companies: 581, 582",matched_veridion_id,f0699550-93e4-11eb-b89f-536884b3e7dd
+586,a2b8aad1-93e4-11eb-b89f-536884b3e7dd,Ziff Davis,location_mismatch,Critical,Input country IE != matched country US,main_country_code,US
+60,e34c0a10-93e4-11eb-90d2-e3355a7e800b,AVIAT NETWORKS,location_mismatch,Critical,Input country JP != matched country US,main_country_code,US
+66,d57e2265-193a-11f0-abd2-b1121b4598c4,Bb connect,location_mismatch,Critical,Input country TH != matched country ZA,main_country_code,ZA
+68,05804ba6-93e5-11eb-8859-29e7c34dee35,BCD,location_mismatch,Critical,Input country SG != matched country NL,main_country_code,NL
+68,05804ba6-93e5-11eb-8859-29e7c34dee35,BCD,duplicate_veridion_id,Critical,"veridion_id 05804ba6-93e5-11eb-8859-29e7c34dee35 matched to 2 companies: 69, 68",matched_veridion_id,05804ba6-93e5-11eb-8859-29e7c34dee35
+69,05804ba6-93e5-11eb-8859-29e7c34dee35,BCD,duplicate_veridion_id,Critical,"veridion_id 05804ba6-93e5-11eb-8859-29e7c34dee35 matched to 2 companies: 69, 68",matched_veridion_id,05804ba6-93e5-11eb-8859-29e7c34dee35
+8,3bd57537-967f-11eb-a6b4-898f90f73868,Kearney,location_mismatch,Critical,Input country SG != matched country NO,main_country_code,NO
+10,00cf38f4-f8ab-11ed-8629-7d5d4c8e5628,Accenture,location_mismatch,High,Input country NO != matched country MU,main_country_code,MU
+119,a11480ae-2a2a-11ef-917e-edda38f44563,Daily Jurr'at,location_mismatch,High,Input country PK != matched country NAN,main_country_code,NAN
+119,a11480ae-2a2a-11ef-917e-edda38f44563,Daily Jurr'at,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+142,0f30fe9d-1114-11ec-baf7-7d3c206bcfd6,The Hostmaster,location_mismatch,High,Input country DK != matched country GR,main_country_code,GR
+162,b084ffb5-0ed2-11ec-b768-ff36d9489970,Egencia,location_mismatch,High,Input country SE != matched country FR,main_country_code,FR
+255,04ebfae0-93e5-11eb-91fb-73d498260b10,Oberthur,location_mismatch,High,Input country NO != matched country FR,main_country_code,FR
+263,05627bc4-2d4f-11ed-950e-251a58e3dabf,Ingram Micro,location_mismatch,High,Input country SE != matched country NAN,main_country_code,NAN
+263,05627bc4-2d4f-11ed-950e-251a58e3dabf,Ingram Micro,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+28,cfdf1a86-0be7-11ee-b777-4f8aa0e12aee,Altair Global Relocation,location_mismatch,High,Input country SG != matched country NAN,main_country_code,NAN
+28,cfdf1a86-0be7-11ee-b777-4f8aa0e12aee,Altair Global Relocation,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+282,ebdf7956-93e4-11eb-b4a6-27899be4e45d,Jobstreet,location_mismatch,High,Input country SG != matched country PH,main_country_code,PH
+296,b8aad003-046a-11ed-b18e-07bfbde14f48,Koda Talent,location_mismatch,High,Input country DK != matched country GB,main_country_code,GB
+304,165d28d0-93e5-11eb-8ad6-7326edce8d21,LEASEPLAN,location_mismatch,High,Input country DK != matched country NL,main_country_code,NL
+31,4706bd71-93e5-11eb-aa66-9b8d95e2171b,Amazon Web Services EMEA,location_mismatch,High,Input country NO != matched country NAN,main_country_code,NAN
+31,4706bd71-93e5-11eb-aa66-9b8d95e2171b,Amazon Web Services EMEA,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+339,1c63d2ba-93e5-11eb-9937-4fab995bf8ff,Nagarro,location_mismatch,High,Input country NO != matched country DE,main_country_code,DE
+35,e97d1f55-93e4-11eb-be3a-7f925cb94351,Analysys Mason,location_mismatch,High,Input country NO != matched country IT,main_country_code,IT
+394,35f81970-cd9f-11ef-9e16-4de35b974c70,Varsta s.r.o,location_mismatch,High,Input country FI != matched country CZ,main_country_code,CZ
+402,42c3ecf7-1d65-11ee-9df5-e543427f87fa,Posten Bring,year_founded_ancient,High,Year founded 1647 is before 1800 -- verify,year_founded,1647
+429,b9b2d1d2-9a09-11ec-9faf-49592d66acb7,RTTD,location_mismatch,High,Input country GB != matched country DE,main_country_code,DE
+456,e08289d1-93e4-11eb-b89f-536884b3e7dd,Signicat,location_mismatch,High,Input country NO != matched country LT,main_country_code,LT
+459,5a7a2c68-01b6-11ef-a6e7-4b6868411cfb,SIPM - Société IHEB des Portes Motorisées,location_mismatch,High,Input country BE != matched country TN,main_country_code,TN
+468,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,location_mismatch,High,Input country TH != matched country NAN,main_country_code,NAN
+468,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+470,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,location_mismatch,High,Input country SG != matched country NAN,main_country_code,NAN
+470,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+473,450b89b9-93e5-11eb-8ad6-7326edce8d21,Southern Cable,location_mismatch,High,Input country MY != matched country MM,main_country_code,MM
+476,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,location_mismatch,High,Input country MT != matched country GB,main_country_code,GB
+482,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,location_mismatch,High,Input country SG != matched country IN,main_country_code,IN
+489,f79cff60-93e4-11eb-90d2-e3355a7e800b,SystemTeknik,location_mismatch,High,Input country DK != matched country PL,main_country_code,PL
+532,0bc44cb5-93e5-11eb-8474-3bbe2d07207d,SETEC,location_mismatch,High,Input country DK != matched country ES,main_country_code,ES
+541,712e21b9-f0b1-11ee-8297-17c39b32c1d5,TPM Data,location_mismatch,High,Input country DK != matched country NAN,main_country_code,NAN
+541,712e21b9-f0b1-11ee-8297-17c39b32c1d5,TPM Data,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+544,887be6a5-93e4-11eb-a746-fdabd18be9c6,Trend Micro,location_mismatch,High,Input country SG != matched country JP,main_country_code,JP
+59,0fc3f2d0-0453-11ed-b02a-97e9d5b4bc17,Aviat Networks,location_mismatch,High,Input country BD != matched country NAN,main_country_code,NAN
+59,0fc3f2d0-0453-11ed-b02a-97e9d5b4bc17,Aviat Networks,missing_critical_field,High,Field 'main_country_code' is empty,main_country_code,
+77,e84cb5a0-93e4-11eb-8e19-198fb02d6f96,Bording Danmark,year_founded_ancient,High,Year founded 1792 is before 1800 -- verify,year_founded,1792
+10,00cf38f4-f8ab-11ed-8629-7d5d4c8e5628,Accenture,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+101,eb823b24-1e9c-11ee-918e-3b99085851a3,COMENGINEERING SDN BHD.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+101,eb823b24-1e9c-11ee-918e-3b99085851a3,COMENGINEERING SDN BHD.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+103,ff338e8e-b929-11ed-89f1-bd62b3e1c745,Commscope Technologies Ag,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+104,0094d3b3-1b06-11ec-8d54-8181ab1eaaa9,CommScope,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+104,0094d3b3-1b06-11ec-8d54-8181ab1eaaa9,CommScope,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+116,e8e82741-5871-11ec-b633-39790144a985,Cushman & Wakefield Services Thailand Co. Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+118,024d3428-93e5-11eb-b4a6-27899be4e45d,Bonnier Publications,location_mismatch,Medium,Input country DK != matched country NO,main_country_code,NO
+119,a11480ae-2a2a-11ef-917e-edda38f44563,Daily Jurr'at,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+127,beddde1c-93e4-11eb-8859-29e7c34dee35,Dell,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+128,19b0d795-59c6-11ed-befb-0d84f255ed04,Dell,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+13,1000ca72-f7d7-11ed-bb8f-e9ec1594da2e,Acome Xintai Cables Co. Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+132,4d8576a2-14c1-11ee-98f2-2b13cee7793d,Deloitte Consulting Malaysia Sdn Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+146,5ed6dfd6-205c-11ee-8d01-ef4abbbd90e4,Dtac-trinet,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+146,5ed6dfd6-205c-11ee-8d01-ef4abbbd90e4,Dtac-trinet,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+148,d3ccacb0-a3ce-11ed-b93a-8509659c73d1,DXC Technology Norge AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+149,f19d20b5-250a-11ec-b70f-ed0ff919fa1a,DXC Technology Sverige AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+151,8f8f8cf9-03e0-11ec-ac6b-6d73d9b682b2,Eastcompeace,stale_data,Medium,Data last updated 897 days ago (2023-09-04),last_updated_at,2023-09-04T07:27:27.000Z
+152,203f5ad6-b918-11ed-bc6c-cde58c4dffa0,Eastcompeace Smart Card Bangladesh Limited.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+157,c01a55bf-93e4-11eb-9937-4fab995bf8ff,EDOTCO Group,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+17,099ed3a8-1afb-11ec-a882-057f42292856,Adobe Systems Software Ireland,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+170,1b8f0f20-2504-11ec-87f0-9df72566ba84,Ericsson,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+171,d2916f52-250a-11ec-8093-db09f614eb78,Ericsson Thailand Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+174,36729930-2d35-11ed-98d8-c5babc9e48bf,Ericsson,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+175,01a05990-08db-11ee-a82b-313aff40d3b6,ERNST & YOUNG CC,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+183,3034bc10-74ad-11ed-9364-a958028bfff1,EXFO Finland Oy.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+187,631c5ae7-e7f1-11ec-ad32-8d2a499c20f7,F5 Networks Inc.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+187,631c5ae7-e7f1-11ec-ad32-8d2a499c20f7,F5 Networks Inc.,stale_data,Medium,Data last updated 1349 days ago (2022-06-09),last_updated_at,2022-06-09T11:21:11.000Z
+19,3c9b6969-fdd5-11ef-8bcd-e7d9bf87b1c1,Advanced Network Solutions Sdn. Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+196,05a1f7e2-1b05-11ec-adb0-cd37d3ec1182,Sykes Enterprises Inc.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+198,21d91ebf-1b00-11ec-a8e8-f10d0988514b,Gartner Norge,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+199,55654d24-2501-11ec-afbe-77d05334befc,GBT CAD Services,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+210,c9226d45-aa22-11ed-bb93-cd216f6acc3c,Anbieter Google Ireland,stale_data,Medium,Data last updated 790 days ago (2023-12-19),last_updated_at,2023-12-19T14:18:47.000Z
+211,0e257043-dc98-11ef-b8b0-a1dc081da81f,Grameenphone Centre,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+225,c4a8edac-a10f-11ed-8865-3b27972b8eff,Hewlett-Packard M Sdn. Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+226,c71f7ee3-0402-11ef-a267-5139ead7b0d4,Hewlett-Packard Thailand Company Limited,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+227,571d319b-1e68-11ee-8977-f9df9a4bf47f,Hewlett-Packard ApS.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+229,d3c03269-e0ca-11ee-af37-875b13c328d9,Hewlett Packard Depot Rd,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+230,4676a351-f930-11ed-b4e8-cf8e051b3eab,Hewlett-Packard Sverige AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+230,4676a351-f930-11ed-b4e8-cf8e051b3eab,Hewlett-Packard Sverige AB.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+234,f6162cf3-5a2d-11ed-be40-7d734d234848,HP Inc Thailand Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+235,e861f812-cf3e-11ed-a9e6-41f52173ea03,HP Inc Denmark ApS.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+235,e861f812-cf3e-11ed-a9e6-41f52173ea03,HP Inc Denmark ApS.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+239,81727301-2350-11ec-be87-a3acfe0d4893,Huawei Enterprise,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+241,47d1fe26-4a46-11ef-a31d-a303c6a91d6a,Huawei Denmark,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+243,8a15fed6-1b00-11ec-9b25-637f12b6c164,Huawei Technologies Thailand Company Limited,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+243,8a15fed6-1b00-11ec-9b25-637f12b6c164,Huawei Technologies Thailand Company Limited,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+244,fea798e2-1afc-11ec-9308-05476ec24aab,Huawei Technologies Norway AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+245,ca2f9ba8-8aa4-11ec-9066-739984ffef59,HUAWEI Pakistan,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+247,7d5aecb0-1b05-11ec-88d5-df9161de908b,Huber Suhner A/S.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+257,25bf4898-a69a-11ec-9108-57519746fb39,IMI Mobile VAS Ltd FZE,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+259,c2a15e50-d5c4-11ee-b607-b56d5b475a9b,Independent Pak Media,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+269,3c29f631-0c51-11ec-a966-a7729a63d3f1,Advisas GmbH,location_mismatch,Medium,Input country DK != matched country DE,main_country_code,DE
+271,dff13de7-1afd-11ec-a31a-a7a88bbb321b,Ipsos Sdn Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+273,4cf5285b-27d1-11ef-bd6f-218060e3190a,ISS Facility Services AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+274,b6933ece-a507-11ec-aceb-79f5b854cd8b,ISS Facility Services Norge,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+28,cfdf1a86-0be7-11ee-b777-4f8aa0e12aee,Altair Global Relocation,stale_data,Medium,Data last updated 787 days ago (2023-12-22),last_updated_at,2023-12-22T14:15:18.000Z
+280,117f0e3f-9c88-11ef-8bab-03376d671938,JLL CORPORATE SOLUTIONS AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+280,117f0e3f-9c88-11ef-8bab-03376d671938,JLL CORPORATE SOLUTIONS AB.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+283,3029aeeb-1b04-11ec-be44-b33b64e33ebc,Johnson Controls Denmark ApS Head office,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+284,a0c7c82f-a62d-11ed-b2cd-53de41d2c5f2,Jones Lang Lasalle Property Consultants Pte. Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+285,14b174a0-93e5-11eb-8ad6-7326edce8d21,Kahoot,location_mismatch,Medium,Input country DK != matched country NO,main_country_code,NO
+289,da7ed6a5-fb93-11ee-aa89-23a399016fc1,Kerry Freight Pakistan PVT LTD.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+293,db8d8f95-f669-11ed-a149-9b392686bc00,Foretak. KLM-Royal Dutch Airlines filial Av utenlandsk,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+298,0367192e-2d03-11ef-952e-0de48eef49d7,Frederikssund St.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+299,2a5d0b59-1b05-11ec-8de4-3bb83042adac,Korn Ferry,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+3,45309031-f8ab-11ed-89fe-613148a94f23,3 Step IT A/S.,location_mismatch,Medium,Input country NO != matched country DK,main_country_code,DK
+303,ccb5e8c5-49ac-11ef-9397-29a989c8ce8f,Loxysoft,location_mismatch,Medium,Input country NO != matched country SE,main_country_code,SE
+307,f4d246a0-93e4-11eb-b89f-536884b3e7dd,LinkedIn,website_is_social_media,Medium,Website domain 'linkedin.com' is a social media site,website_domain,linkedin.com
+308,66e03d76-665d-11ee-817f-01351e557207,LinkedinSingapore,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+308,66e03d76-665d-11ee-817f-01351e557207,LinkedinSingapore,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+309,8fc467df-1b06-11ec-a68d-499e0c2c3a34,LM Ericsson Bangladesh Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+309,8fc467df-1b06-11ec-a68d-499e0c2c3a34,LM Ericsson Bangladesh Ltd.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+31,4706bd71-93e5-11eb-aa66-9b8d95e2171b,Amazon Web Services EMEA,stale_data,Medium,Data last updated 1375 days ago (2022-05-14),last_updated_at,2022-05-14T10:02:04.000Z
+310,5e5c806a-15d2-11ee-91ed-73baf7a27807,Scan. Tek. Optik ApS.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+320,8a8769f3-f8b6-11ed-9214-3d96876bd85b,Mavenir Systems AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+324,37de0385-e6d6-11ed-8bb1-3d6aecbca671,Media Times Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+325,ca6898fe-0d75-11ec-bc3a-abf705312cc2,Meisel AS,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+327,146bd77c-4d69-11ed-b869-0b9c3de59569,Microsoft Ireland Operations,stale_data,Medium,Data last updated 998 days ago (2023-05-25),last_updated_at,2023-05-25T23:36:13.000Z
+329,bbfc7c57-a379-11ed-8bd9-e537e5b659ad,Microsoft Regional Sales Corporation,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+329,bbfc7c57-a379-11ed-8bd9-e537e5b659ad,Microsoft Regional Sales Corporation,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+33,00304b2c-20c9-11ee-be66-7b2fbd8ee4f0,American Express Corp.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+336,40e47543-93e5-11eb-8ad6-7326edce8d21,Modulex,website_is_social_media,Medium,Website domain 'modulex.com' is a social media site,website_domain,modulex.com
+338,b67a2282-e926-11ed-bb20-d929ca7b3418,Mustika Teratai Sdn. Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+342,24db63d1-8aa4-11ec-9150-8d453a1e7910,NEC Corporation Of Malaysia Sdn. Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+351,1238cd68-9cd4-11ef-b56b-31d2bc338e4f,New Skies Satellites B.V.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+351,1238cd68-9cd4-11ef-b56b-31d2bc338e4f,New Skies Satellites B.V.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+356,74601f29-1afc-11ec-aa0f-ab42aaaa4d70,Nokia Solutions And Networks Sdn Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+357,5c494e9a-1b04-11ec-b160-7721fd8862eb,Nokia solutions And Networks Norge AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+358,d3b679f6-93e4-11eb-b89f-536884b3e7dd,Nokia Solutions and Networks,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+36,1dd418f5-e3d2-11ed-ac12-fbc94f3c13a4,R Mason Site Services Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+365,5212c34c-f8af-11ed-b2ae-8f7420b1f92e,NTT DATA Thailand,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+367,44dda433-8ac1-11ec-b892-9b33177d601b,NTT DATA Business Solutions Hungary,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+368,199a216c-a172-11ef-986c-f747ad1123c9,itelligence AG - SAP Berater - Geschäftsstelle Stuttgart,location_mismatch,Medium,Input country DK != matched country DE,main_country_code,DE
+371,a25c4651-1e9d-11ef-8493-1bd9c889e9e7,Och DK A/S.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+373,a54919b7-93e4-11eb-b4a6-27899be4e45d,OMD World Imaging,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+374,c7578028-8aa5-11ec-8962-8b4db591a2d2,OMD Norway,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+377,56287c74-2509-11ec-bde8-71cf682bd51e,Omnicom Media Group AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+378,c1a538ea-8a9a-11ec-a4f2-5511448670fd,Omnicom Media Group Asia Pacific,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+379,50a6dd3e-c175-11ec-8c4a-c37e31e9be9e,ON THE SPOT,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+382,cd9b9c12-1b00-11ec-aa6a-03cd9b476476,Oracle Corporation Sdn. Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+384,147df165-1b04-11ec-9b02-8dfd4ec6ef01,Oracle Norge AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+391,09d8b5fe-ecdb-11ee-96d4-63842c7d9e5f,Pakistan Institute of Nuclear Science & Technology,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+405,c2d2c772-e602-11ed-aaf1-a9bb6aa25f65,Pricewaterhousecoopers Statsautoriseret Revisionspartnerselskab,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+41,8ebb9a30-f868-11ed-a012-23d8e35cf067,Aon Invest A/S.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+413,55862ac9-9d66-11ef-aecb-ed811e9ee609,QLIKTECH INTERNATIONAL AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+413,55862ac9-9d66-11ef-aecb-ed811e9ee609,QLIKTECH INTERNATIONAL AB.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+42,94b23b7a-a0a5-11ed-9081-2b8f862bccfc,Aon Norway,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+42,94b23b7a-a0a5-11ed-9081-2b8f862bccfc,Aon Norway,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+420,9973fa6b-8aae-11ec-be09-3b46a3ec669e,Red Hat Asia Pacific,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+425,168fa5a3-20d1-11ee-955b-359ace42ebb8,RevealCX Inc.,website_is_social_media,Medium,Website domain 'aiincx.com' is a social media site,website_domain,aiincx.com
+427,11a58013-c50b-11ef-9531-7716dbb12d27,Rhenus Warehousing Solutions,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+429,b9b2d1d2-9a09-11ec-9faf-49592d66acb7,RTTD,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+436,b1e580a1-583d-11ec-91ee-edc6c109839b,Saluran Cekap M Sdn Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+436,b1e580a1-583d-11ec-91ee-edc6c109839b,Saluran Cekap M Sdn Bhd.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+437,2d6323ad-1afe-11ec-be37-19557aad561c,Samsung Electronics Nordic AB.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+44,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+447,427adc04-e7a9-11ec-b6b7-8f4fbf416354,Vision_Smart_Batteries_Backup_Power,stale_data,Medium,Data last updated 736 days ago (2024-02-12),last_updated_at,2024-02-12T00:23:49.000Z
+45,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+457,ab1c21c0-f8b5-11ed-a8b3-7b4d48a6e9d9,Sillehoved,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+46,50c0e708-22bf-11ec-9024-ef7bc13965aa,Apple Malaysia Sdn Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+46,50c0e708-22bf-11ec-9024-ef7bc13965aa,Apple Malaysia Sdn Bhd.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+464,13bdaad5-0fd2-11ee-bf56-93e389618473,SF Holding,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+464,13bdaad5-0fd2-11ee-bf56-93e389618473,SF Holding,stale_data,Medium,Data last updated 958 days ago (2023-07-04),last_updated_at,2023-07-04T13:34:08.000Z
+469,ca236fc9-1b01-11ec-893d-41807d3de292,SoftwareONE Norge AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+472,2c51a7ea-d88d-11ec-8458-930fb706770a,South Pole,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+48,34818680-89c1-11ec-a621-3f13cdb5ccc4,Arelion,location_mismatch,Medium,Input country NO != matched country SE,main_country_code,SE
+480,05cf9ef0-f8c2-11ed-a4de-7df22657eaf0,Stena Recycling AB - Tingstad,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+482,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,website_is_social_media,Medium,Website domain 'subex.com' is a social media site,website_domain,subex.com
+483,c98e8805-93e4-11eb-8e19-198fb02d6f96,Subex,website_is_social_media,Medium,Website domain 'subex.com' is a social media site,website_domain,subex.com
+492,4ccb39c7-c026-11ec-9880-5b9f9a6d0d58,Talend sa.,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+497,022d980b-f3c6-11ed-b085-2f3146c45f0c,Tata Consultancy Services Chile S.A.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+504,f299bc06-0aee-11ef-b572-d11295d15c52,Tech Mahindra,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+506,04a78940-19a9-11ee-aec0-a1af3c434505,Telecom Equipment Pte Ltd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+518,00d19d70-5e13-11ef-904a-b5358eb47b36,Telenor Franchise Brainz Communication,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+519,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,website_is_social_media,Medium,Website domain 'telenorlinx.com' is a social media site,website_domain,telenorlinx.com
+525,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,website_is_social_media,Medium,Website domain 'telenorlinx.com' is a social media site,website_domain,telenorlinx.com
+526,dbe2248f-aba6-11ef-b6d6-0b609ebb973a,Telenor Software Lab AS TSL,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+533,88ebf1ce-3a02-11ee-94b5-fd90c5a93d00,Gemalto Norge AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+548,8f3823fb-e950-11ed-ae60-5967c8ecc505,TT DotCom Sdn. Bhd - Johor Operation Engineering Office,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+553,002a4e16-508e-11ef-9563-0f2690a21857,Virtual University of Pakistan VU,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+555,1925c702-02d1-11ed-b24a-09cde5c89edf,Urconsult,location_mismatch,Medium,Input country DK != matched country SE,main_country_code,SE
+560,3dab2b4c-b0d3-11ef-95f9-0de7499436cf,Vertiv Energy Private Limited,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+564,387071d4-9f86-11ec-bb62-ef8222f30268,Mv-nordic Danmark,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+581,f0699550-93e4-11eb-b89f-536884b3e7dd,Zalaris,location_mismatch,Medium,Input country FI != matched country NO,main_country_code,NO
+585,4d56b450-e160-11eb-affd-256fd8cf1b98,Lahore Warehouse pko3,stale_data,Medium,Data last updated 1022 days ago (2023-05-02),last_updated_at,2023-05-02T04:31:52.000Z
+588,3a1f7b24-683a-11ee-92e5-016d0f508b74,ZTE Thailand,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+59,0fc3f2d0-0453-11ed-b02a-97e9d5b4bc17,Aviat Networks,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+590,3a852200-1b06-11ec-ae98-5d8c88c64981,ZTE Corporation Bangladesh Limited,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+81,91a6c984-27a7-11ef-ba21-2b94af863263,Bundgaard Køleteknik A/S.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+91,bd5d453c-c0b6-11ec-985b-d74077f0fb21,China Unicom Singapore,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+96,9efd3f68-c418-11ef-92e8-6df27b7ad8f3,Cisco Systems Norway AS,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+96,9efd3f68-c418-11ef-92e8-6df27b7ad8f3,Cisco Systems Norway AS,missing_critical_field,Medium,Field 'generated_description' is empty,generated_description,
+99,00bc7e85-9307-11ec-9f06-a57206a728ac,OM Technologies Sdn.Bhd.,missing_critical_field,Medium,Field 'website_url' is empty,website_url,
+103,ff338e8e-b929-11ed-89f1-bd62b3e1c745,Commscope Technologies Ag,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+104,0094d3b3-1b06-11ec-8d54-8181ab1eaaa9,CommScope,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+111,cd6d59f7-db91-11ed-94cd-43d0fd86d1aa,Crayon Cloud Day 2018,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+119,a11480ae-2a2a-11ef-917e-edda38f44563,Daily Jurr'at,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+13,1000ca72-f7d7-11ed-bb8f-e9ec1594da2e,Acome Xintai Cables Co. Ltd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+146,5ed6dfd6-205c-11ee-8d01-ef4abbbd90e4,Dtac-trinet,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+153,d3e5dfe4-123f-11ec-b7b8-257f68cd18d4,Eastcompeace,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+168,048d6286-247d-11ed-94bd-fb4903e54c24,Energimidt,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+175,01a05990-08db-11ee-a82b-313aff40d3b6,ERNST & YOUNG CC,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+184,4492f480-6dc1-11ec-8496-47d4a2350ae0,Exide technologies AS avd Stavanger,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+187,631c5ae7-e7f1-11ec-ad32-8d2a499c20f7,F5 Networks Inc.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+19,3c9b6969-fdd5-11ef-8bcd-e7d9bf87b1c1,Advanced Network Solutions Sdn. Bhd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+198,21d91ebf-1b00-11ec-a8e8-f10d0988514b,Gartner Norge,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+201,fce143ad-93e4-11eb-86dd-ffbd1b53140e,HarPal Geo,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+207,1d514729-01ae-11ef-ba8c-a5c322c4d97c,Google Asia Pacific Pte. Ltd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+227,571d319b-1e68-11ee-8977-f9df9a4bf47f,Hewlett-Packard ApS.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+229,d3c03269-e0ca-11ee-af37-875b13c328d9,Hewlett Packard Depot Rd,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+230,4676a351-f930-11ed-b4e8-cf8e051b3eab,Hewlett-Packard Sverige AB.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+235,e861f812-cf3e-11ed-a9e6-41f52173ea03,HP Inc Denmark ApS.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+237,d5c3fb2e-a8c9-11ef-9c3c-1f32e3c7982a,HP PPS Sales Sdn Bhd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+241,47d1fe26-4a46-11ef-a31d-a303c6a91d6a,Huawei Denmark,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+245,ca2f9ba8-8aa4-11ec-9066-739984ffef59,HUAWEI Pakistan,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+247,7d5aecb0-1b05-11ec-88d5-df9161de908b,Huber Suhner A/S.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+259,c2a15e50-d5c4-11ee-b607-b56d5b475a9b,Independent Pak Media,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+274,b6933ece-a507-11ec-aceb-79f5b854cd8b,ISS Facility Services Norge,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+28,cfdf1a86-0be7-11ee-b777-4f8aa0e12aee,Altair Global Relocation,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+280,117f0e3f-9c88-11ef-8bab-03376d671938,JLL CORPORATE SOLUTIONS AB.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+298,0367192e-2d03-11ef-952e-0de48eef49d7,Frederikssund St.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+303,ccb5e8c5-49ac-11ef-9397-29a989c8ce8f,Loxysoft,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+308,66e03d76-665d-11ee-817f-01351e557207,LinkedinSingapore,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+309,8fc467df-1b06-11ec-a68d-499e0c2c3a34,LM Ericsson Bangladesh Ltd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+320,8a8769f3-f8b6-11ed-9214-3d96876bd85b,Mavenir Systems AB.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+324,37de0385-e6d6-11ed-8bb1-3d6aecbca671,Media Times Ltd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+325,ca6898fe-0d75-11ec-bc3a-abf705312cc2,Meisel AS,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+33,00304b2c-20c9-11ee-be66-7b2fbd8ee4f0,American Express Corp.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+34,d791fd63-e113-11ec-a72c-1538a9321a8e,American Express Company AS,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+343,016a7543-93e5-11eb-919a-b3f9a5ad205c,Dataphone,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+356,74601f29-1afc-11ec-aa0f-ab42aaaa4d70,Nokia Solutions And Networks Sdn Bhd.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+367,44dda433-8ac1-11ec-b892-9b33177d601b,NTT DATA Business Solutions Hungary,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+372,d9669f7b-93e4-11eb-91fb-73d498260b10,OK a.m.b.a,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+374,c7578028-8aa5-11ec-8962-8b4db591a2d2,OMD Norway,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+377,56287c74-2509-11ec-bde8-71cf682bd51e,Omnicom Media Group AS,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+391,09d8b5fe-ecdb-11ee-96d4-63842c7d9e5f,Pakistan Institute of Nuclear Science & Technology,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+405,c2d2c772-e602-11ed-aaf1-a9bb6aa25f65,Pricewaterhousecoopers Statsautoriseret Revisionspartnerselskab,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+413,55862ac9-9d66-11ef-aecb-ed811e9ee609,QLIKTECH INTERNATIONAL AB.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+42,94b23b7a-a0a5-11ed-9081-2b8f862bccfc,Aon Norway,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+420,9973fa6b-8aae-11ec-be09-3b46a3ec669e,Red Hat Asia Pacific,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+425,168fa5a3-20d1-11ee-955b-359ace42ebb8,RevealCX Inc.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+429,b9b2d1d2-9a09-11ec-9faf-49592d66acb7,RTTD,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+442,3d92e128-13e4-11ec-b777-17d8447b66e7,Schneider Electric A/S.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+468,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+469,ca236fc9-1b01-11ec-893d-41807d3de292,SoftwareONE Norge AS,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+470,1c568f21-ef82-11ee-99aa-8b980cad1cb9,SoftwareOne,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+476,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+477,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+492,4ccb39c7-c026-11ec-9880-5b9f9a6d0d58,Talend sa.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+504,f299bc06-0aee-11ef-b572-d11295d15c52,Tech Mahindra,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+541,712e21b9-f0b1-11ee-8297-17c39b32c1d5,TPM Data,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+553,002a4e16-508e-11ef-9563-0f2690a21857,Virtual University of Pakistan VU,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+575,8c15d642-93e4-11eb-8474-3bbe2d07207d,Workday,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+579,e26d008f-4dae-11ee-820a-3797d6fca93c,Yinda Infocomm,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+580,1965cb44-f87f-11ed-ab94-9d382b3b5926,Zalaris HR Services Danmark A/S.,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+585,4d56b450-e160-11eb-affd-256fd8cf1b98,Lahore Warehouse pko3,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+588,3a1f7b24-683a-11ee-92e5-016d0f508b74,ZTE Thailand,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+59,0fc3f2d0-0453-11ed-b02a-97e9d5b4bc17,Aviat Networks,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,
+91,bd5d453c-c0b6-11ec-985b-d74077f0fb21,China Unicom Singapore,missing_contact_info,Low,Both primary_phone and primary_email are missing,primary_phone|primary_email,

@@ -1,0 +1,380 @@
+[
+  {
+    "input_row_key": "144",
+    "input_company_name": "DNB Bank Karl Johan",
+    "matched_company_name": "DNB",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "124",
+    "input_company_name": "DEAS A/S",
+    "matched_company_name": "DEAS Asset Management",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "548",
+    "input_company_name": "TT DOTCOM SDN. BHD.",
+    "matched_company_name": "TT DotCom Sdn. Bhd - Johor Operation Engineering Office",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "95",
+    "input_company_name": "CISCO INTERNATIONAL LIMITED",
+    "matched_company_name": "Cisco repair services",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.39, passed via containment=True)"
+  },
+  {
+    "input_row_key": "172",
+    "input_company_name": "ERICSSON AB",
+    "matched_company_name": "Ericsson Väst Seniorförening",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.44, passed via containment=True)"
+  },
+  {
+    "input_row_key": "54",
+    "input_company_name": "ATEA AS",
+    "matched_company_name": "Atea Logistics",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "111",
+    "input_company_name": "CRAYON A/S",
+    "matched_company_name": "Crayon Cloud Day 2018",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.44, passed via containment=True)"
+  },
+  {
+    "input_row_key": "241",
+    "input_company_name": "HUAWEI TECHNOLOGIES (DENMARK) ApS",
+    "matched_company_name": "Huawei Denmark",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "268",
+    "input_company_name": "Intrum Debt Finance AG",
+    "matched_company_name": "Intrum",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "359",
+    "input_company_name": "NORDEA BANK ABP, FILIAL I NORGE",
+    "matched_company_name": "Nordea",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "15",
+    "input_company_name": "ADECCO A/S",
+    "matched_company_name": "Adecco Fredericia",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "310",
+    "input_company_name": "SCANOPTIK A/S",
+    "matched_company_name": "Scan. Tek. Optik ApS.",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.52, passed via containment=False)"
+  },
+  {
+    "input_row_key": "160",
+    "input_company_name": "EGENCIA LLC",
+    "matched_company_name": "Egencia New Zealand",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "524",
+    "input_company_name": "TELENOR REAL ESTATE AS",
+    "matched_company_name": "Telenor",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "582",
+    "input_company_name": "ZALARIS HR SERVICES NORWAY AS",
+    "matched_company_name": "Zalaris",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "365",
+    "input_company_name": "Ntt (Thailand) Ltd",
+    "matched_company_name": "NTT DATA Thailand",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "417",
+    "input_company_name": "Radio Frequency Systems Gesellschaft mit beschrankter Haftung",
+    "matched_company_name": "Radio Frequency Systems GmbH",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "432",
+    "input_company_name": "SAILPOINT TECHNOLOGIES, INC.",
+    "matched_company_name": "SailPoint",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "380",
+    "input_company_name": "ONETRUST TECHNOLOGY LIMITED",
+    "matched_company_name": "ONETRUST",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "363",
+    "input_company_name": "NORWEGIAN AIR SHUTTLE AS (PS)",
+    "matched_company_name": "Norwegian",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.60, passed via containment=True)"
+  },
+  {
+    "input_row_key": "325",
+    "input_company_name": "MEISEL EIENDOM AS",
+    "matched_company_name": "Meisel AS",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "233",
+    "input_company_name": "HOPPECKE BATTERIEN GMBH & CO. KG",
+    "matched_company_name": "Hoppecke",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "254",
+    "input_company_name": "Idemia France SAS",
+    "matched_company_name": "IDEMIA",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "383",
+    "input_company_name": "ORACLE DANMARK APS",
+    "matched_company_name": "Oracle DBA DK",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "480",
+    "input_company_name": "Stena Recycling Holding AB",
+    "matched_company_name": "Stena Recycling AB - Tingstad",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "308",
+    "input_company_name": "LINKEDIN SINGAPORE PTE. LTD.",
+    "matched_company_name": "LinkedinSingapore",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "367",
+    "input_company_name": "NTT DATA Business Solutions Korlatolt Felelossegu Tarsasag",
+    "matched_company_name": "NTT DATA Business Solutions Hungary",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "113",
+    "input_company_name": "CRAYON PTE. LTD.",
+    "matched_company_name": "CRAYON WHITE",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.67, passed via containment=True)"
+  },
+  {
+    "input_row_key": "26",
+    "input_company_name": "AKTIESELSKABET RODOVRE CENTRUM",
+    "matched_company_name": "Rødovre Centrum",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "413",
+    "input_company_name": "QlikTech International Markets AB",
+    "matched_company_name": "QLIKTECH INTERNATIONAL AB.",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "478",
+    "input_company_name": "Starcom FZ-LLC",
+    "matched_company_name": "Starcominfo",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.67, passed via containment=False)"
+  },
+  {
+    "input_row_key": "521",
+    "input_company_name": "TELENOR NORGE AS",
+    "matched_company_name": "Telenor Norges",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "527",
+    "input_company_name": "TELENOR SVALBARD AS",
+    "matched_company_name": "Svalbard",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.67, passed via containment=True)"
+  },
+  {
+    "input_row_key": "504",
+    "input_company_name": "Tech Mahindra Ict Services (Malaysia) Sdn. Bhd.",
+    "matched_company_name": "Tech Mahindra",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "278",
+    "input_company_name": "AEON DANMARK A/S",
+    "matched_company_name": "Aeon art",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.67, passed via containment=True)"
+  },
+  {
+    "input_row_key": "199",
+    "input_company_name": "GBT TRAVEL SERVICES UK LIMITED",
+    "matched_company_name": "GBT CAD Services",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.69, passed via containment=False)"
+  },
+  {
+    "input_row_key": "164",
+    "input_company_name": "ELGIGANTEN GROSSIST A/S",
+    "matched_company_name": "Elgiganten",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "214",
+    "input_company_name": "GreenMind A/S",
+    "matched_company_name": "GreenMind Aalborg",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "435",
+    "input_company_name": "Salling Group Forsikring A/S",
+    "matched_company_name": "Salling Group",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "114",
+    "input_company_name": "CROWDSTRIKE SERVICES, INC.",
+    "matched_company_name": "CrowdStrike",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "184",
+    "input_company_name": "EXIDE TECHNOLOGIES AS",
+    "matched_company_name": "Exide technologies AS avd Stavanger",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "283",
+    "input_company_name": "JOHNSON CONTROLS DENMARK APS",
+    "matched_company_name": "Johnson Controls Denmark ApS Head office",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "179",
+    "input_company_name": "EUTELSAT S.A.",
+    "matched_company_name": "EUTELSAT IGO",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "337",
+    "input_company_name": "Monday. Kum Ltd.",
+    "matched_company_name": "Monday",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "39",
+    "input_company_name": "Anne Mette Lund",
+    "matched_company_name": "Anne Lund",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "449",
+    "input_company_name": "Shenzhen Sdmc Technology Co., Ltd",
+    "matched_company_name": "SDMC Technology",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "94",
+    "input_company_name": "CIENA LIMITED",
+    "matched_company_name": "Ciena BR",
+    "new_status": "needs_human_review",
+    "reason": "Ambiguous - sent to human review sheet with 5 candidates"
+  },
+  {
+    "input_row_key": "229",
+    "input_company_name": "Hewlett Packard Singapore (Sales) Pte., Ltd.",
+    "matched_company_name": "Hewlett Packard Depot Rd",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "211",
+    "input_company_name": "GRAMEENPHONE LTD",
+    "matched_company_name": "Grameenphone Centre",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "488",
+    "input_company_name": "Systems Limited",
+    "matched_company_name": "B2B Systems",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.78, passed via containment=True)"
+  },
+  {
+    "input_row_key": "331",
+    "input_company_name": "NW GRUPPEN A/S",
+    "matched_company_name": "SJ Gruppen",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.80, passed via containment=False)"
+  },
+  {
+    "input_row_key": "356",
+    "input_company_name": "NOKIA SERVICES AND NETWORKS MALAYSIA SDN. BHD.",
+    "matched_company_name": "Nokia Solutions And Networks Sdn Bhd.",
+    "new_status": "confirmed",
+    "reason": "Same entity (parent/subsidiary/branch), kept confirmed"
+  },
+  {
+    "input_row_key": "471",
+    "input_company_name": "SONY MOBILE COMMUNICATIONS AB",
+    "matched_company_name": "Mobile Communications Thesaurus",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.81, passed via containment=False)"
+  },
+  {
+    "input_row_key": "215",
+    "input_company_name": "grey advertising ( bangladesh) ltd.",
+    "matched_company_name": "ADVERTISING BANGLADESH",
+    "new_status": "no_good_match",
+    "reason": "Matched entity is clearly different (tsr=0.81, passed via containment=True)"
+  }
+]

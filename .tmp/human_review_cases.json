@@ -1,0 +1,607 @@
+[
+  {
+    "input_row_key": "160",
+    "input_company_name": "EGENCIA LLC",
+    "current_match": "Egencia New Zealand",
+    "current_match_vid": "21683381-0e12-11ec-9290-4759484bcf45",
+    "token_sort_ratio": 0.538,
+    "passed_via_containment": true,
+    "input_country": "US",
+    "matched_country": "US",
+    "input_city": "nan",
+    "matched_city": "Chicago",
+    "review_reason": "Ambiguous match: tsr=0.54, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Egencia New Zealand",
+        "veridion_id": "21683381-0e12-11ec-9290-4759484bcf45",
+        "composite_score": 0.8723,
+        "name_score": 0.8231,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Egencia",
+        "veridion_id": "3198bf61-93e5-11eb-8e19-198fb02d6f96",
+        "composite_score": 0.8333,
+        "name_score": 1.0,
+        "country_score": 0.6,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Egencia UK Ltd.",
+        "veridion_id": "4402a53a-93e5-11eb-86dd-ffbd1b53140e",
+        "composite_score": 0.6333,
+        "name_score": 1.0,
+        "country_score": 0.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "TRIME",
+        "veridion_id": "75ddf881-93e4-11eb-be5a-4f810ab55f2e",
+        "composite_score": 0.6,
+        "name_score": 1.0,
+        "country_score": 0.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Egencia",
+        "veridion_id": "61aa4157-4588-11ed-9ac3-0bfc898c3189",
+        "composite_score": 0.5667,
+        "name_score": 1.0,
+        "country_score": 0.0,
+        "city_score": 0.0
+      }
+    ]
+  },
+  {
+    "input_row_key": "365",
+    "input_company_name": "Ntt (Thailand) Ltd",
+    "current_match": "NTT DATA Thailand",
+    "current_match_vid": "5212c34c-f8af-11ed-b2ae-8f7420b1f92e",
+    "token_sort_ratio": 0.545,
+    "passed_via_containment": true,
+    "input_country": "TH",
+    "matched_country": "TH",
+    "input_city": "Bangkok",
+    "matched_city": "Bangkok",
+    "review_reason": "Ambiguous match: tsr=0.55, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "NTT DATA Thailand",
+        "veridion_id": "5212c34c-f8af-11ed-b2ae-8f7420b1f92e",
+        "composite_score": 0.6769,
+        "name_score": 0.6297,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "NTT DATA Business Solutions Thailand",
+        "veridion_id": "8ca257c0-2500-11ec-8a8c-a3b3ae9839e4",
+        "composite_score": 0.6712,
+        "name_score": 0.5531,
+        "country_score": 1.0,
+        "city_score": 0.6667
+      },
+      {
+        "company_name": "NTT Food Thailand Co..Ltd",
+        "veridion_id": "b239794f-fff6-11ee-930c-71addbb43c2c",
+        "composite_score": 0.5178,
+        "name_score": 0.6227,
+        "country_score": 1.0,
+        "city_score": 0.125
+      },
+      {
+        "company_name": "NTT Communications Thailand Company Limited",
+        "veridion_id": "2f5eb193-e65f-11ed-b817-77ecbd296908",
+        "composite_score": 0.4779,
+        "name_score": 0.4816,
+        "country_score": 1.0,
+        "city_score": 0.2353
+      },
+      {
+        "company_name": "NTT Com Asia",
+        "veridion_id": "46cd0fd8-93e5-11eb-b89f-536884b3e7dd",
+        "composite_score": 0.4447,
+        "name_score": 0.7118,
+        "country_score": 0.0,
+        "city_score": 0.4
+      }
+    ]
+  },
+  {
+    "input_row_key": "325",
+    "input_company_name": "MEISEL EIENDOM AS",
+    "current_match": "Meisel AS",
+    "current_match_vid": "ca6898fe-0d75-11ec-bc3a-abf705312cc2",
+    "token_sort_ratio": 0.6,
+    "passed_via_containment": true,
+    "input_country": "NO",
+    "matched_country": "NO",
+    "input_city": "Lier",
+    "matched_city": "nan",
+    "review_reason": "Ambiguous match: tsr=0.60, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Lier Planteland",
+        "veridion_id": "390b073a-93e5-11eb-97db-273ba5953680",
+        "composite_score": 0.7493,
+        "name_score": 0.4983,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Lierblikk",
+        "veridion_id": "00df4c07-3335-11ec-a736-a1890df23e9d",
+        "composite_score": 0.7062,
+        "name_score": 0.472,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Meisel AS",
+        "veridion_id": "ca6898fe-0d75-11ec-bc3a-abf705312cc2",
+        "composite_score": 0.6712,
+        "name_score": 0.8654,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Meisel Consulting",
+        "veridion_id": "06e92a75-93e5-11eb-8ad6-7326edce8d21",
+        "composite_score": 0.5365,
+        "name_score": 0.6266,
+        "country_score": 0.6,
+        "city_score": 0.1176
+      },
+      {
+        "company_name": "Grubman Shire Meiselas & Sacks",
+        "veridion_id": "d635aac4-93e4-11eb-b89f-536884b3e7dd",
+        "composite_score": 0.3067,
+        "name_score": 0.4722,
+        "country_score": 0.0,
+        "city_score": 0.3333
+      }
+    ]
+  },
+  {
+    "input_row_key": "383",
+    "input_company_name": "ORACLE DANMARK APS",
+    "current_match": "Oracle DBA DK",
+    "current_match_vid": "e9a40dcd-13d4-11ec-beb1-7f47ddf7321d",
+    "token_sort_ratio": 0.632,
+    "passed_via_containment": true,
+    "input_country": "DK",
+    "matched_country": "DK",
+    "input_city": "nan",
+    "matched_city": "nan",
+    "review_reason": "Ambiguous match: tsr=0.63, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Oracle DBA DK",
+        "veridion_id": "e9a40dcd-13d4-11ec-beb1-7f47ddf7321d",
+        "composite_score": 0.8782,
+        "name_score": 0.7717,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Oracle Danmark",
+        "veridion_id": "870eb57e-1b04-11ec-98ad-4b5172a2ed18",
+        "composite_score": 0.8667,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Oracle Konsulent",
+        "veridion_id": "6d988ff8-0c4e-11ec-88cf-a961528fe92b",
+        "composite_score": 0.7591,
+        "name_score": 0.6109,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "Danskk",
+        "veridion_id": "01cf78a4-93e5-11eb-b5f6-816dd10ac7b0",
+        "composite_score": 0.75,
+        "name_score": 0.6563,
+        "country_score": 1.0,
+        "city_score": 0.0
+      },
+      {
+        "company_name": "ORACLE Project",
+        "veridion_id": "79ff8942-6dde-11ec-b3f0-f59f095d7f84",
+        "composite_score": 0.7189,
+        "name_score": 0.5354,
+        "country_score": 1.0,
+        "city_score": 0.0
+      }
+    ]
+  },
+  {
+    "input_row_key": "480",
+    "input_company_name": "Stena Recycling Holding AB",
+    "current_match": "Stena Recycling AB - Tingstad",
+    "current_match_vid": "05cf9ef0-f8c2-11ed-a4de-7df22657eaf0",
+    "token_sort_ratio": 0.638,
+    "passed_via_containment": false,
+    "input_country": "SE",
+    "matched_country": "SE",
+    "input_city": "Gothenburg",
+    "matched_city": "Gothenburg",
+    "review_reason": "Ambiguous match: tsr=0.64, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Stena Recycling AB - Tingstad",
+        "veridion_id": "05cf9ef0-f8c2-11ed-a4de-7df22657eaf0",
+        "composite_score": 0.6918,
+        "name_score": 0.7296,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Stena Recycling AB.",
+        "veridion_id": "003027dc-fbde-11ee-a529-c1f26084d18e",
+        "composite_score": 0.6711,
+        "name_score": 0.9737,
+        "country_score": 1.0,
+        "city_score": 0.2105
+      },
+      {
+        "company_name": "Stena Recycling AB - Lidköping",
+        "veridion_id": "38fea658-f90b-11ee-a0bc-b93cf9a41d3a",
+        "composite_score": 0.6182,
+        "name_score": 0.8416,
+        "country_score": 1.0,
+        "city_score": 0.2105
+      },
+      {
+        "company_name": "Stena Recycling AB - Jönköping",
+        "veridion_id": "003a98e1-f620-11ed-8ca4-c70334e9840e",
+        "composite_score": 0.6011,
+        "name_score": 0.7987,
+        "country_score": 1.0,
+        "city_score": 0.2105
+      },
+      {
+        "company_name": "Stena Recycling AB - Skara",
+        "veridion_id": "15aab397-f98a-11ee-9429-abf456904f44",
+        "composite_score": 0.5682,
+        "name_score": 0.7456,
+        "country_score": 1.0,
+        "city_score": 0.1333
+      }
+    ]
+  },
+  {
+    "input_row_key": "308",
+    "input_company_name": "LINKEDIN SINGAPORE PTE. LTD.",
+    "current_match": "LinkedinSingapore",
+    "current_match_vid": "66e03d76-665d-11ee-817f-01351e557207",
+    "token_sort_ratio": 0.64,
+    "passed_via_containment": true,
+    "input_country": "SG",
+    "matched_country": "SG",
+    "input_city": "Singapore",
+    "matched_city": "Singapore",
+    "review_reason": "Ambiguous match: tsr=0.64, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "LinkedinSingapore",
+        "veridion_id": "66e03d76-665d-11ee-817f-01351e557207",
+        "composite_score": 0.7837,
+        "name_score": 0.9593,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Linkedin Local Singapore",
+        "veridion_id": "bd538962-a9a1-11ec-819d-93d1c51cb0f0",
+        "composite_score": 0.7521,
+        "name_score": 0.8177,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "LinkedIn Local Singapore Network",
+        "veridion_id": "10599a26-6837-11ee-97fd-51dd566ce664",
+        "composite_score": 0.7496,
+        "name_score": 0.74,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "LinkedIn Local Student",
+        "veridion_id": "51c39f6c-5fdc-11ef-bbda-5d0c6ce80bef",
+        "composite_score": 0.6709,
+        "name_score": 0.6059,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "LinkedIn Local Students",
+        "veridion_id": "2986fab5-c019-11ec-bfc8-5f3e65f42842",
+        "composite_score": 0.6677,
+        "name_score": 0.5978,
+        "country_score": 1.0,
+        "city_score": 1.0
+      }
+    ]
+  },
+  {
+    "input_row_key": "367",
+    "input_company_name": "NTT DATA Business Solutions Korlatolt Felelossegu Tarsasag",
+    "current_match": "NTT DATA Business Solutions Hungary",
+    "current_match_vid": "44dda433-8ac1-11ec-b892-9b33177d601b",
+    "token_sort_ratio": 0.645,
+    "passed_via_containment": false,
+    "input_country": "HU",
+    "matched_country": "HU",
+    "input_city": "Budapest",
+    "matched_city": "Budapest",
+    "review_reason": "Ambiguous match: tsr=0.65, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "NTT DATA Business Solutions Hungary",
+        "veridion_id": "44dda433-8ac1-11ec-b892-9b33177d601b",
+        "composite_score": 0.8221,
+        "name_score": 0.7427,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Autent Solutions",
+        "veridion_id": "0af0a050-8b80-11ed-8ab5-9d5cf8400908",
+        "composite_score": 0.8087,
+        "name_score": 0.7525,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Hays Hungary Korlátolt Felelősségű Társaság",
+        "veridion_id": "0099ded5-93e5-11eb-8e19-198fb02d6f96",
+        "composite_score": 0.6661,
+        "name_score": 0.5744,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "NTT DATA",
+        "veridion_id": "bf63b09c-953c-11eb-8b3f-9b1c5a76628d",
+        "composite_score": 0.6448,
+        "name_score": 0.8812,
+        "country_score": 0.6,
+        "city_score": 0.2353
+      },
+      {
+        "company_name": "MOL MOVE",
+        "veridion_id": "18dd6593-bff8-11ec-8b28-cb03f644c6b1",
+        "composite_score": 0.5984,
+        "name_score": 0.2727,
+        "country_score": 1.0,
+        "city_score": 1.0
+      }
+    ]
+  },
+  {
+    "input_row_key": "179",
+    "input_company_name": "EUTELSAT S.A.",
+    "current_match": "EUTELSAT IGO",
+    "current_match_vid": "45dbaaf8-93e5-11eb-8e19-198fb02d6f96",
+    "token_sort_ratio": 0.75,
+    "passed_via_containment": false,
+    "input_country": "FR",
+    "matched_country": "FR",
+    "input_city": "Paris",
+    "matched_city": "Paris",
+    "review_reason": "Ambiguous match: tsr=0.75, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "EUTELSAT IGO",
+        "veridion_id": "45dbaaf8-93e5-11eb-8e19-198fb02d6f96",
+        "composite_score": 0.958,
+        "name_score": 0.98,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Eutelsat Asia",
+        "veridion_id": "328c2081-25e7-11ec-a051-939956ac8241",
+        "composite_score": 0.925,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Eutelsat",
+        "veridion_id": "c9242d74-93e4-11eb-be5a-4f810ab55f2e",
+        "composite_score": 0.7929,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 0.1667
+      },
+      {
+        "company_name": "Eutelsat",
+        "veridion_id": "2d01f940-93e5-11eb-b4a6-27899be4e45d",
+        "composite_score": 0.7667,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 0.4444
+      },
+      {
+        "company_name": "Sat",
+        "veridion_id": "b88c4880-93e4-11eb-b5f6-816dd10ac7b0",
+        "composite_score": 0.6848,
+        "name_score": 0.9174,
+        "country_score": 1.0,
+        "city_score": 0.1667
+      }
+    ]
+  },
+  {
+    "input_row_key": "337",
+    "input_company_name": "Monday. Kum Ltd.",
+    "current_match": "Monday",
+    "current_match_vid": "0c78cf9d-93e5-11eb-86dd-ffbd1b53140e",
+    "token_sort_ratio": 0.75,
+    "passed_via_containment": true,
+    "input_country": "IL",
+    "matched_country": "IL",
+    "input_city": "Tel Aviv-Yafo",
+    "matched_city": "Tel Aviv-Yafo",
+    "review_reason": "Ambiguous match: tsr=0.75, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Monday",
+        "veridion_id": "0c78cf9d-93e5-11eb-86dd-ffbd1b53140e",
+        "composite_score": 0.966,
+        "name_score": 0.9235,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "MondayERT",
+        "veridion_id": "a98cff3b-1f09-11ed-98b0-cf19e5a003b9",
+        "composite_score": 0.9263,
+        "name_score": 0.9235,
+        "country_score": 1.0,
+        "city_score": 0.7619
+      },
+      {
+        "company_name": "monday U",
+        "veridion_id": "26d266d2-8525-11ec-885c-d7d64dcdf3b6",
+        "composite_score": 0.8121,
+        "name_score": 0.7289,
+        "country_score": 1.0,
+        "city_score": 0.7619
+      },
+      {
+        "company_name": "monday CRM",
+        "veridion_id": "12a6917a-5bb9-11ef-b10f-8b8073910fcb",
+        "composite_score": 0.774,
+        "name_score": 0.7683,
+        "country_score": 1.0,
+        "city_score": 0.7619
+      },
+      {
+        "company_name": "Monday insights",
+        "veridion_id": "009a74e2-5efe-11ed-a96c-6d96d592e288",
+        "composite_score": 0.6866,
+        "name_score": 0.6342,
+        "country_score": 1.0,
+        "city_score": 0.7619
+      }
+    ]
+  },
+  {
+    "input_row_key": "39",
+    "input_company_name": "Anne Mette Lund",
+    "current_match": "Anne Lund",
+    "current_match_vid": "02e56300-fff5-11eb-ba37-0759ad39afe6",
+    "token_sort_ratio": 0.75,
+    "passed_via_containment": false,
+    "input_country": "DK",
+    "matched_country": "DK",
+    "input_city": "Haderslev",
+    "matched_city": "Aalborg",
+    "review_reason": "Ambiguous match: tsr=0.75, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Anne Lund",
+        "veridion_id": "02e56300-fff5-11eb-ba37-0759ad39afe6",
+        "composite_score": 0.7205,
+        "name_score": 0.77,
+        "country_score": 1.0,
+        "city_score": 0.25
+      },
+      {
+        "company_name": "Mette Lund Keramik",
+        "veridion_id": "08521a99-e439-11ec-8014-190eb3984c2c",
+        "composite_score": 0.6879,
+        "name_score": 0.7564,
+        "country_score": 1.0,
+        "city_score": 0.2353
+      },
+      {
+        "company_name": "Anne Mette Høy",
+        "veridion_id": "02115b2b-65f6-11ef-a567-7774974824cc",
+        "composite_score": 0.6684,
+        "name_score": 0.8072,
+        "country_score": 1.0,
+        "city_score": 0.4286
+      },
+      {
+        "company_name": "Anne Katrine Lund",
+        "veridion_id": "2e92e5f5-0077-11ec-965b-f1428b66fb35",
+        "composite_score": 0.6622,
+        "name_score": 0.6042,
+        "country_score": 1.0,
+        "city_score": 0.375
+      },
+      {
+        "company_name": "Klinik for Fodterapi - Grenaa",
+        "veridion_id": "0312c1f7-ab19-11ef-80e0-f56edd414713",
+        "composite_score": 0.5898,
+        "name_score": 0.6036,
+        "country_score": 1.0,
+        "city_score": 0.2667
+      }
+    ]
+  },
+  {
+    "input_row_key": "94",
+    "input_company_name": "CIENA LIMITED",
+    "current_match": "Ciena BR",
+    "current_match_vid": "a1ba9bc3-93e4-11eb-a736-0f5b20ecb2f1",
+    "token_sort_ratio": 0.769,
+    "passed_via_containment": true,
+    "input_country": "GB",
+    "matched_country": "GB",
+    "input_city": "London",
+    "matched_city": "London",
+    "review_reason": "Ambiguous match: tsr=0.77, containment-based, needs human verification",
+    "all_candidates": [
+      {
+        "company_name": "Ciena BR",
+        "veridion_id": "a1ba9bc3-93e4-11eb-a736-0f5b20ecb2f1",
+        "composite_score": 0.9154,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Ciena DE",
+        "veridion_id": "ad5fdef2-93e4-11eb-97db-273ba5953680",
+        "composite_score": 0.9068,
+        "name_score": 0.9615,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Ciena",
+        "veridion_id": "9cc86f27-93e4-11eb-8e19-198fb02d6f96",
+        "composite_score": 0.875,
+        "name_score": 1.0,
+        "country_score": 1.0,
+        "city_score": 1.0
+      },
+      {
+        "company_name": "Ciena",
+        "veridion_id": "21455d80-93e5-11eb-b5f6-816dd10ac7b0",
+        "composite_score": 0.728,
+        "name_score": 1.0,
+        "country_score": 0.6,
+        "city_score": 0.3077
+      },
+      {
+        "company_name": "Ciena International",
+        "veridion_id": "08f8ee02-cf8e-11ec-aed1-35fcd61271a6",
+        "composite_score": 0.653,
+        "name_score": 1.0,
+        "country_score": 0.6,
+        "city_score": 0.3077
+      }
+    ]
+  }
+]

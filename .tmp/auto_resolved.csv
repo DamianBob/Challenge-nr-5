@@ -1,0 +1,320 @@
+input_row_key,input_company_name,matched_veridion_id,matched_company_name,confidence_score,resolution_tier,match_rationale,needs_review,name_score,country_score,city_score,address_score,signal_score
+1,2OPERATE A/S,8b99ef83-93e4-11eb-b997-8dd98d09cf25,2operate,0.9278,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.5185,1.0,1.0
+100,COMBA TELECOM LIMITED,85816b51-93e4-11eb-a736-0f5b20ecb2f1,Comba Telecom,0.8871,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.3226,0.0,1.0
+101,Comengineering Sdn. Bhd.,eb823b24-1e9c-11ee-918e-3b99085851a3,COMENGINEERING SDN BHD.,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+105,COMVIVA TECHNOLOGIES LIMITED,8913e0f5-93e4-11eb-91fb-73d498260b10,Comviva Technologies,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+107,CONTROL RISKS GROUP LIMITED,be890a78-9d75-11ed-816c-8fdd7f384ea6,Control Risks Group Holdings Ltd.,0.994,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9851,1.0,1.0,1.0,1.0
+108,CORPORATE COMMUNICATIONS AS,e48e4e11-93e4-11eb-919a-b3f9a5ad205c,Corporate Communications,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+109,"COUPA SOFTWARE, INC.",f62860c0-93e4-11eb-8e19-198fb02d6f96,Coupa,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+110,"COURSERA, INC.",7e044e20-93e4-11eb-8474-3bbe2d07207d,Coursera,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+112,CRAYON AS,16e36fd0-93e5-11eb-8e19-198fb02d6f96,Crayon Group,0.96,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9,1.0,1.0,1.0,1.0
+113,CRAYON PTE. LTD.,540f2cf7-127f-11ec-bb85-b19ad03f693c,CRAYON WHITE,0.9467,1,"Auto-resolved: strong name match, country match, domain/website match",True,0.9,1.0,0.0,0.0,1.0
+114,"CROWDSTRIKE SERVICES, INC.",01be7de3-0c24-11ec-aa7c-a3d935d57c91,CrowdStrike,0.8953,1,"Auto-resolved: strong name match, country match, city match",True,0.9258,1.0,1.0,1.0,0.25
+115,Searcher ApS,c7c58151-43ae-11ef-b5d2-e5c02fb4c089,Searcher,0.872,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.48,0.5,1.0
+117,DADES Center Ost ApS,1e999e70-93e5-11eb-91fb-73d498260b10,Dades,0.8893,1,"Auto-resolved: country match, city match, domain/website match",False,0.7857,1.0,1.0,1.0,0.75
+12,ACOME,fed105d4-93e4-11eb-9937-4fab995bf8ff,ACOME Company a Cooperative,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+121,DANSK SUNDHEDSSIKRING KOMPLEMENTARSELSKAB ApS,1f89f1e3-93e5-11eb-b5f6-816dd10ac7b0,Dansk Sundhedssikring,0.8682,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9065,1.0,1.0,0.5556,0.5
+122,DANSKE BANK A/S,c6eb5470-93e4-11eb-9937-4fab995bf8ff,Danske Bank,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+123,Dantec Nordics ApS,fdd5fee0-9bc7-11ec-abde-87ab8965fdf7,Dantec Nordics,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+124,DEAS A/S,00b85c80-0bf8-11ec-83e9-bfaaab8ed4b6,DEAS Asset Management,0.95,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.6667,1.0,1.0
+126,DELFI TECHNOLOGIES A/S,8647efa3-93e4-11eb-90d2-e3355a7e800b,Delfi Technologies,0.966,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.66,1.0
+127,DELL AS,beddde1c-93e4-11eb-8859-29e7c34dee35,Dell,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+131,DELOITTE AS,b69603af-1aff-11ec-bc98-195cbdc2446a,Deloitte Norge,0.9496,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.9364,1.0,1.0,1.0,0.75
+133,DELOITTE STATSAUTORISERET REVISIONSPARTNERSELSKAB,b14fddd0-93e4-11eb-b89f-536884b3e7dd,Revisto Statsautoriseret Revisionspartnerselskab,0.863,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.8682,1.0,0.0,0.0,0.5
+135,ELTEK AS,169a31db-93e5-11eb-919a-b3f9a5ad205c,Eltek,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+136,DELTA ELECTRONICS INT'L (SINGAPORE) PTE. LTD.,70923a3d-93e4-11eb-a33a-a3dfba582839,Delta Electronics,0.8869,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9314,1.0,1.0,0.1429,1.0
+138,DIAL ZERO (PRIVATE) LIMITED,9d28dea3-93e4-11eb-86dd-ffbd1b53140e,DIAL ZERO,0.8788,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.2727,0.0,1.0
+139,Nets Denmark A/S,1821bc30-93e5-11eb-a746-fdabd18be9c6,Nets group,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+14,ADAPT A/S,e8772100-93e4-11eb-b5f6-816dd10ac7b0,Adapt Agency,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+140,DIGI TELECOMMUNICATIONS SDN BHD,c2b35013-93e4-11eb-b997-8dd98d09cf25,DiGi Telecommunications,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+141,Digi Telecommunications Sdn. Bhd.,c2b35013-93e4-11eb-b997-8dd98d09cf25,DiGi Telecommunications,0.9214,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.2143,1.0
+143,DNA OYJ,880cd138-93e4-11eb-9937-4fab995bf8ff,DNA,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+144,DNB Bank Karl Johan,6c480d67-93e4-11eb-97db-273ba5953680,DNB,0.9422,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.8556,1.0,1.0,1.0,1.0
+147,DUBEX A/S,18777d50-93e5-11eb-be3a-7f925cb94351,Dubex,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+152,EASTCOMPEACE SMART CARD (BANGLADESH) LIMITED,203f5ad6-b918-11ed-bc6c-cde58c4dffa0,Eastcompeace Smart Card Bangladesh Limited.,0.8513,1,"Auto-resolved: strong name match, country match",True,0.9711,1.0,0.0,0.0,0.0
+153,"Eastcompeace Technology Co.,Ltd",d3e5dfe4-123f-11ec-b7b8-257f68cd18d4,Eastcompeace,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+154,Ecapacity A/S,2a2e9a98-1200-11ec-b96f-e38fcfed8310,eCapacity,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+155,ECI Media Management AB,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+156,ECI MEDIA MANAGEMENT AB,2b50edd1-93e5-11eb-a746-fdabd18be9c6,ECI Media Management,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+16,ADECCO PERSONNEL PTE LTD,410a4cc3-93e5-11eb-9937-4fab995bf8ff,Adecco Singapore,0.9667,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,0.75
+160,EGENCIA LLC,21683381-0e12-11ec-9290-4759484bcf45,Egencia New Zealand,0.8723,1,"Auto-resolved: strong name match, country match, domain/website match",True,0.8231,1.0,0.0,0.0,0.75
+163,Egeneration Limited,9ade0445-93e4-11eb-8ad6-7326edce8d21,eGeneration,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.0,1.0
+165,ELTEL NETWORKS CONNECT A/S,f2d78814-93e4-11eb-8859-29e7c34dee35,Eltel Networks,0.9867,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9667,1.0,1.0,1.0,1.0
+166,Energy Cool ApS,ab422f07-93e4-11eb-86dd-ffbd1b53140e,Energy Cool,0.9688,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.6875,1.0
+172,ERICSSON AB,334cae31-0bcc-11ec-a040-cbff7458f722,Ericsson Väst Seniorförening,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+177,ERP DENMARK ApS,33a00afc-f81d-11ed-8ed0-97e170af3960,Batteriindsamling ERP Denmark ApS.,0.8904,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8673,1.0,1.0,0.6852,0.75
+178,Estel Technologies Private Limited,e87217f9-93e4-11eb-8ad6-7326edce8d21,Estel Technologies,0.8924,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.9909,1.0,0.64,0.5,1.0
+179,EUTELSAT S.A.,45dbaaf8-93e5-11eb-8e19-198fb02d6f96,EUTELSAT IGO,0.958,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.98,1.0,1.0,0.66,1.0
+180,Ework Group AB (Publ),8674cc02-93e4-11eb-be5a-4f810ab55f2e,Ework Group,0.9321,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9552,1.0,1.0,0.5,1.0
+186,Extenda Retail AS Avd Oslo,cbcfc573-93e4-11eb-919a-b3f9a5ad205c,ExtendaGO,0.9816,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9541,1.0,1.0,1.0,1.0
+189,Falck Danmark A/S,e9312230-93e4-11eb-86dd-ffbd1b53140e,Falck,0.9333,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8333,1.0,1.0,1.0,1.0
+19,Advanced Network Solutions Sdn Bhd,3c9b6969-fdd5-11ef-8bcd-e7d9bf87b1c1,Advanced Network Solutions Sdn. Bhd.,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+190,Fastbridge Malaysia Sdn Bhd,4bd4a421-725b-11ec-a37c-11c248193b5d,Mall of Malaysia,0.8714,1,"Auto-resolved: country match, city match, domain/website match",False,0.6785,1.0,1.0,1.0,1.0
+191,Favro Holding AB,ff5c55c1-93e4-11eb-aa66-9b8d95e2171b,Favro,0.9333,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8333,1.0,1.0,1.0,1.0
+193,Fibrecomm Network (M) Sdn. Bhd.,aade3d11-93e4-11eb-919a-b3f9a5ad205c,FIBRECOMM,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.5,1.0
+195,FORM DANMARK ApS,44240fe3-93e5-11eb-919a-b3f9a5ad205c,Form Danmark,0.9152,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.4348,1.0,1.0
+198,GARTNER NORGE AS,21d91ebf-1b00-11ec-a8e8-f10d0988514b,Gartner Norge,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+2,3 STEP IT A/S,45309031-f8ab-11ed-89fe-613148a94f23,3 Step IT A/S.,0.9306,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,0.75,0.0,0.75
+20,ADVANSIA AS,a9f7869f-93e4-11eb-97db-273ba5953680,Advansia,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+200,Genex Infosys Limited,ce7a4c04-93e4-11eb-90d2-e3355a7e800b,Genex Infosys,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.0,1.0
+201,GEO ENTERTAINMENT TELEVISION (PVT.) LIMITED,fce143ad-93e4-11eb-86dd-ffbd1b53140e,HarPal Geo,0.9426,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.8923,1.0,0.0,0.0,1.0
+202,GINTEL AS,404994d0-93e5-11eb-8474-3bbe2d07207d,Gintel Norway,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+204,Glory Fashions Ltd.,fe92eb43-93e4-11eb-9937-4fab995bf8ff,Glory Fashions,0.9,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+205,Goecker Service A/S,eb6bf704-93e4-11eb-97db-273ba5953680,Goecker since 1862,0.9527,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8818,1.0,1.0,1.0,1.0
+206,GOGIFT.COM A/S,b8ca3bec-93e4-11eb-9937-4fab995bf8ff,GoGift,0.9733,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.95,1.0,0.0,0.0,1.0
+208,Google Cloud EMEA Limited,71534048-93e4-11eb-a746-fdabd18be9c6,DoubleClick,0.8667,1,"Auto-resolved: strong name match, domain/website match",False,1.0,0.6,0.0,0.0,1.0
+209,GOOGLE COMMERCE LIMITED,be55a775-c4b2-11ec-af9f-718ab7b26330,Google Commerce Limited,0.9,1,"Auto-resolved: strong name match, country match",False,1.0,1.0,0.0,0.0,0.25
+21,AEGER GROUP AS,2d7be421-93e5-11eb-be5a-4f810ab55f2e,Aeger Group,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.5,1.0
+210,GOOGLE IRELAND LIMITED,c9226d45-aa22-11ed-bb93-cd216f6acc3c,Anbieter Google Ireland,0.9066,1,"Auto-resolved: strong name match, country match, city match",False,0.9541,1.0,1.0,1.0,0.25
+213,Green Packet Berhad,ba0505da-93e4-11eb-97db-273ba5953680,GREEN PACKET,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+215,grey advertising ( bangladesh) ltd.,5e9513a1-d868-11ed-b943-0b8fb5e4efa0,ADVERTISING BANGLADESH,0.9314,1,"Auto-resolved: strong name match, country match, domain/website match",True,0.8713,1.0,0.0,0.0,1.0
+216,GSM ASSOCIATION,b1eae542-93e4-11eb-aa66-9b8d95e2171b,GSMA Training,0.9361,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.3611,1.0
+217,"HARBIN COSLIGHT NEW ENERGY CO., LTD.",b6b5dadb-93e4-11eb-8474-3bbe2d07207d,COSLIGHT,0.863,1,"Auto-resolved: country match, city match, domain/website match",False,0.7824,1.0,1.0,0.5,1.0
+219,HELP Forsakring filial,8dbea451-93e4-11eb-a33a-a3dfba582839,HELP Försäkring,0.9128,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.8365,1.0,0.0,0.0,1.0
+22,AFFIRMED NETWORKS INC,ef392bbd-93e4-11eb-919a-b3f9a5ad205c,Affirmed Networks,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+220,HELP FORSIKRING AS,a90e10f4-93e4-11eb-be5a-4f810ab55f2e,HELP Forsikring,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+221,"HELP FORSIKRING,FILIAL AF HELP FORSIKRING AS, NORGE",bb79f296-93e4-11eb-86dd-ffbd1b53140e,HELP Forsikring,0.9125,1,"Auto-resolved: country match, city match, domain/website match",False,0.7812,1.0,1.0,1.0,1.0
+222,HERM. RASMUSSEN A/S,8de2ce1b-93e4-11eb-a33a-a3dfba582839,Herm,0.9371,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.5806,1.0,1.0
+223,HEST AGENTUR AS,19b24740-93e5-11eb-aa66-9b8d95e2171b,HEST Agentur,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+224,HETEK A/S,6cf9d142-93e4-11eb-8859-29e7c34dee35,HETEK,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+23,Agg Power Technology (Fuzhou) Co Ltd.,475daed5-0c7d-11ec-b9ed-b7cae580407c,AGG Power,0.9041,1,"Auto-resolved: country match, city match, domain/website match",False,0.7842,1.0,1.0,0.0,1.0
+230,HEWLETT-PACKARD SVERIGE AB,4676a351-f930-11ed-b4e8-cf8e051b3eab,Hewlett-Packard Sverige AB.,0.8667,1,"Auto-resolved: strong name match, country match",False,1.0,1.0,0.0,0.0,0.0
+231,"HIGH TOUCH, INC.",d778d926-93e4-11eb-be5a-4f810ab55f2e,High Touch Remodeling,0.9548,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8871,1.0,1.0,1.0,1.0
+232,HOLDSPORT.DK ApS,acbf3216-93e4-11eb-a746-fdabd18be9c6,Holdsport,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+233,HOPPECKE BATTERIEN GMBH & CO. KG,4d284b47-0afe-11ec-b45f-7fdf93e89edf,Hoppecke,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+235,HP INC DANMARK ApS,e861f812-cf3e-11ed-a9e6-41f52173ea03,HP Inc Denmark ApS.,0.8716,1,"Auto-resolved: strong name match, country match, city match",False,0.9291,1.0,1.0,1.0,0.0
+236,HP NORGE AS,6fb6df80-918f-11ed-9198-5108792e5842,HP Norge,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+237,Hp Pps Sales Sdn. Bhd.,d5c3fb2e-a8c9-11ef-9c3c-1f32e3c7982a,HP PPS Sales Sdn Bhd.,0.925,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.25
+239,HUAWEI INTERNATIONAL PTE. LTD.,81727301-2350-11ec-be87-a3acfe0d4893,Huawei Enterprise,0.8667,1,"Auto-resolved: strong name match, country match",False,1.0,1.0,0.0,0.0,0.0
+240,Huawei Technologies (Bangladesh) Limited.,b51941d7-93e4-11eb-a746-fdabd18be9c6,Shahidul Islam Sarker,0.9159,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.9673,1.0,0.0,0.0,0.5
+244,HUAWEI TECHNOLOGIES NORWAY AS,fea798e2-1afc-11ec-9308-05476ec24aab,Huawei Technologies Norway AS,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+246,Huawei Technologies Sweden AB,d15378e1-04d0-11ec-a6a3-7d13d87fe979,Future of Wireless,0.9333,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,0.5
+248,Huber+Suhner AG,0ac24602-93e5-11eb-8474-3bbe2d07207d,HUBER SUHNER Sales Partners,0.9667,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9167,1.0,1.0,1.0,1.0
+25,AIG EUROPE S.A. NUF,379975dc-93e5-11eb-90d2-e3355a7e800b,AIG Norge,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+251,Human Edge Management AG,14161f0e-93e5-11eb-97db-273ba5953680,Human Edge,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+252,Hydro Energi AS,f035adb0-d13e-11ec-a4fa-c3f40e4b757a,Hydro Rein,0.859,1,"Auto-resolved: country match, city match, domain/website match",False,0.6476,1.0,1.0,1.0,1.0
+253,IBM DANMARK A/S,8ad09611-fc12-11ed-a82c-670b3ac56cdb,Klubben,0.9404,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.8882,1.0,0.0,0.0,1.0
+254,Idemia France SAS,322d1020-93e5-11eb-b4a6-27899be4e45d,IDEMIA,0.9354,1,"Auto-resolved: strong name match, country match, domain/website match",True,0.8789,1.0,0.0,0.0,1.0
+256,"IKANO BANK, FILIAL AF IKANO BANK AB (PUBL), SVERIGE",16d6c5a0-93e5-11eb-90d2-e3355a7e800b,Ikano Bank,0.8828,1,"Auto-resolved: country match, city match, domain/website match",False,0.7069,1.0,1.0,1.0,1.0
+258,IMIMOBILE EUROPE LIMITED,df37ba50-93e4-11eb-b89f-536884b3e7dd,IMImobile,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+26,AKTIESELSKABET RODOVRE CENTRUM,e41ec36b-93e4-11eb-8859-29e7c34dee35,Rødovre Centrum,0.8987,1,"Auto-resolved: country match, city match, domain/website match",True,0.7467,1.0,1.0,1.0,1.0
+260,INFINERA CORPORATION,f0273522-93e4-11eb-a33a-a3dfba582839,INFINERA,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+261,INFOMEDIA A/S,fa89bf14-93e4-11eb-9937-4fab995bf8ff,INFOMEDIA,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+262,INFOSYS LIMITED,dc2faa70-93e4-11eb-86dd-ffbd1b53140e,Infosys BPM,0.9867,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9667,1.0,1.0,1.0,1.0
+264,inlumi ApS,72c0cb60-0a5c-11ed-93fa-95e7af8bdf7c,InLumi DOT,0.8592,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.95,1.0,0.75,0.1667,1.0
+266,INTEGRITY RISK INTERNATIONAL LLC,99015501-93e4-11eb-b4a6-27899be4e45d,Integrity Risk International,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+267,Intouch Insight Inc.,886a8187-93e4-11eb-b4a6-27899be4e45d,Intouch Insight,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.75,1.0
+27,ALLEN OVERY SHEARMAN STERLING LLP,19609053-0bbc-11ee-900c-9bee0d280070,A&O Shearman,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+271,Ipsos Sdn. Bhd.,dff13de7-1afd-11ec-a31a-a7a88bbb321b,Ipsos Sdn Bhd.,0.8824,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,1.0,0.0
+272,ISS Facility Services A/S,52dd79a7-64a6-11ee-8ba4-c1d00e9cebfd,ISS Facility Services Ltd.,0.9464,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.7143,0.75
+273,ISS FACILITY SERVICES AB,4cf5285b-27d1-11ef-bd6f-218060e3190a,ISS Facility Services AB.,0.8667,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,0.0,0.0
+274,ISS FACILITY SERVICES AS,b6933ece-a507-11ec-aceb-79f5b854cd8b,ISS Facility Services Norge,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+276,ITECTRA A/S,6d50f1e1-93e4-11eb-b4a6-27899be4e45d,Itectra,0.9278,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.5185,1.0,1.0
+277,JACK OF DIGITAL (PRIVATE) LIMITED,aceeb54f-027f-11ec-adbd-5ff720d6d289,Jack of Digital,0.9,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+280,JLL Corporate Solutions AB,117f0e3f-9c88-11ef-8bab-03376d671938,JLL CORPORATE SOLUTIONS AB.,0.8667,1,"Auto-resolved: strong name match, country match",False,1.0,1.0,0.0,0.0,0.0
+281,JOB-INDEX A/S,95040fb3-93e4-11eb-9937-4fab995bf8ff,Jobindex,0.9751,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9378,1.0,1.0,1.0,1.0
+283,JOHNSON CONTROLS DENMARK APS,3029aeeb-1b04-11ec-be44-b33b64e33ebc,Johnson Controls Denmark ApS Head office,0.8976,1,"Auto-resolved: strong name match, country match, city match",True,0.9941,1.0,1.0,1.0,0.0
+287,KANTAR TNS AS,0013bee4-93e5-11eb-b89f-536884b3e7dd,Kantar,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+288,"Kaon Broadband Co.,Ltd.",39d1a58b-0586-11ec-ad6d-99fb67e6c4ba,KAON BROADBAND,0.9722,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,0.75
+289,KERRY FREIGHT PAKISTAN (PRIVATE) LIMITED,da7ed6a5-fb93-11ee-aa89-23a399016fc1,Kerry Freight Pakistan PVT LTD.,0.8667,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,0.0,0.0
+29,"AMAZON WEB SERVICES, INC.",6be202b0-a899-11ed-a9cf-ff6a091ebade,P o STER ART,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,0.5
+292,KINNARPS A/S,b0eab351-93e4-11eb-be5a-4f810ab55f2e,Kinnarps,0.955,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,0.7,1.0,1.0
+294,KM TELECOM DANMARK A/S,483419e2-93e5-11eb-8474-3bbe2d07207d,KM TELECOM,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+299,KORN FERRY (UK) LIMITED,2a5d0b59-1b05-11ec-8de4-3bb83042adac,Korn Ferry,0.892,1,"Auto-resolved: strong name match, country match, city match",False,0.98,1.0,1.0,1.0,0.0
+30,AMAZON WEB SERVICES EMEA SARL,d7db1d69-93e4-11eb-90d2-e3355a7e800b,TKBEL,0.9201,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.9752,1.0,0.0,0.0,0.5
+301,KROLL ASSOCIATES U.K. LIMITED,52c95451-18ff-11f0-b726-e3ae0b5c2c98,Kroll,0.871,1,"Auto-resolved: country match, city match, domain/website match",False,0.74,1.0,1.0,1.0,0.75
+302,Kromann Reumert,76c8a6a0-93e4-11eb-b89f-536884b3e7dd,Kromann Reumert,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+305,LeasePlan Sverige AB,fb1700e9-1b5d-11ec-9e2d-97948a03f19d,Leaseplan,0.9624,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9154,1.0,1.0,0.0,1.0
+306,LEOCH BATTERY PTE. LTD.,9b2222a0-9c13-11ec-a427-3716f54dd1e5,LEOCH Battery,0.9343,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.3429,1.0
+311,LOYALTY AS,3700913b-93e5-11eb-a746-fdabd18be9c6,Loyalty,0.9,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+312,MAKIO ApS,b43ac8b9-93e4-11eb-a746-fdabd18be9c6,MAKIO,0.9409,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.6061,1.0,1.0
+313,Manpower Student AB,194b4815-93e5-11eb-a736-0f5b20ecb2f1,Manpower,0.93,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9499,1.0,1.0,0.5,1.0
+314,MANPOWER AS,753387b2-93e4-11eb-aa66-9b8d95e2171b,MANPOWER,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+315,Mapspeople A/S,9e655640-93e4-11eb-a736-0f5b20ecb2f1,MapsPeople,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+316,MARKEDSSJEFENE AS,49eaca92-93e5-11eb-a33a-a3dfba582839,Markedssjefene,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+319,Maven Wireless Sweden AB,86550f01-93e4-11eb-97db-273ba5953680,Maven Wireless,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+323,Measat Satellite Systems Sdn. Bhd.,1fb93f4c-93e5-11eb-a736-0f5b20ecb2f1,MEASAT,0.89,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.2667,1.0,1.0
+326,META PLATFORMS IRELAND LIMITED,68a204a1-a872-11ed-a172-c70b75c2da79,META World,0.8533,1,"Auto-resolved: country match, domain/website match",True,0.725,1.0,0.0,0.0,1.0
+328,MICROSOFT NORGE AS,4c721116-1afb-11ec-8511-032f81df2a60,Microsoft Norway,0.9249,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8747,1.0,1.0,1.0,0.75
+332,"MIXPANEL, INC.",cd4156d5-93e4-11eb-91fb-73d498260b10,Mixpanel,0.9398,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.3981,1.0
+333,MNEMONIC AS,b86d48c0-b500-11ec-92c5-7f4ee7009bc8,mnemonic AS.,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+334,MobilePeople ApS,a112cce1-0fd4-11ec-bad9-ebcc1813e8d3,Mobilepeople,0.922,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.48,1.0,1.0
+335,"MOBILEUM, INC.",5577f372-a5dd-11ef-aeae-313c0af7c979,Mobileum,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,0.75
+336,MODULEX DANMARK A/S,40e47543-93e5-11eb-8ad6-7326edce8d21,Modulex,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+337,Monday. Kum Ltd.,0c78cf9d-93e5-11eb-86dd-ffbd1b53140e,Monday,0.966,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.9235,1.0,1.0,0.0,1.0
+338,Mustika Teratai Sdn. Bhd.,b67a2282-e926-11ed-bb20-d929ca7b3418,Mustika Teratai Sdn. Bhd.,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+34,American Express Europe SA (Norway),d791fd63-e113-11ec-a72c-1538a9321a8e,American Express Company AS,0.8706,1,"Auto-resolved: country match, city match, domain/website match",False,0.7389,1.0,1.0,1.0,0.75
+341,NEC CORPORATION,c43c3a03-93e4-11eb-8e19-198fb02d6f96,NEC Corporation of Malaysia,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+342,NEC CORPORATION OF MALAYSIA SDN. BHD.,24db63d1-8aa4-11ec-9150-8d453a1e7910,NEC Corporation Of Malaysia Sdn. Bhd.,0.9167,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,0.0,0.25
+344,NEMTILMELD.DK ApS,0cf1a919-93e5-11eb-86dd-ffbd1b53140e,NemTilmeld,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+345,Nepa AB,b1c3fc50-93e4-11eb-a736-0f5b20ecb2f1,Nepa Sweden AB.,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+347,Nestor Cables Oy,83ad4797-93e4-11eb-97db-273ba5953680,Nestor Cables,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+348,NET ONE ASIA PTE. LTD.,36898c82-93e5-11eb-97db-273ba5953680,Net One Asia,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+349,NETIC A/S,3e619af8-93e5-11eb-8859-29e7c34dee35,Netic,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+350,NETS DANMARK A/S,1821bc30-93e5-11eb-a746-fdabd18be9c6,Nets group,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+353,NEXCOM A/S,4e2b08a3-a477-11ed-8bb2-9375f2c4b1be,Nexcom A/S.,0.9066,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.3158,0.75
+354,NOITSO A/S,0bc250d0-93e5-11eb-b5f6-816dd10ac7b0,Experian,0.8553,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0526,0.5
+355,Nokia Innovations Oy,3d547a04-72bb-11ec-b5ce-b3bda5adefa4,Nokia Foundation,0.8946,1,"Auto-resolved: country match, city match, domain/website match",False,0.7364,1.0,1.0,1.0,1.0
+358,Nokia Solutions and Networks Oy,d3b679f6-93e4-11eb-b89f-536884b3e7dd,Nokia Solutions and Networks,0.9566,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.8158,0.75
+359,"NORDEA BANK ABP, FILIAL I NORGE",7404600f-02ea-11ed-9330-439ae68059a7,Nordea,0.9065,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.8913,1.0,1.0,1.0,0.5
+360,NORDIC COMPUTER A/S,affc63f0-0394-11ed-9b1b-6d2c9309a5b2,Nordic Computer,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+361,NORDIX DATA AS,8449aea3-93e4-11eb-86dd-ffbd1b53140e,Nordix Data,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+364,NOVATARIS A/S,1da9722c-93e5-11eb-86dd-ffbd1b53140e,Novataris,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+37,ANDCO A/S,d7aa707f-93e4-11eb-9937-4fab995bf8ff,Andco A/S.,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+371,OCH A/S,a25c4651-1e9d-11ef-8493-1bd9c889e9e7,Och DK A/S.,0.86,1,"Auto-resolved: strong name match, country match, city match",False,0.9,1.0,1.0,1.0,0.0
+375,Media Direction A/S,ac63db81-72e7-11ec-8200-bfd1296681fb,New Media Direction,0.891,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.16,0.75
+376,OMEGA EXIM LIMITED,1e65962d-93e5-11eb-b5f6-816dd10ac7b0,Omega Exim Limited,0.878,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.4348,0.6282,1.0
+377,OMNICOM MEDIA GROUP AS,56287c74-2509-11ec-bde8-71cf682bd51e,Omnicom Media Group AS,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+379,ON THE SPOT A/S,50a6dd3e-c175-11ec-8c4a-c37e31e9be9e,ON THE SPOT,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+38,Annalect Denmark A/S,cfc5f77c-ce95-11ed-953a-9d8f156b9731,ANNALECT,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+382,Oracle Corporation Malaysia Sdn. Bhd.,cd9b9c12-1b00-11ec-aa6a-03cd9b476476,Oracle Corporation Sdn. Bhd.,0.8729,1,"Auto-resolved: strong name match, country match",False,0.98,1.0,0.0,1.0,0.0
+383,ORACLE DANMARK APS,e9a40dcd-13d4-11ec-beb1-7f47ddf7321d,Oracle DBA DK,0.8782,1,"Auto-resolved: country match, domain/website match",True,0.7717,1.0,0.0,0.0,1.0
+384,ORACLE NORGE AS,147df165-1b04-11ec-9b02-8dfd4ec6ef01,Oracle Norge AS,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+385,ORACLE SVENSKA AB,9618c304-6ce1-11ed-809b-653634c631b4,Oracle Pet,0.892,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.86,1.0,0.0,0.0,0.75
+386,Orbis Oy,80ea7e12-93e4-11eb-be3a-7f925cb94351,Worbis,0.9731,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.7308,1.0
+387,OROGENIC ApS,da01a6ec-93e4-11eb-b4a6-27899be4e45d,Orogenic,0.9778,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.7778,1.0
+389,P1 SECURITY,cd85b2eb-93e4-11eb-b5f6-816dd10ac7b0,P1 Security,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.5
+390,"Paco Casa Co.,Ltd.",6dd0de70-a7a9-11ed-b250-d1c44dcd1aef,PACO CASA a,0.885,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.4,1.0,0.75
+391,PAKISTAN INSTITUTE OF NUCLEAR SCIENCE & TECHNOLOGY (PINSTECH),09d8b5fe-ecdb-11ee-96d4-63842c7d9e5f,Pakistan Institute of Nuclear Science & Technology,0.925,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.25
+392,PARENT AND FAMILY CONSULTING LIMITED,2f3a8412-93e5-11eb-b89f-536884b3e7dd,Parent Zone,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+396,Playable ApS,fbe50634-036a-11ec-a72b-432edcbee847,Playable,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+397,PLESNER Advokatpartnerselskab,7c54f062-93e4-11eb-b5f6-816dd10ac7b0,Plesner,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+398,PLP INVEST/EJENDOMME A/S,602ace8c-0c5e-11ec-b66a-97ea7481e556,PLP Invest Ejendomme,0.8599,1,"Auto-resolved: country match, domain/website match",False,0.7997,1.0,0.6,1.0,1.0
+399,"PLURALSIGHT, LLC",17cd5aa0-93e5-11eb-97db-273ba5953680,Pluralsight,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,0.5
+400,PM ENERGI A/S,b529e3a6-93e4-11eb-8859-29e7c34dee35,Pm energi,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+401,Postnord Danmark (B2452),fac6c825-93e4-11eb-86dd-ffbd1b53140e,PostNord,0.9134,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.98,1.0,1.0,0.2143,1.0
+402,POSTEN BRING AS,42c3ecf7-1d65-11ee-9df5-e543427f87fa,Posten Bring,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+404,PostNord Stralfors AB,f3137fa4-93e4-11eb-be5a-4f810ab55f2e,Strålfors,0.897,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9444,1.0,1.0,0.4423,0.75
+407,PROPAKISTANI SOLUTIONS (PRIVATE) LIMITED,d6682c74-93e4-11eb-919a-b3f9a5ad205c,ProPakistani,0.9592,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.9235,1.0,0.0,0.0,1.0
+409,Publicis Groupe Holdings B.V.,00f0d873-93e5-11eb-8474-3bbe2d07207d,Publicis Groupe,0.9795,1,"Auto-resolved: strong name match, country match, domain/website match",False,0.9615,1.0,0.0,0.0,1.0
+412,QLIKTECH DENMARK ApS,463be1c1-2500-11ec-abad-a332bf576a25,Qliktech,0.885,1,"Auto-resolved: strong name match, country match, city match",False,0.9,1.0,1.0,1.0,0.25
+413,QlikTech International Markets AB,55862ac9-9d66-11ef-aecb-ed811e9ee609,QLIKTECH INTERNATIONAL AB.,0.8667,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,0.0,0.0
+415,"QUALTRICS, LLC",2f88cb22-93e5-11eb-aa66-9b8d95e2171b,Qualtrics,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+416,QUESTBACK AS,e6d9287a-93e4-11eb-be3a-7f925cb94351,Questback,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+417,Radio Frequency Systems Gesellschaft mit beschrankter Haftung,8da48c93-93e4-11eb-8474-3bbe2d07207d,Radio Frequency Systems GmbH,0.8814,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.8286,1.0,1.0,1.0,0.5
+418,RAJAH & TANN,d107ada1-93e4-11eb-8859-29e7c34dee35,Rajah & Tann,0.9125,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.125,1.0
+42,AON NORWAY AS,94b23b7a-a0a5-11ed-9081-2b8f862bccfc,Aon Norway,0.85,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,0.5,0.0
+420,Red Hat Asia Pacific Pte Ltd,9973fa6b-8aae-11ec-be09-3b46a3ec669e,Red Hat Asia Pacific,0.8708,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,0.4583,0.25
+423,RELOCATION AS,13d6cc27-93e5-11eb-8474-3bbe2d07207d,Relocation,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+424,RETAIL FOCUS A/S,177157fd-93e5-11eb-b997-8dd98d09cf25,Retail Institute Scandinavia,0.855,1,"Auto-resolved: country match, city match, domain/website match",False,0.6376,1.0,1.0,1.0,1.0
+425,REVEALCX LLC,168fa5a3-20d1-11ee-955b-359ace42ebb8,RevealCX Inc.,0.8518,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.4444,0.0,0.5
+426,Rezponz A/S,c8b67a70-c825-11ec-89f7-7594ea00aeb1,Rezponz,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+427,Rhenus Warehousing Solutions Denmark A/S,11a58013-c50b-11ef-9531-7716dbb12d27,Rhenus Warehousing Solutions,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+428,RITTAL A/S,83718e53-1b00-11ec-a945-71766a416f0a,Rittal A/S.,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+432,"SAILPOINT TECHNOLOGIES, INC.",1c3ff701-93e5-11eb-97db-273ba5953680,SailPoint,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+437,SAMSUNG ELECTRONICS NORDIC AKTIEBOLAG,2d6323ad-1afe-11ec-be37-19557aad561c,Samsung Electronics Nordic AB.,0.875,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,0.75,0.0
+438,SANVARU TECHNOLOGY LIMITED,425606ac-93e5-11eb-919a-b3f9a5ad205c,Sanvaru Technology,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+44,APPLE DISTRIBUTION INTERNATIONAL LIMITED,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,0.9,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,0.0,0.25
+441,SAVILLE CONSULTING DANMARK A/S,1930e241-93e5-11eb-b5f6-816dd10ac7b0,Saville Consulting Danmark,0.9722,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,0.75
+443,Scrive AB,ac84e842-93e4-11eb-919a-b3f9a5ad205c,Scrive,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+444,ServiceNow Nederland B.V.,77842e7a-93e4-11eb-8474-3bbe2d07207d,ServiceNow BV.,0.935,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9,1.0,1.0,1.0,0.75
+446,"SHANDONG SACRED SUN POWER SOURCES CO., LTD",19b665f0-93e5-11eb-a736-0f5b20ecb2f1,Sacred Sun,0.8523,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.1818,1.0,0.75
+447,"SHENZHEN CENTER POWER TECH. CO., LTD.",427adc04-e7a9-11ec-b6b7-8f4fbf416354,Vision_Smart_Batteries_Backup_Power,0.875,1,"Auto-resolved: strong name match, country match, city match",True,1.0,1.0,1.0,0.5,0.25
+449,"Shenzhen Sdmc Technology Co., Ltd",f78384d3-0673-11ec-99bb-f15d4681cfe6,SDMC Technology,0.9551,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.9615,1.0,1.0,0.0,0.75
+45,APPLE DISTRIBUTION INTERNATIONAL LIMITED,e4744ce0-e02d-11ec-8554-6d1a894ea0c5,Naturliga Bloggen,0.9167,1,"Auto-resolved: strong name match, country match, city match",True,1.0,1.0,1.0,0.0,0.25
+450,"SHENZHEN SKYWORTH DIGITAL TECHNOLOGY CO., LTD.",9b5c0de3-93e4-11eb-8ad6-7326edce8d21,SKYWORTH,0.9,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+452,"Shuangdeng Group Co., Ltd.",2f5615e0-0d48-11ec-baff-b3f7938105ab,Shuangdeng Group,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+455,Sievo Oy,a823b0f3-93e4-11eb-aa66-9b8d95e2171b,Sievo Bucharest Office,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+457,SILLEHOVED ApS,ab1c21c0-f8b5-11ed-a8b3-7b4d48a6e9d9,Sillehoved,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+46,Apple Malaysia Sdn. Bhd.,50c0e708-22bf-11ec-9024-ef7bc13965aa,Apple Malaysia Sdn Bhd.,0.8976,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,0.9762,0.0
+461,SKYCALL AS,8a5c3f6b-93e4-11eb-be3a-7f925cb94351,Skycall AS,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+463,SMART TECHNOLOGIES (BD) LIMITED,0a1dd0f8-0c3c-11ec-9c32-23568e38acee,Boolean Technologies BD,0.8606,1,"Auto-resolved: country match, city match, domain/website match",True,0.796,1.0,1.0,0.4224,1.0
+465,SNOW SOFTWARE AB,d7fdc096-93e4-11eb-86dd-ffbd1b53140e,SNOW SOFTWARE,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+469,SOFTWAREONE NORWAY AS,ca236fc9-1b01-11ec-893d-41807d3de292,SoftwareONE Norge AS,0.8557,1,"Auto-resolved: strong name match, country match, city match",False,0.8893,1.0,1.0,1.0,0.0
+472,South Pole Sweden AB,2c51a7ea-d88d-11ec-8458-930fb706770a,South Pole,0.8778,1,"Auto-resolved: strong name match, country match, city match",False,0.9444,1.0,1.0,1.0,0.0
+474,Splunk Inc.,713b7286-93e4-11eb-8e19-198fb02d6f96,SPLUNK,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+475,SPORTS STAR INTERNATIONAL (PRIVATE) LTD.,d37465b0-a80f-11ed-b232-0f468bf4ec07,SportStar Club Industries,0.8864,1,"Auto-resolved: country match, domain/website match",True,0.787,1.0,0.0,0.0,1.0
+477,SQUARETRADE LIMITED,2c43d957-93e5-11eb-8474-3bbe2d07207d,SquareTrade,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+478,Starcom FZ-LLC,715a75a2-08e9-11ee-ae0e-4f53274d777f,Starcominfo,0.8557,1,"Auto-resolved: country match, domain/website match",True,0.7294,1.0,0.0,0.0,1.0
+481,STORM COMMUNICATIONS AS,778a3f93-f35c-11ee-a2cf-e34c0e809adb,Storm Communications,0.9167,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.1667,1.0
+485,Swichtec Power Systems Sdn. Bhd.,324b1f73-93e5-11eb-8859-29e7c34dee35,Swichtec Power Systems,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+486,Syarikat Takaful Malaysia Keluarga Berhad,eb329782-93e4-11eb-a736-0f5b20ecb2f1,TAKAFUL MALAYSIA,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+487,"SYNIVERSE COMMUNICATIONS, LLC",84e29359-93e4-11eb-a33a-a3dfba582839,Syniverse,0.9309,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8273,1.0,1.0,1.0,1.0
+488,Systems Limited,89ddebb2-2d1c-11ed-b4b4-db89613290cb,B2B Systems,0.8889,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.3333,0.0,1.0
+490,T/A POL AS,389f973e-01ee-11ec-8b61-35bce24791d3,POL,0.944,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.86,1.0,1.0,1.0,1.0
+493,Talentech ApS,14426861-22ee-11ec-9e3b-1143ee662a91,Talentech Denmark,0.9662,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9154,1.0,1.0,1.0,1.0
+494,TAMPNET AS,ef6e1e50-93e4-11eb-8ad6-7326edce8d21,Tampnet AS,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+496,TATA COMMUNICATIONS INTERNATIONAL PTE. LTD.,2b145a02-93e5-11eb-8859-29e7c34dee35,TATA COMMUNICATIONS DIGO,0.85,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,1.0,1.0
+5,"3DEGREES GROUP, INC.",df61d790-93e4-11eb-aa66-9b8d95e2171b,3Degrees Inc.,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+501,TEALIUM INC.,e99d2a75-93e4-11eb-9937-4fab995bf8ff,TEALIUM,0.9796,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.7963,1.0
+502,"TEAM INTERNATIONAL SERVICES, INC.",2d63c842-93e5-11eb-b997-8dd98d09cf25,TEAM International,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+505,Tecnotree Oyj,bd9ea750-93e4-11eb-be5a-4f810ab55f2e,Tecnotree,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+507,Telekom Malaysia Berhad,1b0fb400-a7d5-11ed-9228-6df634a34cc8,TM Global,0.884,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8349,1.0,1.0,1.0,0.5
+508,TELENOR SHARED SERVICES DENMARK A/S,bb9fa300-93e4-11eb-a33a-a3dfba582839,Telenor,0.8577,1,"Auto-resolved: country match, city match, domain/website match",False,0.7876,1.0,1.0,0.6765,0.75
+509,TELENOR ASA,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.5,1.0
+510,TELENOR BROADCAST HOLDING AS,342de933-93e5-11eb-9937-4fab995bf8ff,Telenor Satellite,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.5
+511,Telenor Connexion AB,060fe172-93e5-11eb-aa66-9b8d95e2171b,Telenor,0.9333,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.85,1.0,1.0,0.0,1.0
+512,TELENOR D.O.O. BEOGRAD,9ca9c0c6-aa7c-11ec-a638-89115c56d9b3,Yettel,0.8643,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9667,1.0,1.0,0.2763,0.5
+514,TELENOR DIGITAL AS,0e5f5346-ef74-11ee-a589-df5b398caaa4,Telenor Towers,0.8966,1,"Auto-resolved: country match, city match, domain/website match",False,0.7416,1.0,1.0,1.0,1.0
+515,TELENOR FIBER AS,0e5f5346-ef74-11ee-a589-df5b398caaa4,Telenor Towers,0.9155,1,"Auto-resolved: country match, city match, domain/website match",False,0.7888,1.0,1.0,1.0,1.0
+519,TELENOR GLOBAL SERVICES AS,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+520,Telenor Magyarorszag Zrt.,b00e334a-bfb1-11ec-b414-e9c9ba937bb9,Yettel Hungary,0.8754,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.8136,1.0,1.0,1.0,0.5
+521,TELENOR NORGE AS,f78e0b4a-93e4-11eb-9937-4fab995bf8ff,Telenor Norges,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+522,TELENOR PAKISTAN,b69c114f-93e4-11eb-b4a6-27899be4e45d,Telenor Pakistan,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+524,TELENOR REAL ESTATE AS,18792b00-93e5-11eb-8859-29e7c34dee35,Telenor,0.8792,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.8231,1.0,1.0,0.5,1.0
+525,Telenor Shared Services AS,d4d3de9b-2d28-11ed-abd0-cb4d1b9ef28b,Telenor Linx,0.9046,1,"Auto-resolved: country match, city match, domain/website match",False,0.7615,1.0,1.0,1.0,1.0
+527,TELENOR SVALBARD AS,474357e4-17e8-11ec-b872-5febabff3ecb,Svalbard,0.9467,1,"Auto-resolved: strong name match, country match, domain/website match",True,0.9,1.0,0.0,0.0,1.0
+528,TELETEAMET A/S,a84b4151-0da2-11ec-9b20-fda7bd57cf2c,Teleteamet A/S.,0.94,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.6,1.0,1.0
+529,Teliti Teknik Sdn Bhd,bdf9ef01-b77a-11ed-be56-5737ab22b0ef,TELITI TEKNIK,0.8821,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.381,1.0,0.75
+53,Atea A/S,431d0020-93e5-11eb-be5a-4f810ab55f2e,Atea Danmark,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+531,Thailife Insurance Public Company Limited,22d880ae-93e5-11eb-8e19-198fb02d6f96,Thai Life Insurance,0.9001,1,"Auto-resolved: country match, city match, domain/website match",False,0.7815,1.0,1.0,0.875,1.0
+533,GEMALTO NORGE AS,88ebf1ce-3a02-11ee-94b5-fd90c5a93d00,Gemalto Norge AS,0.9,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.0
+537,TINEX GROUP AS,e8cae664-93e4-11eb-b89f-536884b3e7dd,TINEX Group,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+538,Tm Technology Services Sdn. Bhd.,2fc4267e-93e5-11eb-b4a6-27899be4e45d,TM One,0.8794,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.2941,0.5
+54,ATEA AS,c9fab753-93e4-11eb-919a-b3f9a5ad205c,Atea Logistics,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+542,"Tradium, Erhvervsskole og - gymnasier, Randers S/I",ac3604e6-93e4-11eb-be3a-7f925cb94351,Tradium,0.859,1,"Auto-resolved: country match, city match, domain/website match",False,0.6474,1.0,1.0,1.0,1.0
+543,TRANSMODE SYSTEMS AB,7ee55f4b-93e4-11eb-8859-29e7c34dee35,Transmode,0.9624,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9154,1.0,1.0,0.0,1.0
+545,Trifork A/S,0bbb730a-93e5-11eb-be3a-7f925cb94351,Trifork Academy,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+547,TRUSTZONE A/S,8b944a32-93e4-11eb-86dd-ffbd1b53140e,TRUSTZONE,0.9674,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.6739,1.0
+549,TT-NETVAERKET P/S,f1ca36c3-93e4-11eb-9937-4fab995bf8ff,TT Network,0.8832,1,"Auto-resolved: strong name match, country match, city match",False,0.8955,1.0,1.0,1.0,0.25
+55,Atea Sverige AB,f0c60d30-93e4-11eb-91fb-73d498260b10,Atea Sverige,0.8538,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.6923,0.0,1.0
+550,TUTELA TECHNOLOGIES LTD.,c5b76852-93e4-11eb-be3a-7f925cb94351,Tutela,0.9169,1,"Auto-resolved: country match, city match, domain/website match",False,0.7923,1.0,1.0,1.0,1.0
+551,TXO SYSTEMS LTD,a4e5eb10-93e4-11eb-be3a-7f925cb94351,TXO Systems,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+552,UIPATH SRL,fbd80a51-3243-11ec-9985-d11c4bd35db5,UiPath Foundation,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+554,"UNITED INFORMATION HIGHWAY CO., LTD.",2950b10d-93e5-11eb-919a-b3f9a5ad205c,UIH,0.8976,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.6667,0.9762,0.5
+556,UTEL AS,e5d58700-d139-11ec-90aa-d5cfd1428197,Utel AS,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+562,Viaplay Group AB (publ),a8089090-d8d5-11ec-a2a7-a103c2828e6a,Viaplay Group,0.8891,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,0.9727,1.0,1.0,0.0,1.0
+565,VOXOGO ApS,ed5cca83-93e4-11eb-8859-29e7c34dee35,Voxogo Aps. Store Kongensgade,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+566,WATCHDATA TECHNOLOGIES PTE LTD,f3e108dc-93e4-11eb-8e19-198fb02d6f96,Watchdata,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.5
+568,Waystream AB,c179226e-93e4-11eb-9937-4fab995bf8ff,Waystream,0.8538,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.6923,0.0,1.0
+569,WIDEROE AS,85da39b1-93e4-11eb-8474-3bbe2d07207d,Widerøes Flyveselskap,0.9828,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9571,1.0,1.0,1.0,1.0
+57,ATREBO SL,a32a0a45-93e4-11eb-90d2-e3355a7e800b,Atrebo,0.8524,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.5333,0.2241,1.0
+571,WIPRO LIMITED,e760f611-93e4-11eb-be5a-4f810ab55f2e,WIPRO,0.8754,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.1818,0.9815,1.0
+574,WOODLANDS TRANSPORT SOLUTIONS PTE. LTD.,3a3d6cb0-93e5-11eb-8ad6-7326edce8d21,Woodlands Transport,0.88,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.975,1.0,1.0,0.15,0.75
+575,WORKDAY LIMITED,8c15d642-93e4-11eb-8474-3bbe2d07207d,Workday,0.908,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.33,0.75
+576,WTW REAL ESTATE SDN. BHD.,bb46d4a4-93e4-11eb-8859-29e7c34dee35,CBRE WTW,0.9194,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.1944,1.0
+577,XIT SOFTWARE ApS,ae1ecc30-0c00-11ec-882c-e7dd96ffa691,xIT Software,0.975,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,0.75
+578,Yangtze Optical Fibre And Cable Joint Stock Ltd.,821876c0-93e4-11eb-b997-8dd98d09cf25,YOFC,0.95,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,0.5
+580,ZALARIS HR SERVICES DANMARK A/S,1965cb44-f87f-11ed-ab94-9d382b3b5926,Zalaris HR Services Danmark A/S.,0.8635,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.4706,0.6786,0.75
+583,Zalaris HR Services Sverige AB,12e5a0a4-f5c3-11ed-88cc-c9466c597c9c,Zalaris HR Services Sverige AB.,0.8944,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.5333,0.0,0.75
+585,ZHONGXING TELECOM PAKISTAN (PRIVATE) LIMITED,4d56b450-e160-11eb-affd-256fd8cf1b98,Lahore Warehouse pko3,0.9,1,"Auto-resolved: strong name match, country match",True,1.0,1.0,0.0,0.0,0.25
+589,Zte Corporation,a68dcec0-93e4-11eb-9937-4fab995bf8ff,ZTE,0.9,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+6,3Step IT Group Oy,359bd116-93e5-11eb-b5f6-816dd10ac7b0,3Step IT Group,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+62,Axteq ApS,79b2afc2-9ba7-11ec-81bb-a98020a63841,Axteq,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+63,Az-Technology Sdn. Bhd.,eea35cb5-1206-11ec-a59d-d5061f333c7e,AZ Technology,0.9286,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.7857,0.5
+64,BAE SYSTEMS APPLIED INTELLIGENCE (INTERNATIONAL) LIMITED,3ea0da62-8ab7-11ec-ac1c-2de22eb6a532,BAE Systems Applied Intelligence,0.9378,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.98,1.0,1.0,0.4583,1.0
+65,BASICO P/S,bb360bc2-93e4-11eb-b89f-536884b3e7dd,Basico,0.98,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.95,1.0,1.0,1.0,1.0
+69,BCD N.V.,05804ba6-93e5-11eb-8859-29e7c34dee35,BCD,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+70,BEAT A/S,c62a45a0-6cf1-11ec-bd63-974170f7dbf6,Beat,0.925,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.5,0.75
+71,"Beijing Dynamic Power Co., Ltd",2be6c530-93e5-11eb-8859-29e7c34dee35,Beijing Dynamic Power Co. Ltd Myanmar Branch,0.9366,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9664,1.0,1.0,1.0,0.5
+72,BIGID INC.,db47e29b-93e4-11eb-8ad6-7326edce8d21,BigID,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",True,1.0,1.0,0.0,0.0,1.0
+73,Binkies Holding B.V.,8bd572a1-01b3-11ef-a950-57d6400676e3,Binkies,0.8527,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.8818,1.0,1.0,0.0,1.0
+74,BLACKWOOD SEVEN A/S,0cb674d5-93e5-11eb-aa66-9b8d95e2171b,Blackwood Seven,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+75,Blom Soefeldt - Erhvervspsykologisk radgivning,1f377b2b-0c41-11ec-b09d-95ba7b1bb140,Blom Søefeldt - Erhvervspsykologisk Rådgivning,0.8826,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9565,1.0,1.0,0.0,1.0
+76,BOOST AI AS,f6ae0b86-93e4-11eb-91fb-73d498260b10,Boost,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+78,Braathens Regional Airways AB,6d7bab68-93e4-11eb-b4a6-27899be4e45d,BRA,0.9388,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.9874,1.0,1.0,0.0,0.5
+79,BRAINCHILD COMMUNICATIONS PAKISTAN (PVT.) LIMITED,efc08410-93e4-11eb-a746-fdabd18be9c6,Brainchild Communications Pakistan,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,1.0
+80,Brobizz A/S,f6c033f6-93e4-11eb-8859-29e7c34dee35,Brobizz,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+82,Bynder Holding B.V.,2a0c38dd-93e5-11eb-8474-3bbe2d07207d,Bynder,0.944,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,0.86,1.0,1.0,1.0,1.0
+84,CAMPANA GROUP PTE. LTD.,73d641b5-93e4-11eb-91fb-73d498260b10,Campana Group,1.0,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,1.0,1.0
+85,CBRE AS,9dc12706-93e4-11eb-8e19-198fb02d6f96,CBRE Norway,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+86,CBRE Teknisk Servicepartner A/S,57918a20-a8bb-11ed-9a6b-af642bb25f66,CBRE Teknisk servicepartner,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+87,CELLUSYS LIMITED,f0e66671-93e4-11eb-b4a6-27899be4e45d,Cellusys,0.9536,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,0.8571,0.75,1.0
+89,CETIN Hungary Zrt.,ffcc1654-120e-11ec-8f83-091abf327b82,CETIN Hungary,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+9,AALBORG CITY,272b8711-93e5-11eb-8e19-198fb02d6f96,AALBORG CITY,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+90,CHINA TELECOM GLOBAL LTD,26c39d80-93e5-11eb-be5a-4f810ab55f2e,China Telecom Global,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,0.0,1.0
+92,CHUBB GLOBAL RISK ADVISORS PTE. LTD.,4db78ad2-c000-11ec-8d01-9b40ae94c55f,Chubb Global Risk Advisors,0.9333,1,"Auto-resolved: strong name match, country match, domain/website match",False,1.0,1.0,0.0,0.0,0.5
+93,CIBICOM SERVICES A/S,23947da4-93e5-11eb-a33a-a3dfba582839,Cibicom,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",False,1.0,1.0,1.0,1.0,1.0
+94,CIENA LIMITED,a1ba9bc3-93e4-11eb-a736-0f5b20ecb2f1,Ciena BR,0.9154,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,0.4038,0.75
+97,CITERO AS,14fe8332-93e5-11eb-8ad6-7326edce8d21,Citero,1.0,1,"Auto-resolved: strong name match, country match, city match, domain/website match",True,1.0,1.0,1.0,1.0,1.0
+98,"CLOUDERA, INC.",def72ee7-93e4-11eb-aa66-9b8d95e2171b,ClouderaNOW24,0.925,1,"Auto-resolved: strong name match, country match, city match",False,1.0,1.0,1.0,1.0,0.25

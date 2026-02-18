@@ -1,0 +1,66 @@
+{
+  "total_companies": 592,
+  "total_candidates": 2951,
+  "matched": 589,
+  "unmatched": 3,
+  "match_rate_pct": 99.5,
+  "by_tier": {
+    "tier_1": 319,
+    "tier_2": 266,
+    "tier_3": 7
+  },
+  "confidence": {
+    "high": 319,
+    "medium": 249,
+    "low": 24
+  },
+  "qc_total_issues": 337,
+  "qc_by_severity": {
+    "Critical": 80,
+    "High": 37,
+    "Medium": 154,
+    "Low": 66
+  },
+  "companies_with_issues": 226,
+  "needs_review": 230,
+  "duplicate_conflicts": 20,
+  "country_distribution": {
+    "DK": 160,
+    "NO": 91,
+    "SG": 48,
+    "MY": 43,
+    "SE": 42,
+    "GB": 28,
+    "PK": 26,
+    "TH": 24,
+    "US": 23,
+    "IE": 16
+  },
+  "industry_distribution": {
+    "IT&C Services": 211,
+    "Finance & Insurance": 42,
+    "Advertising & Marketing": 40,
+    "Other Professional Services": 40,
+    "Electronics & Appliances": 39,
+    "Transport & Warehousing": 17,
+    "Construction": 14,
+    "Other Consumer Services": 13,
+    "Architecture & Engineering Services": 10,
+    "Education": 9
+  },
+  "field_coverage": {
+    "company_name": 100.0,
+    "main_country_code": 95.1,
+    "main_city": 88.8,
+    "website_url": 77.3,
+    "website_domain": 77.3,
+    "revenue": 53.1,
+    "employee_count": 56.3,
+    "generated_description": 95.1,
+    "primary_phone": 74.9,
+    "primary_email": 60.5,
+    "naics_2022_primary_code": 85.0,
+    "linkedin_url": 45.3,
+    "year_founded": 42.1
+  }
+}

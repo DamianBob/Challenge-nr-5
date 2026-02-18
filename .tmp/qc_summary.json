@@ -1,0 +1,20 @@
+{
+  "total_issues": 337,
+  "by_severity": {
+    "Critical": 80,
+    "High": 37,
+    "Medium": 154,
+    "Low": 66
+  },
+  "by_check": {
+    "missing_critical_field": 137,
+    "location_mismatch": 75,
+    "missing_contact_info": 66,
+    "duplicate_veridion_id": 41,
+    "stale_data": 9,
+    "website_is_social_media": 7,
+    "year_founded_ancient": 2
+  },
+  "companies_with_issues": 226,
+  "companies_clean": 366
+}
